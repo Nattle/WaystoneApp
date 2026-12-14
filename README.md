@@ -8,9 +8,17 @@
   A tracker for keeping your Archipelago adventure close at hand.
 </p>
 
-Waystone is an Android companion for Archipelago players who would rather keep their tracker beside the game than behind another window. Import a compatible `PopTracker` pack, connect to your Archipelago room, and follow your maps, checks, items, and get `!hints`  from your phone.
+Waystone is a companion for iPhone and Android for Archipelago players who would rather keep their tracker beside the game than behind another window. Import a supported PopTracker pack (`.zip`) or Universal Tracker world (`.apworld`), then connect to your Archipelago room to follow maps, checks, items, and hints from your phone. Compatibility varies by pack.
 
 It is a small, independent project built by one developer. 
+
+## Download
+<p>
+  <a href="https://apps.apple.com/us/app/waystone-tracker/id6800840058"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="44" align="middle"></a>
+  <a href="https://play.google.com/store/apps/details?id=dev.nattle.waystone"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="66" align="middle"></a>
+</p>
+
+For a direct Android download, see [GitHub Releases](https://github.com/Nattle/WaystoneApp/releases).
 
 ### Links
 `Discord` Check out the Waystone thread in community tools on the Archipelago server. 
@@ -22,20 +30,15 @@ Art will be 100% human made.
 AI is used to support integration and accelerate development.
 ```
 
-## Public Builds
-Android: https://play.google.com/store/apps/details?id=dev.nattle.waystone
-
-## Closed Beta 
-Temporary testing paths until the app is approved for the production release on the app stores. 
+## Optional beta builds
+For testing prerelease builds. Use the public store links above for regular installs.
 
 #### Android
 1. Join https://groups.google.com/g/waystone-testing
 2. Follow links to download from Google Play (may take a couple minutes to activate)
 
-Alternately, you can install the latest release APK from this site. Its the same content. 
-
 #### iOS
-1. Install [Test Flight](https://apps.apple.com/us/app/testflight/id899247664) on your phone
+1. Install [TestFlight](https://apps.apple.com/us/app/testflight/id899247664) on your phone
 2. https://testflight.apple.com/join/hW9BzJfB
 
 ## Want your pack listed?
@@ -54,11 +57,11 @@ https://forms.gle/kNkeq6mDxD1khbyAA
 
 ## Where things stand
 
-Waystone is in active development, with Android making it's way to the public app store and iOS rolling out soon. It can load tracker ZIPs, connect directly to Archipelago (or a private server), and update the tracker from the room as you play. It uses PopTracker packs and has been tested with a small number of games.
+Waystone is in active development. It connects directly to Archipelago or a private server and updates the tracker as you play.
 
 ### Features
-- Uses PopTracker ZIP packages for maps and check information
-  - Download from github directly in the app
+- Imports supported PopTracker ZIPs and Universal Tracker `.apworld` files
+  - Download PopTracker packs from GitHub directly in the app
 - Connects to archipelago.gg or private servers
 - Full Lua script support for pack logic
 - Built in text client for hints
