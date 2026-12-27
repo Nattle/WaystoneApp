@@ -1,0 +1,127 @@
+{
+  "include": "18-expanded.lua",
+  "validation_scope": "scoped_shared_host_behavior_not_full_compatibility",
+  "rule_cases": [
+    {
+      "label": "First fog without ring remains closed",
+      "path": "@canReachAnorLondoGwyndolin",
+      "inventory": {
+        "@canReachAnorLondoAfterFirstFog": 6,
+        "$canPassBossFog|boss_fog_wall_gwyndolin": 1
+      },
+      "state": "Unavailable"
+    },
+    {
+      "label": "First fog plus ring opens route",
+      "path": "@canReachAnorLondoGwyndolin",
+      "inventory": {
+        "@canReachAnorLondoAfterFirstFog": 6,
+        "$canPassBossFog|boss_fog_wall_gwyndolin": 1,
+        "dmoon_seance_ring": 1
+      },
+      "state": "Accessible"
+    },
+    {
+      "label": "Blocked boss fog prevents ring route",
+      "path": "@canReachAnorLondoGwyndolin",
+      "inventory": {
+        "@canReachAnorLondoAfterFirstFog": 6,
+        "$canPassBossFog|boss_fog_wall_gwyndolin": 0,
+        "dmoon_seance_ring": 1
+      },
+      "state": "Unavailable"
+    },
+    {
+      "label": "Post Ornstein and Smough route does not need ring",
+      "path": "@canReachAnorLondoGwyndolin",
+      "inventory": {
+        "@canReachAnorLondoAfterOrnsteinandSmough": 6,
+        "$canPassBossFog|boss_fog_wall_gwyndolin": 1
+      },
+      "state": "Accessible"
+    },
+    {
+      "label": "No Quelaag route",
+      "path": "@canReachLowerBlighttownAfterQuelaag",
+      "inventory": {},
+      "state": "Unavailable"
+    },
+    {
+      "label": "Boss reachable and defeated",
+      "path": "@canReachLowerBlighttownAfterQuelaag",
+      "inventory": {
+        "@canReachLowerBlighttownQuelaag": 6,
+        "$hasQuelaagDefeated": 1
+      },
+      "state": "Accessible"
+    },
+    {
+      "label": "Boss reachable but not defeated",
+      "path": "@canReachLowerBlighttownAfterQuelaag",
+      "inventory": {
+        "@canReachLowerBlighttownQuelaag": 6,
+        "$hasQuelaagDefeated": 0
+      },
+      "state": "Unavailable"
+    },
+    {
+      "label": "Demon Ruins alternative",
+      "path": "@canReachLowerBlighttownAfterQuelaag",
+      "inventory": {
+        "@canReachDemonRuinsEarly": 6
+      },
+      "state": "Accessible"
+    }
+  ],
+  "steps": [
+    {
+      "label": "Master Key starts inactive in settings",
+      "clear": {
+        "options": {
+          "goal_condition": "gwyn",
+          "shop_shuffle": 1
+        }
+      },
+      "projected_settings": {
+        "master_key": false
+      },
+      "settings_only": [
+        "master_key"
+      ],
+      "ordinary_absent": [
+        "archive_tower_cell_key"
+      ]
+    },
+    {
+      "label": "Master Key primary action updates settings",
+      "item_action": {
+        "code": "master_key",
+        "action": "Primary"
+      },
+      "projected_settings": {
+        "master_key": true
+      },
+      "settings_only": [
+        "master_key"
+      ]
+    },
+    {
+      "label": "Clear restores Master Key setting",
+      "clear": {
+        "options": {
+          "goal_condition": "gwyn",
+          "shop_shuffle": 1
+        }
+      },
+      "projected_settings": {
+        "master_key": false
+      },
+      "settings_only": [
+        "master_key"
+      ]
+    }
+  ],
+  "view_layout_codes": [
+    "dmoon_seance_ring"
+  ]
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Starting Area",
+    "map_locations": [{ "map": "world", "x": 10, "y": 20 }],
+    "sections": [{ "name": "Starter Chest", "access_rules": "sun_key" }],
+    "children": [
+      {
+        "name": "[Bonus] Hidden Cache",
+        "visibility_rules": "show_bonus",
+        "map_locations": [{ "map": "cavern", "x": 30, "y": 40 }],
+        "sections": [{ "name": "Cache", "hosted_item": "moon_key" }]
+      }
+    ]
+  }
+]

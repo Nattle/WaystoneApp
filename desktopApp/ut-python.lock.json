@@ -1,0 +1,12 @@
+{
+  "version": "3.13.15",
+  "release": "20260929",
+  "sha256": {
+    "aarch64-apple-darwin": "d66c67f16148c7454b1509c32747175f7669c8b8e105b97b92a0000d66af6e6e",
+    "x86_64-apple-darwin": "73b503a2d3f47f0601265d7936744b77dc4ee75d2a3e88a470594a014dcf6822",
+    "aarch64-unknown-linux-gnu": "3807936bef22d3e347454df4f8774c786f98c7caa5e7328425e7b40766a9cff8",
+    "x86_64-unknown-linux-gnu": "c552deaf9ed0e678dee4ccc760d6dcd7cab33f1bd43e8037123b4a4db8508e14",
+    "aarch64-pc-windows-msvc": "c609338dbee5de09cbd15d7167081295bc7ae53481af55fb5b2cd2aa8c52d44f",
+    "x86_64-pc-windows-msvc": "d11d0d4b4fefa5df09e925dbd37600457f5488a9712a82f3f0dd1ff9431c2ccf"
+  }
+}

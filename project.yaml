@@ -1,0 +1,12 @@
+modules:
+  - kotlin-build/android-support
+  - kotlin-build/androidApp
+  - kotlin-build/build-support
+  - kotlin-build/desktop-package
+  - kotlin-build/desktopApp
+  - kotlin-build/shared
+
+plugins:
+  - ./kotlin-build/android-support
+  - ./kotlin-build/build-support
+  - ./kotlin-build/desktop-package

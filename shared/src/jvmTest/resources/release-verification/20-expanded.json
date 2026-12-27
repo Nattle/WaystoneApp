@@ -1,0 +1,115 @@
+{
+  "include": "20-combat.lua",
+  "validation_scope": "scoped_shared_host_behavior_not_full_compatibility",
+  "markers": {
+    "@Overworld/Sector 6 Bottom Area": {
+      "map": "deck",
+      "x": 2039,
+      "y": 2315,
+      "resolved_sections": 5,
+      "canonical_sections": {
+        "Catacombs": {
+          "path": "@Sector 6 Catacombs/Catacombs/",
+          "location_id": 116
+        }
+      }
+    }
+  },
+  "projected_markers": [
+    {
+      "map": "deck",
+      "label": "Sector 6 Bottom Area",
+      "x": 2039,
+      "y": 2315,
+      "section": "Catacombs"
+    }
+  ],
+  "rule_cases": [
+    {
+      "label": "Attic alone cannot access data room",
+      "path": "@Sector 3 BOX Zone/Data Room/Section 0",
+      "section": true,
+      "inventory": {
+        "@Sector 3 Upper Attic": 6
+      },
+      "state": "Unavailable"
+    },
+    {
+      "label": "Charge beam alone cannot access data room",
+      "path": "@Sector 3 BOX Zone/Data Room/Section 0",
+      "section": true,
+      "inventory": {
+        "@Sector 3 Upper Attic": 6,
+        "bc": 1
+      },
+      "state": "Unavailable"
+    },
+    {
+      "label": "Charge beam and level two security open data room",
+      "path": "@Sector 3 BOX Zone/Data Room/Section 0",
+      "section": true,
+      "inventory": {
+        "@Sector 3 Upper Attic": 6,
+        "bc": 1,
+        "k2": 1
+      },
+      "state": "Accessible"
+    },
+    {
+      "label": "Diffusion missile and level two security open data room",
+      "path": "@Sector 3 BOX Zone/Data Room/Section 0",
+      "section": true,
+      "inventory": {
+        "@Sector 3 Upper Attic": 6,
+        "dm": 1,
+        "k2": 1
+      },
+      "state": "Accessible"
+    },
+    {
+      "label": "Level two security without weapon cannot access data room",
+      "path": "@Sector 3 BOX Zone/Data Room/Section 0",
+      "section": true,
+      "inventory": {
+        "@Sector 3 Upper Attic": 6,
+        "k2": 1
+      },
+      "state": "Unavailable"
+    },
+    {
+      "label": "Nightmare route requires arena section",
+      "path": "@Sector 5 Nightmare Zone Upper/Nightmare Nook/Section 0",
+      "section": true,
+      "inventory": {
+        "@Sector 5 Nightmare Hub": 6,
+        "^$canReachNightmareZoneUpper": 6,
+        "$canBallJumpAndBomb": 1
+      },
+      "state": "Unavailable"
+    },
+    {
+      "label": "Nightmare arena trailing-slash section opens route",
+      "path": "@Sector 5 Nightmare Zone Upper/Nightmare Nook/Section 0",
+      "section": true,
+      "inventory": {
+        "@Sector 5 Nightmare Hub": 6,
+        "^$canReachNightmareZoneUpper": 6,
+        "$canBallJumpAndBomb": 1,
+        "@Sector 5 Nightmare Zone Arena/Nightmare Arena/": 6
+      },
+      "state": "Accessible"
+    },
+    {
+      "label": "Nightmare alternate sequence-break route",
+      "path": "@Sector 5 Nightmare Zone Upper/Nightmare Nook/Section 0",
+      "section": true,
+      "inventory": {
+        "@Sector 5 Nightmare Hub": 6,
+        "^$canReachNightmareZoneUpper": 6,
+        "$canBombOrPowerBomb": 1,
+        "^$canSB": 5
+      },
+      "state": "SequenceBreak"
+    }
+  ]
+}

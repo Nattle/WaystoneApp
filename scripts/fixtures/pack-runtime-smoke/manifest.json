@@ -1,0 +1,10 @@
+{
+  "name": "Relay Cabinet",
+  "game_name": "Relay Cabinet",
+  "package_uid": "waystone-runtime-smoke",
+  "package_version": "1.0.0",
+  "variants": {
+    "standard": { "display_name": "Map Tracker" },
+    "items_only": { "display_name": "Items Only" }
+  }
+}

@@ -1,0 +1,7 @@
+tasks:
+  packageDesktop:
+    action: !dev.nattle.waystone.build.packageDesktop
+      classpath: ${module.runtimeClasspath}
+      output: ${taskOutputDir}
+commands:
+  - packageDesktop

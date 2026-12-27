@@ -1,0 +1,11 @@
+{
+  "tracker_default": {
+    "type": "array",
+    "orientation": "vertical",
+    "content": [
+      { "type": "itemgrid", "rows": [["relay_switch"]] },
+      { "type": "map", "maps": ["relay"] },
+      { "type": "map", "maps": ["annex"] }
+    ]
+  }
+}

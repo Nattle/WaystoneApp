@@ -1,0 +1,124 @@
+{
+  "include": "23-party.lua",
+  "validation_scope": "scoped_shared_host_behavior_not_full_compatibility",
+  "markers": {
+    "@Djose/Highroad/Highroad - South End, Behind Right Pillar (Primer)": {
+      "map": "Djose",
+      "x": 40,
+      "y": 330,
+      "resolved_sections": 1,
+      "canonical_section": "@Al Bhed Primers/Al Bhed Primer XI/Djose",
+      "location_id": 24587
+    }
+  },
+  "rule_cases": [
+    {
+      "label": "All party predicates satisfied",
+      "path": "@S.S. Liki/Encounter Sin Fin (Event)",
+      "inventory": {
+        "$hasMinimumParty|3": 1,
+        "$hasSwimmers|2": 1,
+        "$hasRanged": 1,
+        "^$CheckAccessLevel|besaid": 6,
+        "map": 1
+      },
+      "state": "Accessible"
+    },
+    {
+      "label": "Missing ranged predicate",
+      "path": "@S.S. Liki/Encounter Sin Fin (Event)",
+      "inventory": {
+        "$hasMinimumParty|3": 1,
+        "$hasSwimmers|2": 1,
+        "$hasRanged": 0,
+        "^$CheckAccessLevel|besaid": 6,
+        "map": 1
+      },
+      "state": "SequenceBreak"
+    },
+    {
+      "label": "Missing swimmer predicate",
+      "path": "@S.S. Liki/Encounter Sin Fin (Event)",
+      "inventory": {
+        "$hasMinimumParty|3": 1,
+        "$hasSwimmers|2": 0,
+        "$hasRanged": 1,
+        "^$CheckAccessLevel|besaid": 6,
+        "map": 1
+      },
+      "state": "SequenceBreak"
+    },
+    {
+      "label": "Missing party size predicate",
+      "path": "@S.S. Liki/Encounter Sin Fin (Event)",
+      "inventory": {
+        "$hasMinimumParty|3": 0,
+        "$hasSwimmers|2": 1,
+        "$hasRanged": 1,
+        "^$CheckAccessLevel|besaid": 6,
+        "map": 1
+      },
+      "state": "SequenceBreak"
+    },
+    {
+      "label": "Capture access required",
+      "path": "@Omega Ruins/Captures Post-Omega Weapon",
+      "inventory": {
+        "^$CheckAccessLevel|omegaruins": 6,
+        "@Omega Ruins": 6,
+        "omegaweapon": 1,
+        "$hasMinimumParty|3": 1
+      },
+      "state": "Unavailable"
+    },
+    {
+      "label": "Omega route with capture enabled",
+      "path": "@Omega Ruins/Captures Post-Omega Weapon",
+      "inventory": {
+        "^$CheckAccessLevel|omegaruins": 6,
+        "@Omega Ruins": 6,
+        "omegaweapon": 1,
+        "$hasMinimumParty|3": 1,
+        "@Monster Arena/Fiend Capture": 6
+      },
+      "state": "Accessible"
+    },
+    {
+      "label": "Omega route without weapon",
+      "path": "@Omega Ruins/Captures Post-Omega Weapon",
+      "inventory": {
+        "^$CheckAccessLevel|omegaruins": 6,
+        "@Omega Ruins": 6,
+        "omegaweapon": 0,
+        "$hasMinimumParty|3": 1,
+        "@Monster Arena/Fiend Capture": 6
+      },
+      "state": "Unavailable"
+    },
+    {
+      "label": "Omega route without party size is sequence break",
+      "path": "@Omega Ruins/Captures Post-Omega Weapon",
+      "inventory": {
+        "^$CheckAccessLevel|omegaruins": 6,
+        "@Omega Ruins": 6,
+        "omegaweapon": 1,
+        "$hasMinimumParty|3": 0,
+        "@Monster Arena/Fiend Capture": 6
+      },
+      "state": "SequenceBreak"
+    },
+    {
+      "label": "Inside Sin alternative with capture",
+      "path": "@Omega Ruins/Captures Post-Omega Weapon",
+      "inventory": {
+        "^$CheckAccessLevel|omegaruins": 6,
+        "@Omega Ruins": 6,
+        "omegaweapon": 0,
+        "$hasMinimumParty|3": 1,
+        "@Monster Arena/Fiend Capture": 6,
+        "@Inside Sin": 6
+      },
+      "state": "Accessible"
+    }
+  ]
+}

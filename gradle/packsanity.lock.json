@@ -1,0 +1,14 @@
+{
+  "version": "0.2.1",
+  "runtimeId": "packsanity-ut-runtime-15",
+  "archipelagoCommit": "54803be064fc7e80c4628777ed0b46a9390f255f",
+  "sha256": {
+    "ios": "5453c578160e648d21914ece20a375f8452fc258f081a9d90ef247931fe29da2",
+    "maven": "32c5cba74029c53a2ba092db2f89343eeeca06447b685a06ce28fe1d556fc8c8",
+    "lua-darwin-aarch64": "2dfc3987c02d967f19e040d1c3e6a9fd6d8055349da09f5e63bff41152294323",
+    "lua-linux-x86_64": "f5bfe5d9c9a2a0ca5cffe9df9170f835238069caad96fc8bb399a844f4210ca3"
+  },
+  "cpythonVersion": "3.13.15",
+  "adapterVersion": "19",
+  "archipelagoVersion": "0.6.8"
+}

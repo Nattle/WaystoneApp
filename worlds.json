@@ -1,0 +1,2640 @@
+[
+  {
+    "gameName": "20 Minutes Till Dawn",
+    "githubUrl": "https://github.com/SerpentAI/Archipelago",
+    "releaseTag": "20-minutes-till-dawn-v1.0.0",
+    "assetName": "twenty_minutes_till_dawn.apworld"
+  },
+  {
+    "gameName": "2048",
+    "githubUrl": "https://github.com/Ishigh1/Archipelago",
+    "assetName": "2048.apworld"
+  },
+  {
+    "gameName": "A Dance Of Fire And Ice",
+    "githubUrl": "https://github.com/ClaudeChibout/Archipelago-ADOFAI",
+    "assetName": "adofai.apworld"
+  },
+  {
+    "gameName": "A Hat in Time",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "ahit.apworld"
+  },
+  {
+    "gameName": "A Link Between Worlds",
+    "githubUrl": "https://github.com/randomsalience/albw-archipelago",
+    "assetName": "albw.apworld"
+  },
+  {
+    "gameName": "A Link to the Past",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "alttp.apworld"
+  },
+  {
+    "gameName": "A Short Hike",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "shorthike.apworld"
+  },
+  {
+    "gameName": "ActRaiser",
+    "githubUrl": "https://github.com/Happyhappyism/Archipelago",
+    "releaseTag": "apraiser_v134",
+    "assetName": "actraiser.apworld"
+  },
+  {
+    "gameName": "Adventure",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "adventure.apworld"
+  },
+  {
+    "gameName": "Against the Storm",
+    "githubUrl": "https://github.com/Ryguy-9999/ArchipelagoATS",
+    "assetName": "against_the_storm.apworld"
+  },
+  {
+    "gameName": "Age of Empires IV",
+    "githubUrl": "https://github.com/skilliard/AOE4-Archipelago"
+  },
+  {
+    "gameName": "Age of Mythology: Retold",
+    "githubUrl": "https://github.com/1-800-thewolf/AoM-Archipelago",
+    "assetName": "aom.apworld"
+  },
+  {
+    "gameName": "Alabaster Dawn",
+    "githubUrl": "https://github.com/Satisha10/AlabasterDawnAPClient",
+    "releaseTag": "v0.3.3",
+    "assetName": "alabaster_dawn.apworld"
+  },
+  {
+    "gameName": "An Untitled Story",
+    "githubUrl": "https://github.com/ThatOneGuy27/Archipelago-aus",
+    "releaseTag": "v1.5-beta",
+    "assetName": "aus.apworld"
+  },
+  {
+    "gameName": "ANIMAL WELL",
+    "githubUrl": "https://github.com/ScipioWright/Archipelago-SW",
+    "assetName": "animal_well.apworld"
+  },
+  {
+    "gameName": "Anno 1800",
+    "githubUrl": "https://github.com/Dark-Listener/ArchipelagoA1800",
+    "assetName": "a1800.apworld"
+  },
+  {
+    "gameName": "Anodyne",
+    "githubUrl": "https://github.com/PixieCatSupreme/ArchipelagoAno",
+    "assetName": "anodyne.apworld"
+  },
+  {
+    "gameName": "AP Rummy",
+    "githubUrl": "https://github.com/Miiroun/ap-rummy",
+    "assetName": "rummy.apworld"
+  },
+  {
+    "gameName": "Ape Escape",
+    "githubUrl": "https://github.com/Thedragon005/Archipelago-Ape-Escape",
+    "assetName": "apeescape.apworld",
+    "releaseTag": "v0.9.10"
+  },
+  {
+    "gameName": "Ape Escape 2",
+    "githubUrl": "https://github.com/dannybonz/ae2_archipelago",
+    "assetName": "ae2.apworld"
+  },
+  {
+    "gameName": "Ape Escape 3",
+    "githubUrl": "https://github.com/aidanii24/ae3-archipelago",
+    "assetName": "ape_escape_3.apworld"
+  },
+  {
+    "gameName": "APQuest",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "apquest.apworld"
+  },
+  {
+    "gameName": "Aquaria",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "aquaria.apworld"
+  },
+  {
+    "gameName": "Archipelacode",
+    "githubUrl": "https://github.com/ShackledMars261/Archipelago",
+    "assetName": "archipelacode.apworld"
+  },
+  {
+    "gameName": "Archipeladoku (Sudoku)",
+    "githubUrl": "https://github.com/galdiuz/archipeladoku",
+    "assetName": "archipeladoku.apworld"
+  },
+  {
+    "gameName": "Arkham Horror The Card Game",
+    "githubUrl": "https://github.com/Totox00/ap-ahlcg",
+    "assetName": "ahlcg.apworld"
+  },
+  {
+    "gameName": "Armored Core (PSX)",
+    "githubUrl": "https://github.com/JustinMarshall98/Armored-Core-PSX-Archipelago",
+    "assetName": "armoredcore.apworld"
+  },
+  {
+    "gameName": "Armored Core 3",
+    "githubUrl": "https://github.com/Aleksandylmao/Armored-Core-3-PCSX2-Archipelago",
+    "assetName": "armoredcore3.apworld"
+  },
+  {
+    "gameName": "Arzette: The Jewel of Faramore",
+    "githubUrl": "https://github.com/nicolasberube/Arzette_Randomizer",
+    "assetName": "arzette.apworld"
+  },
+  {
+    "gameName": "Astalon",
+    "githubUrl": "https://github.com/drtchops/Archipelago-Astalon",
+    "assetName": "astalon.apworld"
+  },
+  {
+    "gameName": "Atlyss",
+    "githubUrl": "https://github.com/Blitz0070/ATLYSS-Archipelago",
+    "assetName": "atlyss.apworld",
+    "releaseTag": "v0.2.2"
+  },
+  {
+    "gameName": "Autopelago",
+    "githubUrl": "https://github.com/airbreather/Archipelago",
+    "assetName": "autopelago.apworld"
+  },
+  {
+    "gameName": "Axiom Verge",
+    "githubUrl": "https://github.com/mail-liam/Archipelago",
+    "assetName": "axiomverge.apworld"
+  },
+  {
+    "gameName": "Balatro",
+    "githubUrl": "https://github.com/BurndiL/BalatroAP",
+    "assetName": "balatro.apworld"
+  },
+  {
+    "gameName": "Baldur's Gate 3",
+    "githubUrl": "https://github.com/zane31415/ArchipelagoBG3",
+    "assetName": "bg3.apworld"
+  },
+  {
+    "gameName": "Banjo-Tooie",
+    "githubUrl": "https://github.com/jjjj12212/Archipelago-BanjoTooie",
+    "assetName": "banjo_tooie.apworld"
+  },
+  {
+    "gameName": "Bits & Bops",
+    "githubUrl": "https://github.com/xMcacutt-Archipelago/Archipelago-Bits-and-Bops",
+    "assetName": "bits_and_bops.apworld"
+  },
+  {
+    "gameName": "Black Market of Bulletphilia ~ 100th Black Market (Touhou 18.5)",
+    "githubUrl": "https://github.com/furret78/Archipelago",
+    "assetName": "th185.apworld"
+  },
+  {
+    "gameName": "Blockupelago",
+    "githubUrl": "https://github.com/StefanDucharme/blockupelago",
+    "assetName": "blockupelago.apworld"
+  },
+  {
+    "gameName": "Bloons TD6",
+    "githubUrl": "https://github.com/Matt41321/Archipelago",
+    "assetName": "bloonstd6.apworld"
+  },
+  {
+    "gameName": "Blue Fire",
+    "githubUrl": "https://github.com/Nebulea-dev/Archipelago-BlueFire",
+    "releaseTag": "0.4.0",
+    "assetName": "bluefire.apworld"
+  },
+  {
+    "gameName": "Bomberman 64",
+    "githubUrl": "https://github.com/Happyhappyism/Bomberman-64-Archipelago",
+    "assetName": "bomberman_64.apworld"
+  },
+  {
+    "gameName": "Bomberman Quest",
+    "githubUrl": "https://github.com/Happyhappyism/Bomberman-Quest-Archipelago",
+    "assetName": "bomberman_quest.apworld"
+  },
+  {
+    "gameName": "Bomberman The Second Attack",
+    "githubUrl": "https://github.com/Happyhappyism/Bomberman-The-Second-Attack-Archipelago",
+    "assetName": "bomberman_tsa.apworld"
+  },
+  {
+    "gameName": "Borderlands 2",
+    "githubUrl": "https://github.com/EdricY/Bouncy-Loot-God",
+    "assetName": "borderlands2.apworld",
+    "releaseTag": "v0.5.5"
+  },
+  {
+    "gameName": "Brave Fencer Musashi",
+    "githubUrl": "https://github.com/AegeusEvander/Brave-Fencer-Musashi-AP-World",
+    "assetName": "bfm.apworld"
+  },
+  {
+    "gameName": "Burnout 3: Takedown",
+    "githubUrl": "https://github.com/Metasura/Burnout3Archipelago",
+    "releaseTag": "0.0.6",
+    "assetName": "burnout3.apworld"
+  },
+  {
+    "gameName": "Candy Box 2",
+    "githubUrl": "https://github.com/vicr123/Archipelago",
+    "assetName": "candybox2.apworld"
+  },
+  {
+    "gameName": "CartogrAP",
+    "githubUrl": "https://github.com/xMcacutt-Archipelago/CartogrAP"
+  },
+  {
+    "gameName": "Castlevania - Aria of Sorrow",
+    "githubUrl": "https://github.com/anonymous-heap/Archipelago",
+    "releaseTag": "cvaos-apworld-2026.08.30",
+    "assetName": "cvaos.apworld"
+  },
+  {
+    "gameName": "Castlevania - Circle of the Moon",
+    "githubUrl": "https://github.com/LiquidCat64/LiquidCatipelago",
+    "releaseTag": "cvcotm_v1",
+    "assetName": "cvcotm.apworld"
+  },
+  {
+    "gameName": "Castlevania - Harmony of Dissonance",
+    "githubUrl": "https://github.com/LiquidCat64/LiquidCatipelago",
+    "releaseTag": "cvhodis_v2.0hotfix",
+    "assetName": "cvhodis.apworld"
+  },
+  {
+    "gameName": "Castlevania: Dawn of Sorrow",
+    "githubUrl": "https://github.com/PinkSwitch/Archipelago",
+    "releaseTag": "cvdos2.0.4",
+    "assetName": "cv_dos.apworld"
+  },
+  {
+    "gameName": "Castlevania: Portrait of Ruin",
+    "githubUrl": "https://github.com/PinkSwitch/Archipelago",
+    "releaseTag": "cvpor1.3.3",
+    "assetName": "cv_por.apworld"
+  },
+  {
+    "gameName": "Cat Quest",
+    "githubUrl": "https://github.com/Nikkilites/Archipelago-CatQuest",
+    "assetName": "cat_quest.apworld"
+  },
+  {
+    "gameName": "Cave Story",
+    "githubUrl": "https://github.com/kl3cks7r/CaveStoryArchipelago",
+    "assetName": "cave_story.apworld"
+  },
+  {
+    "gameName": "Cavern of Dreams",
+    "githubUrl": "https://github.com/wu4/Archipelago",
+    "assetName": "cavern_of_dreams.apworld"
+  },
+  {
+    "gameName": "Celeste",
+    "githubUrl": "https://github.com/PoryGoneDev/Celeste-Archipelago-Open-World",
+    "assetName": "celeste_open_world.apworld"
+  },
+  {
+    "gameName": "Celeste 64",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "celeste64.apworld"
+  },
+  {
+    "gameName": "Chained Echoes",
+    "githubUrl": "https://github.com/Samupo/ChainedEchoesAPWorld",
+    "assetName": "chainedechoes.apworld"
+  },
+  {
+    "gameName": "ChecksMate",
+    "githubUrl": "https://github.com/chesslogic/chessv",
+    "releaseTag": "v0.3.2",
+    "assetName": "checksmate.apworld"
+  },
+  {
+    "gameName": "Chests 'n' Keys",
+    "githubUrl": "https://github.com/not-aoyama/ChestsNKeys-Web",
+    "assetName": "chests_n_keys.apworld",
+    "releaseTag": "v0.3.0"
+  },
+  {
+    "gameName": "Choo-Choo Charles",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "cccharles.apworld"
+  },
+  {
+    "gameName": "Chrono Trigger: Jets of Time",
+    "githubUrl": "https://github.com/Anguirel86/Archipelago",
+    "releaseTag": "v0.0.4",
+    "assetName": "ctjot.apworld"
+  },
+  {
+    "gameName": "Civilization V",
+    "githubUrl": "https://github.com/1313e/Civ-V-AP-World",
+    "assetName": "civv.apworld"
+  },
+  {
+    "gameName": "Civilization VI",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "civ_6.apworld"
+  },
+  {
+    "gameName": "Clair Obscur Expedition 33",
+    "githubUrl": "https://github.com/Demorck/ClairObscur_APWorld",
+    "assetName": "clair_obscur.apworld"
+  },
+  {
+    "gameName": "CloverPit",
+    "githubUrl": "https://github.com/Syntheal/CloverPit.Archipelago",
+    "assetName": "cloverpit.apworld"
+  },
+  {
+    "gameName": "Codeforces",
+    "githubUrl": "https://github.com/glipR/Archipelago",
+    "assetName": "codeforces.apworld"
+  },
+  {
+    "gameName": "Commander Keen in Goodbye, Galaxy",
+    "githubUrl": "https://github.com/Joxtacy/Archipelago-Keen",
+    "assetName": "keen.apworld"
+  },
+  {
+    "gameName": "Content Warning",
+    "githubUrl": "https://github.com/Jakeodude/cw-apworld",
+    "assetName": "content_warning.apworld"
+  },
+  {
+    "gameName": "Control (Ultimate Edition)",
+    "githubUrl": "https://github.com/Alias-Cynestal/Archipelago",
+    "assetName": "control.apworld"
+  },
+  {
+    "gameName": "CornKidz64",
+    "githubUrl": "https://github.com/Cyb3RGER/cornkidz64_apworld",
+    "assetName": "cornkidz64.apworld"
+  },
+  {
+    "gameName": "corru.observer",
+    "githubUrl": "https://github.com/Adrthegamedev/ArchipelagoCorruObserver",
+    "assetName": "corruobserver.apworld"
+  },
+  {
+    "gameName": "Crash Bandicoot 2: Cortex Strikes Back",
+    "githubUrl": "https://github.com/Sim10XXX/C2AP",
+    "releaseTag": "v0.4.1",
+    "assetName": "crash2.apworld"
+  },
+  {
+    "gameName": "Crash Bash",
+    "githubUrl": "https://github.com/JustinMarshall98/Crash-Bash-PSX-Archipelago",
+    "assetName": "crashbash.apworld"
+  },
+  {
+    "gameName": "Crash Team Racing",
+    "githubUrl": "https://github.com/dowlle/ctr-native-ap",
+    "releaseTag": "v0.4.0-alpha3",
+    "assetName": "ctr.apworld"
+  },
+  {
+    "gameName": "CrossCode",
+    "githubUrl": "https://github.com/CodeTriangle/CCMultiworldRandomizer",
+    "assetName": "crosscode.apworld"
+  },
+  {
+    "gameName": "Crosswords",
+    "githubUrl": "https://github.com/jm771/apworld_crossword",
+    "assetName": "crossword.apworld"
+  },
+  {
+    "gameName": "Crypt of the NecroDancer",
+    "githubUrl": "https://github.com/lastingParadox/Archipelago-CotND",
+    "assetName": "cotnd.apworld"
+  },
+  {
+    "gameName": "Crystal Project",
+    "githubUrl": "https://github.com/Emerassi/CrystalProjectAPWorld",
+    "assetName": "crystal_project.apworld"
+  },
+  {
+    "gameName": "Crystalis",
+    "githubUrl": "https://github.com/Ars-Ignis/Archipelago",
+    "releaseTag": "v3.0.2-Crystalis",
+    "assetName": "crystalis.apworld"
+  },
+  {
+    "gameName": "Cuphead",
+    "githubUrl": "https://github.com/JKLeckr/Archipelago-cuphead",
+    "assetName": "cuphead.apworld"
+  },
+  {
+    "gameName": "Cursed Mario 64",
+    "githubUrl": "https://github.com/IncidiousJacob/Cursed-Mario-64",
+    "assetName": "Cursed_Mario_64.apworld"
+  },
+  {
+    "gameName": "Custom Robo",
+    "githubUrl": "https://github.com/Metaruler/ArchipelagoCR",
+    "releaseTag": "V1.0",
+    "assetName": "custom_robo.apworld"
+  },
+  {
+    "gameName": "Cyber Hook",
+    "githubUrl": "https://github.com/PieOrPi/CyberHookAPWorld",
+    "assetName": "cyberhook.apworld"
+  },
+  {
+    "gameName": "Dark Cloud 1",
+    "githubUrl": "https://github.com/Lizardman175/DC1AP",
+    "releaseTag": "v0.6.0",
+    "assetName": "dc1.apworld"
+  },
+  {
+    "gameName": "Dark Souls III",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "dark_souls_3.apworld"
+  },
+  {
+    "gameName": "Dark Souls Remastered",
+    "githubUrl": "https://github.com/tathxo/DSAP",
+    "assetName": "dsr.apworld",
+    "releaseTag": "v0.2.6"
+  },
+  {
+    "gameName": "Deadlock",
+    "githubUrl": "https://github.com/ArchipelagoBrad/deadlockipelago",
+    "assetName": "deadlock.apworld"
+  },
+  {
+    "gameName": "Death's Door",
+    "githubUrl": "https://github.com/Chris-Is-Awesome/DDArchipelagoRandomizer",
+    "assetName": "deaths_door.apworld"
+  },
+  {
+    "gameName": "Deathbulge Battle of the Bands",
+    "githubUrl": "https://github.com/neverhelios/Archipelago",
+    "assetName": "deathbulge.apworld"
+  },
+  {
+    "gameName": "Deep Rock Galactic",
+    "githubUrl": "https://github.com/Cousinit117/Deep-Rock-Galactic-AP",
+    "assetName": "deep_rock_galactic.apworld"
+  },
+  {
+    "gameName": "DELTARUNE",
+    "githubUrl": "https://github.com/theemeraldsword85/DELTARUNEAP",
+    "assetName": "deltarune.apworld"
+  },
+  {
+    "gameName": "Derail Valley",
+    "githubUrl": "https://github.com/Bacucysone/DvMod-Randomizer",
+    "releaseTag": "v0.5.0",
+    "assetName": "derail_valley.apworld"
+  },
+  {
+    "gameName": "Devil May Cry 3 (Special Edition)",
+    "githubUrl": "https://github.com/AshIndigo/Archipelago",
+    "assetName": "dmc3.apworld"
+  },
+  {
+    "gameName": "Dicey Dungeons",
+    "githubUrl": "https://github.com/Fylcoast/AP_diceydungeons",
+    "assetName": "diceydungeons.apworld"
+  },
+  {
+    "gameName": "Diddy Kong Racing",
+    "githubUrl": "https://github.com/zakwiz/DiddyKongRacingAP",
+    "assetName": "diddy_kong_racing.apworld"
+  },
+  {
+    "gameName": "Digimon World",
+    "githubUrl": "https://github.com/ArsonAssassin/DWAP",
+    "assetName": "dw1.apworld",
+    "releaseTag": "0.3.11"
+  },
+  {
+    "gameName": "Divinity: Original Sin 2",
+    "githubUrl": "https://github.com/Intaiachi/ArchipelagoDOS2",
+    "assetName": "dos2.apworld"
+  },
+  {
+    "gameName": "DLCQuest",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "dlcquest.apworld"
+  },
+  {
+    "gameName": "Dome Keeper",
+    "githubUrl": "https://github.com/Arrcival/ArchipelagoDK",
+    "assetName": "dome_keeper.apworld"
+  },
+  {
+    "gameName": "Don't Starve Together",
+    "githubUrl": "https://github.com/DragonWolfLeo/Archipelago-DST",
+    "assetName": "dontstarvetogether.apworld"
+  },
+  {
+    "gameName": "Donkey Kong 64",
+    "githubUrl": "https://github.com/2dos/DK64-Randomizer-Dev",
+    "assetName": "dk64.apworld"
+  },
+  {
+    "gameName": "Donkey Kong 64",
+    "githubUrl": "https://github.com/2dos/DK64-Randomizer-Release",
+    "assetName": "dk64.apworld"
+  },
+  {
+    "gameName": "Donkey Kong Country",
+    "githubUrl": "https://github.com/TheLX5/Archipelago",
+    "releaseTag": "dkc-v1.2.3",
+    "assetName": "dkc.apworld"
+  },
+  {
+    "gameName": "Donkey Kong Country 2",
+    "githubUrl": "https://github.com/TheLX5/Archipelago",
+    "releaseTag": "dkc2-v3.1.4",
+    "assetName": "dkc2.apworld"
+  },
+  {
+    "gameName": "Donkey Kong Country 3",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "dkc3.apworld"
+  },
+  {
+    "gameName": "Donkey Kong Country Returns",
+    "githubUrl": "https://github.com/CallmeZewo/DKCR_APWorld",
+    "assetName": "donkey_kong_country_returns.apworld",
+    "releaseTag": "v0.1.2-beta"
+  },
+  {
+    "gameName": "Donkey Kong Toluca",
+    "githubUrl": "https://github.com/TheLX5/Archipelago",
+    "assetName": "dktoluca.apworld",
+    "releaseTag": "toluca-v1.0.3"
+  },
+  {
+    "gameName": "DOOM 1993",
+    "githubUrl": "https://github.com/Daivuk/apdoom",
+    "releaseTag": "1.1.0",
+    "assetName": "doom_1993.apworld"
+  },
+  {
+    "gameName": "DOOM II",
+    "githubUrl": "https://github.com/Daivuk/apdoom",
+    "releaseTag": "1.1.0",
+    "assetName": "doom_ii.apworld"
+  },
+  {
+    "gameName": "Dracomino",
+    "githubUrl": "https://github.com/DragonWolfLeo/DracominoAPWorld",
+    "assetName": "dracomino.apworld"
+  },
+  {
+    "gameName": "Dragon Ball Z: Budokai 3",
+    "githubUrl": "https://github.com/z3xox/Budokai3AP",
+    "assetName": "budokai3.apworld"
+  },
+  {
+    "gameName": "Dragon Ball Z: Budokai Tenkaichi 2",
+    "githubUrl": "https://github.com/z3xox/Tenkaichi2AP",
+    "assetName": "budokai_tenkaichi2.apworld"
+  },
+  {
+    "gameName": "Dragon Quest 2",
+    "githubUrl": "https://github.com/BigBomba88/Archipelago",
+    "assetName": "dq2.apworld"
+  },
+  {
+    "gameName": "Dragon Quest IX",
+    "githubUrl": "https://github.com/kid2407/ArchipelagoDQIX",
+    "assetName": "dqix.apworld"
+  },
+  {
+    "gameName": "Dragon Quest Monsters 2",
+    "githubUrl": "https://github.com/Whizzlefern/Archipelago",
+    "assetName": "dqm2.apworld",
+    "releaseTag": "dqm2-v0.0.4"
+  },
+  {
+    "gameName": "Dragon Warrior",
+    "githubUrl": "https://github.com/Serpikmin/Archipelago-DragonWarrior",
+    "assetName": "dragon_warrior.apworld"
+  },
+  {
+    "gameName": "DREDGE",
+    "githubUrl": "https://github.com/alextric234/ArchipelagoDredge",
+    "assetName": "dredge.apworld"
+  },
+  {
+    "gameName": "Duck Game",
+    "githubUrl": "https://github.com/Marsavue/Archipelago-DuckGame",
+    "assetName": "duckgame.apworld"
+  },
+  {
+    "gameName": "Dyson Sphere Program",
+    "githubUrl": "https://github.com/BloodStainedCrow/Archipelago-DSP",
+    "assetName": "dsp.apworld",
+    "releaseTag": "v0.2.0rc4"
+  },
+  {
+    "gameName": "EarthBound",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "earthbound.apworld"
+  },
+  {
+    "gameName": "Easy Delivery Co.",
+    "githubUrl": "https://github.com/Aeromaze/Archipelago",
+    "releaseTag": "v0.2.3",
+    "assetName": "easy_delivery_co.apworld"
+  },
+  {
+    "gameName": "EldenRing",
+    "githubUrl": "https://github.com/thefifthmatt/SoulsRandomizers",
+    "releaseTag": "eldenring-ap-0.2.0",
+    "assetName": "eldenring.apworld"
+  },
+  {
+    "gameName": "Elementipelago",
+    "githubUrl": "https://github.com/peppidesu/elementipelago",
+    "assetName": "elementipelago.apworld"
+  },
+  {
+    "gameName": "Empire Earth",
+    "githubUrl": "https://github.com/povka/EmpireEarthArchipelago",
+    "assetName": "empire_earth.apworld",
+    "sourceCommit": "58c2480ee474eaa89e11902cdd878186cb823603"
+  },
+  {
+    "gameName": "Ender Lilies",
+    "githubUrl": "https://github.com/Trexounay/EnderLilies.Archipelago",
+    "releaseTag": "enderlilies-v0.8",
+    "assetName": "enderlilies.apworld"
+  },
+  {
+    "gameName": "Enter the Gungeon",
+    "githubUrl": "https://github.com/MaoBoulve/ArchipelaGunAPWorld",
+    "assetName": "enter_the_gungeon.apworld"
+  },
+  {
+    "gameName": "Etrian Odyssey (DS)",
+    "githubUrl": "https://github.com/TheMasterZelda/Etrian_Odyssey_1_Archipelago",
+    "assetName": "etrian_odyssey.apworld"
+  },
+  {
+    "gameName": "Everhood 2",
+    "githubUrl": "https://github.com/DeamonHunter/ArchipelagoEverhood2",
+    "assetName": "everhood_2.apworld"
+  },
+  {
+    "gameName": "Evolve Incremental",
+    "githubUrl": "https://github.com/The1stBurb/EvolveAPWorld",
+    "assetName": "evolve.apworld"
+  },
+  {
+    "gameName": "Factorio Platformer",
+    "githubUrl": "https://github.com/lepideble/factorio-apworld",
+    "assetName": "factorio_platformer.apworld"
+  },
+  {
+    "gameName": "Factorio w/ Bob's Mods",
+    "githubUrl": "https://github.com/Osiris32-and-a-half/BobFactorioAP",
+    "releaseTag": "V2.2.6",
+    "assetName": "factorio_bobs.apworld"
+  },
+  {
+    "gameName": "Factorio: Space Age",
+    "githubUrl": "https://github.com/thejoshwolfe/Archipelago",
+    "assetName": "factorio_space_age.apworld"
+  },
+  {
+    "gameName": "Faxanadu",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "faxanadu.apworld"
+  },
+  {
+    "gameName": "Fez",
+    "githubUrl": "https://github.com/nhyldmar/fez-ap",
+    "assetName": "fez.apworld",
+    "releaseTag": "v0.6.1"
+  },
+  {
+    "gameName": "Final Fantasy",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "ff1.apworld"
+  },
+  {
+    "gameName": "Final Fantasy 12 Open World",
+    "githubUrl": "https://github.com/Bartz24/Archipelago",
+    "assetName": "ff12_open_world.apworld"
+  },
+  {
+    "gameName": "Final Fantasy IV Free Enterprise",
+    "githubUrl": "https://github.com/Rosalie-A/Archipelago",
+    "releaseTag": "FFIV-AP-v7",
+    "assetName": "ff4fe.apworld"
+  },
+  {
+    "gameName": "Final Fantasy Mystic Quest",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "ffmq.apworld"
+  },
+  {
+    "gameName": "Final Fantasy Tactics A2: Grimoire of the Rift",
+    "githubUrl": "https://github.com/Rurusachi/Archipelago",
+    "releaseTag": "FFTA2_0.0.9",
+    "assetName": "ffta2.apworld"
+  },
+  {
+    "gameName": "Final Fantasy Tactics Ivalice Island",
+    "githubUrl": "https://github.com/Rosalie-A/Archipelago",
+    "releaseTag": "FFT-v0.4.0",
+    "assetName": "fftii.apworld"
+  },
+  {
+    "gameName": "Final Fantasy VII",
+    "githubUrl": "https://github.com/blazerwazey/FF7pelago",
+    "releaseTag": "v0.0.4",
+    "assetName": "ff7.apworld"
+  },
+  {
+    "gameName": "Final Fantasy X",
+    "githubUrl": "https://github.com/FFX-AP/Archipelago",
+    "assetName": "ffx.apworld"
+  },
+  {
+    "gameName": "Final Fantasy XII Trial Mode",
+    "githubUrl": "https://github.com/silasary/Archipelago",
+    "releaseTag": "ffxiitm-0.0.10",
+    "assetName": "ffxiitm.apworld"
+  },
+  {
+    "gameName": "Final Fantasy XIII-2",
+    "githubUrl": "https://github.com/MLSTRM/ArchipelagoFF132",
+    "assetName": "ff132.apworld"
+  },
+  {
+    "gameName": "Fire Emblem: The Sacred Stones",
+    "githubUrl": "https://github.com/CT075/Archipelago",
+    "assetName": "fe8.apworld"
+  },
+  {
+    "gameName": "FLARE NUINUI QUEST",
+    "githubUrl": "https://github.com/StellatedCUBE/NuinuiArchipelago",
+    "releaseTag": "v0.9.3",
+    "assetName": "fnnq.apworld"
+  },
+  {
+    "gameName": "FNAF World",
+    "githubUrl": "https://github.com/EviVirus/Archipelago-FNaFW-FFPS",
+    "assetName": "fnafw.apworld"
+  },
+  {
+    "gameName": "Freedom Planet 2",
+    "githubUrl": "https://github.com/Knuxfan24/Freedom-Planet-2-Archipelago",
+    "releaseTag": "m0.0.2",
+    "assetName": "manual_freedomplanet2_knuxfan24.apworld"
+  },
+  {
+    "gameName": "Frogmonster",
+    "githubUrl": "https://github.com/Rooby-Roo/FrogmonsterAPWorld",
+    "assetName": "frogmonster.apworld"
+  },
+  {
+    "gameName": "Funi Raccoon Game",
+    "githubUrl": "https://github.com/Jeffdev-Archipelago-Implementations/Archipelago-Funi",
+    "assetName": "funi_raccoon.apworld"
+  },
+  {
+    "gameName": "Garfield Kart: Furious Racing",
+    "githubUrl": "https://github.com/FeluciaPS/Archipelago",
+    "assetName": "garfkart.apworld"
+  },
+  {
+    "gameName": "Gato Roboto",
+    "githubUrl": "https://github.com/Ravenmist-Games/Gato-Roboto-APWorld",
+    "assetName": "gatoroboto.apworld"
+  },
+  {
+    "gameName": "Gato Roboto B-Side",
+    "githubUrl": "https://github.com/Nitroxyz/Gato-Roboto-B-Side-Archipelago",
+    "assetName": "gatoroboto_b_side.apworld"
+  },
+  {
+    "gameName": "Gauntlet Legends",
+    "githubUrl": "https://github.com/jamesbrq/GauntletLegendsAP",
+    "releaseTag": "Alpha-4",
+    "assetName": "gauntlet_legends.apworld"
+  },
+  {
+    "gameName": "GBAPQuest",
+    "githubUrl": "https://github.com/Meliacci/Archipelago",
+    "releaseTag": "GBAPQuestV0.1.0",
+    "assetName": "gbapquest.apworld"
+  },
+  {
+    "gameName": "Glover",
+    "githubUrl": "https://github.com/Smg065/GloverArchipelago",
+    "assetName": "glover.apworld"
+  },
+  {
+    "gameName": "Gnosia",
+    "githubUrl": "https://github.com/Mat8071/Gnosia-Archipelago-Randomizer",
+    "assetName": "gnosia.apworld"
+  },
+  {
+    "gameName": "Golden Sun: The Lost Age",
+    "githubUrl": "https://github.com/cjmang/Archipelago",
+    "assetName": "gstla.apworld"
+  },
+  {
+    "gameName": "Grapple Dog",
+    "githubUrl": "https://github.com/ProfDeCube-org/Archipelago-GrappleDog",
+    "assetName": "grappledog.apworld"
+  },
+  {
+    "gameName": "Gravity Circuit",
+    "githubUrl": "https://github.com/MuratDev41/gravity-circuit-ap",
+    "releaseTag": "v1.1.1",
+    "assetName": "gravity_circuit.apworld"
+  },
+  {
+    "gameName": "Grim Dawn",
+    "githubUrl": "https://github.com/routhken/Archipelago",
+    "assetName": "grim_dawn.apworld"
+  },
+  {
+    "gameName": "GTFO",
+    "githubUrl": "https://github.com/RoboRyGuy/Archipelago-GTFO",
+    "assetName": "gtfo.apworld"
+  },
+  {
+    "gameName": "Hacknet",
+    "githubUrl": "https://github.com/AutumnRivers/Archipelago-Hacknet",
+    "assetName": "hacknet.apworld"
+  },
+  {
+    "gameName": "Hades",
+    "githubUrl": "https://github.com/NaixGames/Polycosmos",
+    "assetName": "hades.apworld",
+    "releaseTag": "0.16.3"
+  },
+  {
+    "gameName": "Half-Life (Sven Co-op)",
+    "githubUrl": "https://github.com/barretg/hl1-sven-ap",
+    "assetName": "half_life_sven.apworld"
+  },
+  {
+    "gameName": "Hammerwatch",
+    "githubUrl": "https://github.com/Parcosmic/Hammerwatch-Archipelago",
+    "assetName": "hammerwatch.apworld"
+  },
+  {
+    "gameName": "HASTE: Broken Worlds",
+    "githubUrl": "https://github.com/WritingHusky/haste_apworld",
+    "assetName": "haste.apworld"
+  },
+  {
+    "gameName": "Hatsune Miku: Project Diva Megamix+",
+    "githubUrl": "https://github.com/Cynichill/DivaAPworld",
+    "assetName": "megamix.apworld"
+  },
+  {
+    "gameName": "Hello Kitty: Roller Rescue",
+    "githubUrl": "https://github.com/richarm4/Archipelago",
+    "releaseTag": "hkrr-0.1.0",
+    "assetName": "hkrr.apworld"
+  },
+  {
+    "gameName": "Here Comes Niko!",
+    "githubUrl": "https://github.com/niieli/Niko-Archipelago",
+    "assetName": "hcniko.apworld"
+  },
+  {
+    "gameName": "Heretic",
+    "githubUrl": "https://github.com/Daivuk/apdoom",
+    "releaseTag": "1.1.0",
+    "assetName": "heretic.apworld"
+  },
+  {
+    "gameName": "Hexcells Infinite",
+    "githubUrl": "https://github.com/Heaxeus/Archipelago",
+    "assetName": "hexcells_infinite.apworld"
+  },
+  {
+    "gameName": "HITMAN World of Assassination",
+    "githubUrl": "https://github.com/BenDipp/Archipelago",
+    "assetName": "hitman_woa.apworld"
+  },
+  {
+    "gameName": "Holo8",
+    "githubUrl": "https://github.com/KitLemonfoot/ArchipelagoHolo8",
+    "assetName": "holo8.apworld"
+  },
+  {
+    "gameName": "Hot Lava",
+    "githubUrl": "https://github.com/Bongo9911/HotLavaAPWorld",
+    "assetName": "hot_lava.apworld"
+  },
+  {
+    "gameName": "Hunie Pop",
+    "githubUrl": "https://github.com/DotsofdarknessArchipelago/HuniePopArchipelago",
+    "assetName": "huniepop.apworld"
+  },
+  {
+    "gameName": "Hunie Pop 2",
+    "githubUrl": "https://github.com/DotsofdarknessArchipelago/HuniePop2Archipelago",
+    "assetName": "huniepop2.apworld"
+  },
+  {
+    "gameName": "Hylics 2",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "hylics2.apworld"
+  },
+  {
+    "gameName": "Hyperdimension Neptunia Re;Birth3 V Generation",
+    "githubUrl": "https://github.com/vegemiiBG/Archipelago-NepRb3",
+    "assetName": "nep_rb3.apworld"
+  },
+  {
+    "gameName": "Hytale",
+    "githubUrl": "https://github.com/LucasRenaudineau/hytelago",
+    "assetName": "Hytale.apworld"
+  },
+  {
+    "gameName": "ICEwall",
+    "githubUrl": "https://github.com/System-of-Root/ICEwallAPword",
+    "assetName": "icewall.apworld"
+  },
+  {
+    "gameName": "Iji",
+    "githubUrl": "https://github.com/Minish-Link/Iji-Archipelago",
+    "assetName": "iji.apworld"
+  },
+  {
+    "gameName": "Inscryption",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "inscryption.apworld"
+  },
+  {
+    "gameName": "Isles Of Sea And Sky",
+    "githubUrl": "https://github.com/cuberyl-catastrophe/Archipelago",
+    "assetName": "isles_of_sea_and_sky.apworld"
+  },
+  {
+    "gameName": "Ittle Dew 2",
+    "githubUrl": "https://github.com/Extra-2-Dew/ArchipelagoRandomizer",
+    "assetName": "ittle_dew_2.apworld"
+  },
+  {
+    "gameName": "Jak 3",
+    "githubUrl": "https://github.com/Blake645/Archipelago",
+    "assetName": "jak3.apworld"
+  },
+  {
+    "gameName": "Jak and Daxter: The Precursor Legacy",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "jakanddaxter.apworld"
+  },
+  {
+    "gameName": "Jak II",
+    "githubUrl": "https://github.com/narramoment/Archipelago",
+    "assetName": "jakii.apworld"
+  },
+  {
+    "gameName": "Jigsaw Puzzle for Archipelago",
+    "githubUrl": "https://github.com/spineraks-org/ArchipelagoJigsaw",
+    "assetName": "jigsaw.apworld"
+  },
+  {
+    "gameName": "K-On! After School Live!!",
+    "githubUrl": "https://github.com/dannybonz/k-on_archipelago",
+    "assetName": "kon.apworld"
+  },
+  {
+    "gameName": "Keep Talking and Nobody Explodes",
+    "githubUrl": "https://github.com/GreenPower713/Archipelago",
+    "assetName": "ktane.apworld"
+  },
+  {
+    "gameName": "Kerbal Space Program",
+    "githubUrl": "https://github.com/nickdavies/Archipelago",
+    "assetName": "ksp1.apworld"
+  },
+  {
+    "gameName": "KeyWe",
+    "githubUrl": "https://github.com/xMcacutt-Archipelago/Archipelago-KeyWe",
+    "assetName": "keywe.apworld"
+  },
+  {
+    "gameName": "Kindergarten 2",
+    "githubUrl": "https://github.com/agilbert1412/Archipelagarten",
+    "assetName": "kindergarten_2.apworld",
+    "releaseTag": "1.1.3"
+  },
+  {
+    "gameName": "Kingdom Hearts",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "kh1.apworld"
+  },
+  {
+    "gameName": "Kingdom Hearts 2",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "kh2.apworld"
+  },
+  {
+    "gameName": "Kingdom Hearts Dream Drop Distance",
+    "githubUrl": "https://github.com/LuxMake/Archipelago-KHDDD",
+    "assetName": "khddd.apworld"
+  },
+  {
+    "gameName": "Kingdom Hearts: Birth by Sleep Final Mix",
+    "githubUrl": "https://github.com/gaithernOrg/ArchipelagoKHBBS",
+    "assetName": "khbbs.apworld"
+  },
+  {
+    "gameName": "Kingdom Hearts: Chain of Memories (GBA)",
+    "githubUrl": "https://github.com/gaithernOrg/ArchipelagoKHCOM",
+    "assetName": "khcom.apworld"
+  },
+  {
+    "gameName": "Kingdom Hearts: RE Chain of Memories",
+    "githubUrl": "https://github.com/gaithernOrg/ArchipelagoKHRECOM",
+    "assetName": "khrecom.apworld"
+  },
+  {
+    "gameName": "Kirby & The Amazing Mirror",
+    "githubUrl": "https://github.com/hasherwi/Archipelago-kirbyam",
+    "assetName": "kirbyam.apworld"
+  },
+  {
+    "gameName": "Kirby 64 - The Crystal Shards",
+    "githubUrl": "https://github.com/Silvris/Archipelago",
+    "releaseTag": "k64_0.3.2",
+    "assetName": "k64.apworld"
+  },
+  {
+    "gameName": "Kirby Air Ride",
+    "githubUrl": "https://github.com/DeDeDeK/KARchipelago",
+    "assetName": "kirby_air_ride.apworld"
+  },
+  {
+    "gameName": "Kirby Super Star",
+    "githubUrl": "https://github.com/Silvris/Archipelago",
+    "assetName": "kss.apworld",
+    "releaseTag": "kss_0.1.9"
+  },
+  {
+    "gameName": "Kirby's Dream Land 3",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "kdl3.apworld"
+  },
+  {
+    "gameName": "La-Mulana 2",
+    "githubUrl": "https://github.com/Crownmuri/Archipelago",
+    "assetName": "lamulana2.apworld"
+  },
+  {
+    "gameName": "Layer8Problem",
+    "githubUrl": "https://github.com/TheZockerBrain069/Layer8Problem-AP",
+    "assetName": "layer8problem.apworld"
+  },
+  {
+    "gameName": "LEGO Batman: The Video Game",
+    "githubUrl": "https://github.com/ZAPaDASH04/LEGO-Batman-APworld",
+    "assetName": "lego_batman_1.apworld"
+  },
+  {
+    "gameName": "LEGO Rock Raiders/Manic Miners",
+    "githubUrl": "https://github.com/fogmike/Archipelago_ManicMiners",
+    "assetName": "manicminers.apworld"
+  },
+  {
+    "gameName": "Lego Star Wars: The Complete Saga",
+    "githubUrl": "https://github.com/Mysteryem/Archipelago-TCS",
+    "assetName": "lego_star_wars_tcs.apworld"
+  },
+  {
+    "gameName": "Lethal Company",
+    "githubUrl": "https://github.com/T0r1nn/APLC",
+    "assetName": "lethal_company.apworld"
+  },
+  {
+    "gameName": "Lies Of P",
+    "githubUrl": "https://github.com/Xtruh/LiesOfAP",
+    "assetName": "liesofp.apworld",
+    "releaseTag": "0.1.7"
+  },
+  {
+    "gameName": "Lil Gator Game",
+    "githubUrl": "https://github.com/natronium/GatorArchipelago",
+    "assetName": "lil_gator_game.apworld"
+  },
+  {
+    "gameName": "Little Witch Nobeta",
+    "githubUrl": "https://github.com/danielgruethling/Archipelago",
+    "assetName": "little_witch_nobeta.apworld"
+  },
+  {
+    "gameName": "Loonyland",
+    "githubUrl": "https://github.com/AutomaticFrenzy/Archipelago",
+    "assetName": "loonyland.apworld"
+  },
+  {
+    "gameName": "Loonyland: Halloween Hill",
+    "githubUrl": "https://github.com/AutomaticFrenzy/Archipelago",
+    "assetName": "loonyland.apworld"
+  },
+  {
+    "gameName": "Lost Kingdoms II",
+    "githubUrl": "https://github.com/cokeman5/LK2Archipelago",
+    "assetName": "LostKingdoms2.apworld",
+    "releaseTag": "V0.2.12"
+  },
+  {
+    "gameName": "Luigi's Mansion",
+    "githubUrl": "https://github.com/BootsinSoots/Archipelago",
+    "assetName": "luigismansion.apworld"
+  },
+  {
+    "gameName": "Lunacid",
+    "githubUrl": "https://github.com/Witchybun/LunacidAPClient",
+    "assetName": "lunacid.apworld"
+  },
+  {
+    "gameName": "Majora's Mask Recompiled",
+    "githubUrl": "https://github.com/RecompRando/MMRecompRando",
+    "releaseTag": "v0.9.5a",
+    "assetName": "mm_recomp.apworld"
+  },
+  {
+    "gameName": "Mario & Luigi Superstar Saga",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "mlss.apworld"
+  },
+  {
+    "gameName": "Mario is Missing (SNES)",
+    "githubUrl": "https://github.com/TheRealSolidusSnake/Mario-Is-Missing",
+    "assetName": "mariomissing.apworld"
+  },
+  {
+    "gameName": "Mario Kart 64",
+    "githubUrl": "https://github.com/Edsploration/MK64-Archipelago",
+    "assetName": "mk64.apworld"
+  },
+  {
+    "gameName": "Mario Kart Double Dash",
+    "githubUrl": "https://github.com/aXu-AP/archipelago-double-dash",
+    "assetName": "mario_kart_double_dash.apworld"
+  },
+  {
+    "gameName": "Mario Party Advance",
+    "githubUrl": "https://github.com/etherware-novice/candypelago",
+    "assetName": "mpadv.apworld"
+  },
+  {
+    "gameName": "Mario Sports Mix",
+    "githubUrl": "https://github.com/ElectroStarz/ArchipelagoMSM",
+    "assetName": "mario_sports_mix.apworld"
+  },
+  {
+    "gameName": "Mario Super Sluggers",
+    "githubUrl": "https://github.com/MarioManTAW/Archipelago",
+    "assetName": "mario_super_sluggers.apworld"
+  },
+  {
+    "gameName": "Medievil",
+    "githubUrl": "https://github.com/riezahughes/MedievilAPWorld",
+    "assetName": "medievil.apworld"
+  },
+  {
+    "gameName": "MediEvil (1998)",
+    "githubUrl": "https://github.com/riezahughes/MedievilAPWorld",
+    "assetName": "medievil.apworld"
+  },
+  {
+    "gameName": "MediEvil 2",
+    "githubUrl": "https://github.com/riezahughes/Medievil2APWorld",
+    "assetName": "medievil2.apworld"
+  },
+  {
+    "gameName": "Mega Man 2",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "mm2.apworld"
+  },
+  {
+    "gameName": "Mega Man 3",
+    "githubUrl": "https://github.com/Silvris/Archipelago",
+    "releaseTag": "mm3_0.1.7",
+    "assetName": "mm3.apworld"
+  },
+  {
+    "gameName": "Mega Man 4",
+    "githubUrl": "https://github.com/Silvris/Archipelago",
+    "releaseTag": "mm4_0.1.1",
+    "assetName": "mm4.apworld"
+  },
+  {
+    "gameName": "Mega Man Battle Network 6",
+    "githubUrl": "https://github.com/RischDev/Archipelago",
+    "assetName": "mmbn6.apworld"
+  },
+  {
+    "gameName": "Mega Man X",
+    "githubUrl": "https://github.com/TheLX5/Archipelago",
+    "releaseTag": "mmx-v1.6.2",
+    "assetName": "mmx.apworld"
+  },
+  {
+    "gameName": "Mega Man X2",
+    "githubUrl": "https://github.com/TheLX5/Archipelago",
+    "releaseTag": "mmx2-v2.0.3",
+    "assetName": "mmx2.apworld"
+  },
+  {
+    "gameName": "Mega Man X3",
+    "githubUrl": "https://github.com/TheLX5/Archipelago",
+    "releaseTag": "mmx3-v1.5.2",
+    "assetName": "mmx3.apworld"
+  },
+  {
+    "gameName": "Mega Man X4",
+    "githubUrl": "https://github.com/Daxtear/ArchipelagoMMX4",
+    "releaseTag": "0.1.3",
+    "assetName": "mmx4.apworld"
+  },
+  {
+    "gameName": "Mega Man X: Command Mission",
+    "githubUrl": "https://github.com/themogulAP/ArchipelagoCM",
+    "releaseTag": "V0.1.7",
+    "assetName": "commandmission.apworld"
+  },
+  {
+    "gameName": "Mega Man Zero 3",
+    "githubUrl": "https://github.com/brodieberger/MMZero3Archipelago",
+    "assetName": "mmzero3.apworld"
+  },
+  {
+    "gameName": "Mega Man ZX",
+    "githubUrl": "https://github.com/Nekusen/Archipelago-MegaManZX",
+    "releaseTag": "v0.3.0",
+    "assetName": "mmzx.apworld"
+  },
+  {
+    "gameName": "Mega Man ZX Advent",
+    "githubUrl": "https://github.com/Nekusen/Archipelago",
+    "releaseTag": "mmzxa-v0.1.0",
+    "assetName": "mmzxa.apworld"
+  },
+  {
+    "gameName": "MegaMan Battle Network 3",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "mega_man_battle_network_3.apworld"
+  },
+  {
+    "gameName": "Melatonin",
+    "githubUrl": "https://github.com/xMcacutt-Archipelago/Archipelago-Melatonin",
+    "assetName": "melatonin.apworld"
+  },
+  {
+    "gameName": "Mercenaries: Playground of Destruction",
+    "githubUrl": "https://github.com/ToxicFrog/mercs-ap"
+  },
+  {
+    "gameName": "Metal Gear Solid",
+    "githubUrl": "https://github.com/SDMichaud/Archipelago-MGS",
+    "assetName": "mgs.apworld"
+  },
+  {
+    "gameName": "Metal Gear Solid - Masala Garden Salad",
+    "githubUrl": "https://github.com/TheRealSolidusSnake/Archipelago",
+    "assetName": "mgsalad.apworld"
+  },
+  {
+    "gameName": "Metal Hellsinger",
+    "githubUrl": "https://github.com/DanielSchaack/ArchipelagoMetalHellsinger",
+    "assetName": "metal_hellsinger.apworld"
+  },
+  {
+    "gameName": "Metroid Fusion",
+    "githubUrl": "https://github.com/StalledStorm/ArchipelagoMine",
+    "assetName": "metroidfusion.apworld"
+  },
+  {
+    "gameName": "Metroid Prime",
+    "githubUrl": "https://github.com/UltiNaruto/MetroidAPrime",
+    "assetName": "metroidprime.apworld"
+  },
+  {
+    "gameName": "Metroid: Samus Returns",
+    "githubUrl": "https://github.com/lilDavid/AP-SamusReturns",
+    "assetName": "msr.apworld"
+  },
+  {
+    "gameName": "Metroid: Zero Mission",
+    "githubUrl": "https://github.com/lilDavid/Archipelago-Metroid-Zero-Mission",
+    "assetName": "mzm.apworld"
+  },
+  {
+    "gameName": "Mina the Hollower",
+    "githubUrl": "https://github.com/FyreDay/Archipelago-MinaTheHollower",
+    "assetName": "mina_the_hollower.apworld"
+  },
+  {
+    "gameName": "Mindustry",
+    "githubUrl": "https://github.com/JohnMahglass/Archipelago-Mindustry",
+    "assetName": "mindustry.apworld",
+    "releaseTag": "v0.5.0"
+  },
+  {
+    "gameName": "Minecraft",
+    "githubUrl": "https://github.com/qixils/NeoForgeAP",
+    "assetName": "minecraft.apworld"
+  },
+  {
+    "gameName": "Minecraft Fabric",
+    "githubUrl": "https://github.com/Deadlydiamond98/MinecraftFabricAPWorld",
+    "assetName": "minecraft_fabric.apworld"
+  },
+  {
+    "gameName": "Minecraft Modded",
+    "githubUrl": "https://github.com/Stuff691734/ModdedMCArchipelago",
+    "assetName": "moddedminecraft.apworld"
+  },
+  {
+    "gameName": "Minit",
+    "githubUrl": "https://github.com/qwint/APMinit",
+    "assetName": "minit.apworld"
+  },
+  {
+    "gameName": "Mirror's Edge",
+    "githubUrl": "https://github.com/SerpentAI/Archipelago",
+    "releaseTag": "mirrors-edge-v1.2.0",
+    "assetName": "mirrors_edge.apworld"
+  },
+  {
+    "gameName": "Momodora 4 - Reverie Under the Moonlight",
+    "githubUrl": "https://github.com/ordinary-magic/MomodoraArchipelagoRandomizer",
+    "releaseTag": "v1.0.3",
+    "assetName": "momo4.apworld"
+  },
+  {
+    "gameName": "Momodora Moonlit Farewell",
+    "githubUrl": "https://github.com/alditoOt/Momodora-Moonlit-Farewell-Randomizer",
+    "assetName": "momodoramoonlitfarewell.apworld",
+    "releaseTag": "AP-v1.7.5.1"
+  },
+  {
+    "gameName": "Monster Sanctuary",
+    "githubUrl": "https://github.com/Gtaray/archipelago-monstersanctuary",
+    "assetName": "monster_sanctuary.apworld",
+    "releaseTag": "v1.3.7-hotfix1"
+  },
+  {
+    "gameName": "Mortal Kombat: Shaolin Monks",
+    "githubUrl": "https://github.com/orizach01/Archipelago-MKSM",
+    "releaseTag": "1.2.0",
+    "assetName": "mksm.apworld"
+  },
+  {
+    "gameName": "Mount & Blade II: Bannerlord",
+    "githubUrl": "https://github.com/dghalfor/Bannerlord-APWorld",
+    "assetName": "bannerlord.apworld",
+    "releaseTag": "0.4.0"
+  },
+  {
+    "gameName": "Neon White",
+    "githubUrl": "https://github.com/Badhamknibbs/ArchipelagoNeonWhite",
+    "releaseTag": "v0.2.1",
+    "assetName": "neonwhite.apworld"
+  },
+  {
+    "gameName": "New Super Mario Bros. DS",
+    "githubUrl": "https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS",
+    "releaseTag": "nsmbds-v0.4.3-alpha",
+    "assetName": "nsmbds.apworld"
+  },
+  {
+    "gameName": "Nine Sols",
+    "githubUrl": "https://github.com/Ixrec/NineSolsArchipelagoRandomizer",
+    "assetName": "nine_sols.apworld"
+  },
+  {
+    "gameName": "Noita",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "noita.apworld"
+  },
+  {
+    "gameName": "Nonograhmm",
+    "githubUrl": "https://github.com/spineraks-org/ArchipelagoNonogram",
+    "assetName": "nonograhmm.apworld"
+  },
+  {
+    "gameName": "Nonopelagram",
+    "githubUrl": "https://github.com/StefanDucharme/nonogram-archipelago",
+    "assetName": "nonopelagram.apworld"
+  },
+  {
+    "gameName": "NSMBW",
+    "githubUrl": "https://github.com/Miiroun/Archipelago-NewSuperMarioBrosWii",
+    "assetName": "nsmbw.apworld"
+  },
+  {
+    "gameName": "Ocarina of Time",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "oot.apworld"
+  },
+  {
+    "gameName": "Ocarina of Time but it's just Master Quest Water Temple",
+    "githubUrl": "https://github.com/Alchav/Archipelago",
+    "releaseTag": "ootbijmqwt-v2.1",
+    "assetName": "ootbijmqwt.apworld"
+  },
+  {
+    "gameName": "Okami HD",
+    "githubUrl": "https://github.com/Ragmoa/Archipelago",
+    "assetName": "okamihd.apworld"
+  },
+  {
+    "gameName": "Old School Runescape",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "old_school_runescape.apworld"
+  },
+  {
+    "gameName": "One Must Fall: 2097",
+    "githubUrl": "https://github.com/stubobis1/archipelago-openomf-apworld",
+    "releaseTag": "omf-0.0.4",
+    "assetName": "openomf.apworld"
+  },
+  {
+    "gameName": "Ori and the Blind Forest",
+    "githubUrl": "https://github.com/c-ostic/Archipelago",
+    "assetName": "oribf.apworld"
+  },
+  {
+    "gameName": "Ori and the Will of the Wisps",
+    "githubUrl": "https://github.com/Satisha10/APwotw_release",
+    "assetName": "ori_wotw.apworld"
+  },
+  {
+    "gameName": "osu!",
+    "githubUrl": "https://github.com/lilymnky-F/Archipelago-Osu",
+    "assetName": "osu.apworld"
+  },
+  {
+    "gameName": "Outer Wilds",
+    "githubUrl": "https://github.com/Ixrec/OuterWildsArchipelagoRandomizer",
+    "assetName": "outer_wilds.apworld"
+  },
+  {
+    "gameName": "Paper Mario",
+    "githubUrl": "https://github.com/icebound777/PMR_APWorld",
+    "assetName": "papermario.apworld"
+  },
+  {
+    "gameName": "Paper Mario Color Splash",
+    "githubUrl": "https://github.com/SgtKalamari/Color_Splash_AP",
+    "releaseTag": "Stable",
+    "assetName": "color_splash.apworld"
+  },
+  {
+    "gameName": "Paper Mario: The Thousand-Year Door",
+    "githubUrl": "https://github.com/jamesbrq/ArchipelagoTTYD",
+    "assetName": "ttyd.apworld"
+  },
+  {
+    "gameName": "Paquerette Down the Bunburrows",
+    "githubUrl": "https://github.com/SergeAzel/Archipelago_PDTB",
+    "assetName": "paquerette_down_the_bunburrows.apworld"
+  },
+  {
+    "gameName": "Parkitect",
+    "githubUrl": "https://github.com/CrusherRL/AP_Parkitect_World",
+    "assetName": "parkitect.apworld"
+  },
+  {
+    "gameName": "Path of Exile",
+    "githubUrl": "https://github.com/stubobis1/Archipelago",
+    "assetName": "poe.apworld"
+  },
+  {
+    "gameName": "Peggle Deluxe",
+    "githubUrl": "https://github.com/SerpentAI/Archipelago",
+    "releaseTag": "peggle-deluxe-v1.3.0",
+    "assetName": "peggle_deluxe.apworld"
+  },
+  {
+    "gameName": "Peggle Nights",
+    "githubUrl": "https://github.com/SerpentAI/Archipelago",
+    "releaseTag": "peggle-nights-v1.2.0",
+    "assetName": "peggle_nights.apworld"
+  },
+  {
+    "gameName": "Persona 5 Royal",
+    "githubUrl": "https://github.com/Daphoa/ArchipelagoP5RMod",
+    "releaseTag": "v0.1.4",
+    "assetName": "p5r.apworld"
+  },
+  {
+    "gameName": "Phantasy Star II",
+    "githubUrl": "https://github.com/lagdotcom/Archipelago",
+    "assetName": "phantasy_star_2.apworld"
+  },
+  {
+    "gameName": "Pikmin 1",
+    "githubUrl": "https://github.com/TheLynk/Archipelago",
+    "assetName": "pikmin.apworld"
+  },
+  {
+    "gameName": "Pikmin 2",
+    "githubUrl": "https://github.com/chpas/Pikmin2Archipelago",
+    "releaseTag": "v0.9.1",
+    "assetName": "pikmin2.apworld"
+  },
+  {
+    "gameName": "Pikuniku",
+    "githubUrl": "https://github.com/Jeffdev-Archipelago-Implementations/Archipelago-Piku",
+    "assetName": "pikuniku.apworld"
+  },
+  {
+    "gameName": "Pinball FX",
+    "githubUrl": "https://github.com/SerpentAI/Archipelago",
+    "releaseTag": "pinballfx-v1.0.0",
+    "assetName": "pinball_fx.apworld"
+  },
+  {
+    "gameName": "Pinball FX3",
+    "githubUrl": "https://github.com/SerpentAI/Archipelago",
+    "releaseTag": "pinballfx3-v1.3.0",
+    "assetName": "pinball_fx3.apworld"
+  },
+  {
+    "gameName": "PixelDraw",
+    "githubUrl": "https://github.com/TheOmnipresence/PixelDrawAPWorld",
+    "assetName": "pixeldraw.apworld"
+  },
+  {
+    "gameName": "Pizza Tower",
+    "githubUrl": "https://github.com/unsafetyskizzers/Archipelago",
+    "assetName": "pizza_tower.apworld"
+  },
+  {
+    "gameName": "Plants vs. Zombies: GOTY",
+    "githubUrl": "https://github.com/dannybonz/replanted_archipelago",
+    "assetName": "pvzr.apworld"
+  },
+  {
+    "gameName": "Plateup!",
+    "githubUrl": "https://github.com/CazIsABoi/Archipelago",
+    "assetName": "plateup.apworld"
+  },
+  {
+    "gameName": "Plok",
+    "githubUrl": "https://github.com/Happyhappyism/Plok-Archipelago",
+    "assetName": "plok.apworld"
+  },
+  {
+    "gameName": "Pokemon Emerald",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "pokemon_emerald.apworld"
+  },
+  {
+    "gameName": "Pokemon Pinball Ruby & Sapphire",
+    "githubUrl": "https://github.com/Silvris/Archipelago",
+    "assetName": "pokemon_pinball_rs.apworld",
+    "releaseTag": "pbrs_0.3.2"
+  },
+  {
+    "gameName": "Pokemon Red and Blue",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "pokemon_rb.apworld"
+  },
+  {
+    "gameName": "Pokémon Black and White",
+    "githubUrl": "https://github.com/BlastSlimey/PokemonBWAP",
+    "assetName": "pokemon_bw.apworld"
+  },
+  {
+    "gameName": "Pokémon Crystal",
+    "githubUrl": "https://github.com/gerbiljames/Archipelago",
+    "releaseTag": "5.4.6",
+    "assetName": "pokemon_crystal.apworld"
+  },
+  {
+    "gameName": "Pokémon Crystal",
+    "githubUrl": "https://github.com/gerbiljames/Archipelago-Crystal",
+    "assetName": "pokemon_crystal.apworld"
+  },
+  {
+    "gameName": "Pokémon FireRed and LeafGreen",
+    "githubUrl": "https://github.com/vyneras/Archipelago",
+    "assetName": "pokemon_frlg.apworld"
+  },
+  {
+    "gameName": "Pokémon HeartGold & SoulSilver",
+    "githubUrl": "https://github.com/SingeKiller/Pok-HeartGold_Apworld",
+    "releaseTag": "v0.2.0",
+    "assetName": "pokemon_heartgold.apworld"
+  },
+  {
+    "gameName": "Pokémon HeartGold & SoulSilver",
+    "githubUrl": "https://github.com/ljtpetersen/hgss_archipelago",
+    "assetName": "pokemon_hgss.apworld"
+  },
+  {
+    "gameName": "Pokémon Mystery Dungeon: Explorers of Sky",
+    "githubUrl": "https://github.com/CrypticMonkey33/ArchipelagoExplorersOfSky",
+    "assetName": "pmd_eos.apworld"
+  },
+  {
+    "gameName": "Pokémon Platinum",
+    "githubUrl": "https://github.com/ljtpetersen/platinum_archipelago",
+    "assetName": "pokemon_platinum.apworld"
+  },
+  {
+    "gameName": "Pokémon Snap",
+    "githubUrl": "https://github.com/nielrenned/PokemonSnap_Archipelago",
+    "assetName": "pokemon_snap.apworld"
+  },
+  {
+    "gameName": "Pokémon Stadium",
+    "githubUrl": "https://github.com/jciii91/Pokemon-Stadium",
+    "assetName": "pokemon_stadium.apworld"
+  },
+  {
+    "gameName": "Pokémon Trozei / Link",
+    "githubUrl": "https://github.com/WCutePy/ArchipelagoAlmia",
+    "assetName": "pokemon_trozei.apworld",
+    "releaseTag": "trozei_v0.0.3"
+  },
+  {
+    "gameName": "PokéPark",
+    "githubUrl": "https://github.com/Mekurushi/Archipelago_Pokepark",
+    "assetName": "pokepark.apworld"
+  },
+  {
+    "gameName": "Poképelago",
+    "githubUrl": "https://github.com/dowlle/PokepelagoClient",
+    "assetName": "pokepelago.apworld"
+  },
+  {
+    "gameName": "Portal 2",
+    "githubUrl": "https://github.com/GlassToadstool/Archipelago",
+    "assetName": "portal2.apworld"
+  },
+  {
+    "gameName": "Powerwash Simulator",
+    "githubUrl": "https://github.com/SWCreeperKing/PowerwashSimAP",
+    "assetName": "powerwashsimulator.apworld"
+  },
+  {
+    "gameName": "Pseudoregalia",
+    "githubUrl": "https://github.com/pseudoregalia-modding/pseudoregalia-archipelago",
+    "assetName": "pseudoregalia.apworld",
+    "releaseTag": "0.10.2"
+  },
+  {
+    "gameName": "Psychonauts",
+    "githubUrl": "https://github.com/Akashortstack/Psychonauts-AP-Integration",
+    "assetName": "psychonauts.apworld"
+  },
+  {
+    "gameName": "Q-Up",
+    "githubUrl": "https://github.com/cxve/q-ap-world",
+    "assetName": "q_up.apworld"
+  },
+  {
+    "gameName": "Rabbit and Steel",
+    "githubUrl": "https://github.com/tjwombo/RNSArchipelago",
+    "assetName": "rabbit_and_steel.apworld"
+  },
+  {
+    "gameName": "Rabi-Ribi",
+    "githubUrl": "https://github.com/tdkollins/Archipelago-Rabi-Ribi",
+    "assetName": "rabi_ribi.apworld"
+  },
+  {
+    "gameName": "Raft",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "raft.apworld"
+  },
+  {
+    "gameName": "Rain World",
+    "githubUrl": "https://github.com/alphappy/ArchipelagoRW",
+    "assetName": "rain_world.apworld"
+  },
+  {
+    "gameName": "Ratchet & Clank",
+    "githubUrl": "https://github.com/Panda291/Archipelago",
+    "assetName": "rac1.apworld"
+  },
+  {
+    "gameName": "Ratchet & Clank 2",
+    "githubUrl": "https://github.com/evilwb/APRac2",
+    "assetName": "rac2.apworld"
+  },
+  {
+    "gameName": "Ratchet & Clank 2: Going Commando",
+    "githubUrl": "https://github.com/evilwb/APRac2",
+    "assetName": "rac2.apworld"
+  },
+  {
+    "gameName": "Ratchet & Clank 3",
+    "githubUrl": "https://github.com/Taoshix/Archipelago-RaC3",
+    "assetName": "rac3.apworld"
+  },
+  {
+    "gameName": "Ratchet & Clank: Size Matters",
+    "githubUrl": "https://github.com/Panguu/Archipelago-RaCSM",
+    "assetName": "rac_size_matters.apworld"
+  },
+  {
+    "gameName": "Resident Evil 2 Remake",
+    "githubUrl": "https://github.com/FuzzyGamesOn/RE2R_AP_World",
+    "assetName": "residentevil2remake.apworld"
+  },
+  {
+    "gameName": "Resident Evil 3 Remake",
+    "githubUrl": "https://github.com/TheRealSolidusSnake/RE3R_AP_World",
+    "releaseTag": "0.2.9",
+    "assetName": "residentevil3remake.apworld"
+  },
+  {
+    "gameName": "Resident Evil 7",
+    "githubUrl": "https://github.com/ElGrenier/RE7_AP_World",
+    "assetName": "residentevil7biohazard.apworld"
+  },
+  {
+    "gameName": "Reus 2",
+    "githubUrl": "https://github.com/chickentuna/Reus2APMod",
+    "releaseTag": "v0.1.0",
+    "assetName": "reus2.apworld"
+  },
+  {
+    "gameName": "Reventure",
+    "githubUrl": "https://github.com/Droppel/ReventureEndingRando",
+    "assetName": "reventure.apworld",
+    "releaseTag": "0.21.1"
+  },
+  {
+    "gameName": "Rift of the Necrodancer",
+    "githubUrl": "https://github.com/studkid/RiftArchipelago",
+    "assetName": "rotn.apworld"
+  },
+  {
+    "gameName": "Rift Wizard",
+    "githubUrl": "https://github.com/TheBigSalarius/Archipelago",
+    "assetName": "riftwizard.apworld"
+  },
+  {
+    "gameName": "Rimworld",
+    "githubUrl": "https://github.com/PhantomOfAres/ArchipelagoRimworld",
+    "assetName": "rimworld.apworld"
+  },
+  {
+    "gameName": "Risk of Rain 2",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "ror2.apworld"
+  },
+  {
+    "gameName": "Riven",
+    "githubUrl": "https://github.com/SerpentAI/Archipelago",
+    "releaseTag": "riven-v1.0.0",
+    "assetName": "riven.apworld"
+  },
+  {
+    "gameName": "Road Trip Adventure",
+    "githubUrl": "https://github.com/Phenra/RoadTripAdventure-AP",
+    "assetName": "roadtrip.apworld"
+  },
+  {
+    "gameName": "Rune Factory 4 Special",
+    "githubUrl": "https://github.com/Happyhappyism/Rune-Factory-4-Archipelago",
+    "assetName": "rune4.apworld"
+  },
+  {
+    "gameName": "Rusted Moss",
+    "githubUrl": "https://github.com/dgrossmann144/Archipelago",
+    "assetName": "rusted_moss.apworld"
+  },
+  {
+    "gameName": "Satisfactory",
+    "githubUrl": "https://github.com/Jarno458/SatisfactoryArchipelagoMod",
+    "assetName": "satisfactory.apworld"
+  },
+  {
+    "gameName": "Schedule I",
+    "githubUrl": "https://github.com/MacH8s/Narcopelago",
+    "assetName": "Schedule_I.apworld"
+  },
+  {
+    "gameName": "Scooby-Doo! Night of 100 Frights",
+    "githubUrl": "https://github.com/vgm5/Night_Of_100_Frights_ap_world",
+    "assetName": "no100f.apworld"
+  },
+  {
+    "gameName": "Scorpion Swamp",
+    "githubUrl": "https://github.com/LegendofFantasy/Archipelago",
+    "releaseTag": "scorpion-swamp-1.0.1",
+    "assetName": "scorpion_swamp.apworld"
+  },
+  {
+    "gameName": "Secret of Evermore",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "soe.apworld"
+  },
+  {
+    "gameName": "Secret of Mana",
+    "githubUrl": "https://github.com/black-sliver/som-apworld",
+    "assetName": "som.apworld",
+    "releaseTag": "v1.48.0a3"
+  },
+  {
+    "gameName": "Seedling",
+    "githubUrl": "https://github.com/madisonsilver/SeedlingArchipelagoWorld",
+    "assetName": "seedling.apworld"
+  },
+  {
+    "gameName": "Sekiro: Shadows Die Twice",
+    "githubUrl": "https://github.com/yenix4/ArchipelagoSekiro",
+    "assetName": "sekiro.apworld"
+  },
+  {
+    "gameName": "Sentinels of the Multiverse",
+    "githubUrl": "https://github.com/Totox00/Archipelago-sotm",
+    "assetName": "sotm.apworld"
+  },
+  {
+    "gameName": "Severed Steel",
+    "githubUrl": "https://github.com/SerpentAI/Archipelago",
+    "releaseTag": "severed-steel-v.1.0.0",
+    "assetName": "severed_steel.apworld"
+  },
+  {
+    "gameName": "Shadow the Hedgehog",
+    "githubUrl": "https://github.com/choatix/Archipelago",
+    "releaseTag": "shadow-0.4.9",
+    "assetName": "shadow_the_hedgehog.apworld"
+  },
+  {
+    "gameName": "Shape of Dreams",
+    "githubUrl": "https://github.com/FruityShuffles/SoDArchipelago",
+    "releaseTag": "v0.6.2",
+    "assetName": "shape_of_dreams.apworld"
+  },
+  {
+    "gameName": "Shapez",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "shapez.apworld"
+  },
+  {
+    "gameName": "Shapez 2",
+    "githubUrl": "https://github.com/BlastSlimey/2hapezipelago",
+    "assetName": "shapez_2.apworld"
+  },
+  {
+    "gameName": "Ship of Harkinian",
+    "githubUrl": "https://github.com/HarbourMasters/Archipelago-SoH",
+    "assetName": "oot_soh.apworld"
+  },
+  {
+    "gameName": "Shivers",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "shivers.apworld"
+  },
+  {
+    "gameName": "Shovel Knight Pocket Dungeon",
+    "githubUrl": "https://github.com/Mitchell1711/Archipelago",
+    "assetName": "pocket_dungeon.apworld"
+  },
+  {
+    "gameName": "Simon Tatham's Portable Puzzle Collection",
+    "githubUrl": "https://github.com/ishanpm/Archipelago-sgtpuzzles",
+    "assetName": "sgtpuzzles.apworld"
+  },
+  {
+    "gameName": "Skul: The Hero Slayer",
+    "githubUrl": "https://github.com/Jeffdev-Archipelago-Implementations/Archipelago-Skul",
+    "assetName": "skul.apworld"
+  },
+  {
+    "gameName": "Slay the Spire",
+    "githubUrl": "https://github.com/cjmang/StS-AP-World",
+    "assetName": "spire.apworld"
+  },
+  {
+    "gameName": "Slay the Spire II",
+    "githubUrl": "https://github.com/dlueben1/Slay-the-Spire-2-Archipelago",
+    "releaseTag": "2.3.0",
+    "assetName": "spire2.apworld"
+  },
+  {
+    "gameName": "Sly 2: Band of Thieves",
+    "githubUrl": "https://github.com/NikolajDanger/APSly2",
+    "assetName": "sly2.apworld"
+  },
+  {
+    "gameName": "Sly Cooper and the Thievius Raccoonus",
+    "githubUrl": "https://github.com/hoppel16/ArchipelagoBranchSly1",
+    "assetName": "sly1.apworld"
+  },
+  {
+    "gameName": "Smushi Come Home",
+    "githubUrl": "https://github.com/xMcacutt-Archipelago/Archipelago-SmushiComeHome",
+    "assetName": "smushi_come_home.apworld"
+  },
+  {
+    "gameName": "SMW: Spicy Mycena Waffles",
+    "githubUrl": "https://github.com/TheLX5/Archipelago",
+    "assetName": "waffles.apworld",
+    "releaseTag": "waffles-v1.3.10"
+  },
+  {
+    "gameName": "SMZ3",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "smz3.apworld"
+  },
+  {
+    "gameName": "Sneak King",
+    "githubUrl": "https://github.com/jamesbrq/SneakKingAP",
+    "assetName": "sneak_king.apworld"
+  },
+  {
+    "gameName": "Sonic Advance 2",
+    "githubUrl": "https://github.com/NiwatoriCode/sadv2_ap_releases",
+    "assetName": "sadv2.apworld"
+  },
+  {
+    "gameName": "Sonic Adventure 2 Battle",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "sa2b.apworld"
+  },
+  {
+    "gameName": "Sonic Adventure DX",
+    "githubUrl": "https://github.com/ClassicSpeed/sadx-classic-randomizer",
+    "assetName": "sadx.apworld"
+  },
+  {
+    "gameName": "Sonic Battle",
+    "githubUrl": "https://github.com/Happyhappyism/Sonic-Battle-Archipelago",
+    "assetName": "sonic_battle.apworld"
+  },
+  {
+    "gameName": "Sonic Colours (DS)",
+    "githubUrl": "https://github.com/SilicDev/Archipelago",
+    "releaseTag": "scds-v0.2.4",
+    "assetName": "sonic_colours_ds.apworld"
+  },
+  {
+    "gameName": "Sonic Frontiers",
+    "githubUrl": "https://github.com/OnakuTV/SonicFrontiersAPWorld",
+    "assetName": "sonic_frontiers.apworld"
+  },
+  {
+    "gameName": "Sonic Heroes",
+    "githubUrl": "https://github.com/Ethicallogic-Archipelago/SonicHeroesArchipelago",
+    "assetName": "sonic_heroes.apworld"
+  },
+  {
+    "gameName": "Sonic Riders",
+    "githubUrl": "https://github.com/Orangestar12/Archipelago-SR-J-SJ",
+    "assetName": "sonicriders.apworld"
+  },
+  {
+    "gameName": "Sonic Rush",
+    "githubUrl": "https://github.com/BlastSlimey/SonicRushAP",
+    "assetName": "sonic_rush.apworld"
+  },
+  {
+    "gameName": "Sonic the Hedgehog 1",
+    "githubUrl": "https://github.com/kaithar/Archipelago",
+    "releaseTag": "sonic_1-v0.1.1",
+    "assetName": "sonic1.apworld"
+  },
+  {
+    "gameName": "Sonic Unleashed",
+    "githubUrl": "https://github.com/TwinklePillar/Unleashed-Archipelago",
+    "releaseTag": "v0.2.1-alpha",
+    "assetName": "sonic_unleashed.apworld"
+  },
+  {
+    "gameName": "Soul Blazer",
+    "githubUrl": "https://github.com/Tranquilite0/Archipelago",
+    "assetName": "soulblazer.apworld"
+  },
+  {
+    "gameName": "Spark the Electric Jester 3",
+    "githubUrl": "https://github.com/TwinklePillar/Spark3-Archipelago",
+    "releaseTag": "v0.11.3-beta",
+    "assetName": "spark3.apworld"
+  },
+  {
+    "gameName": "Spelunky 2",
+    "githubUrl": "https://github.com/DDR-Khat/Spelunky2-Archipelago",
+    "assetName": "spelunky2.apworld"
+  },
+  {
+    "gameName": "Spinball",
+    "githubUrl": "https://github.com/spineraks-org/ArchipelagoSpinball",
+    "assetName": "spinball.apworld"
+  },
+  {
+    "gameName": "Splasher",
+    "githubUrl": "https://github.com/Frisk202020/Archipelago",
+    "assetName": "splasher.apworld"
+  },
+  {
+    "gameName": "Spongebob Squarepants: Battle for Bikini Bottom",
+    "githubUrl": "https://github.com/Cyb3RGER/bfbb_ap_world"
+  },
+  {
+    "gameName": "Spyro 2",
+    "githubUrl": "https://github.com/Uroogla/S2AP",
+    "assetName": "spyro2.apworld"
+  },
+  {
+    "gameName": "Spyro 3",
+    "githubUrl": "https://github.com/Uroogla/S3AP",
+    "assetName": "spyro3.apworld"
+  },
+  {
+    "gameName": "Spyro the Dragon",
+    "githubUrl": "https://github.com/gamefreq0/Archipelago",
+    "assetName": "spyro.apworld",
+    "releaseTag": "spyro-v0.4.1"
+  },
+  {
+    "gameName": "Star Fox 64",
+    "githubUrl": "https://github.com/Auztin/AP-Star-Fox-64",
+    "assetName": "star_fox_64.apworld"
+  },
+  {
+    "gameName": "Star Fox Adventures",
+    "githubUrl": "https://github.com/MichelFenouil/SFA-Archipelago",
+    "assetName": "sfa.apworld"
+  },
+  {
+    "gameName": "Stardew Valley",
+    "githubUrl": "https://github.com/agilbert1412/StardewArchipelago",
+    "releaseTag": "8.1.2",
+    "assetName": "stardew_valley.apworld"
+  },
+  {
+    "gameName": "Streets of Rage",
+    "githubUrl": "https://github.com/UltiNaruto/SOR_AP_Randomizer",
+    "assetName": "streets_of_rage.apworld"
+  },
+  {
+    "gameName": "Subnautica",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "subnautica.apworld"
+  },
+  {
+    "gameName": "Suikapelago",
+    "githubUrl": "https://github.com/Starwort/suikapelago",
+    "assetName": "suikapelago.apworld"
+  },
+  {
+    "gameName": "Super Cat Planet",
+    "githubUrl": "https://github.com/lone01/scp",
+    "assetName": "scp.apworld"
+  },
+  {
+    "gameName": "Super Mario 64",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "sm64ex.apworld"
+  },
+  {
+    "gameName": "Super Mario Land 2",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "super_mario_land_2.apworld"
+  },
+  {
+    "gameName": "Super Mario Sunshine",
+    "githubUrl": "https://github.com/Joshark/archipelago-sms",
+    "assetName": "sms.apworld",
+    "releaseTag": "0.6.2"
+  },
+  {
+    "gameName": "Super Mario World",
+    "githubUrl": "https://github.com/PoryGoneDev/SMW_APWorld",
+    "assetName": "smw.apworld"
+  },
+  {
+    "gameName": "Super Metroid",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "sm.apworld"
+  },
+  {
+    "gameName": "Super Metroid Map Rando",
+    "githubUrl": "https://github.com/lordlou/Archipelago",
+    "assetName": "sm_map_rando.apworld",
+    "releaseTag": "v0.119.4"
+  },
+  {
+    "gameName": "Super Paper Mario",
+    "githubUrl": "https://github.com/Redriel57/Super-Paper-Mario-AP",
+    "assetName": "manual_superpapermario_redriel.apworld"
+  },
+  {
+    "gameName": "Super Smash Bros. (N64)",
+    "githubUrl": "https://github.com/IncidiousJacob/Smashipelago",
+    "assetName": "smash64.apworld",
+    "releaseTag": "progression"
+  },
+  {
+    "gameName": "Super Smash Bros. Brawl - The Subspace Emissary",
+    "githubUrl": "https://github.com/kenniky/ArchipelagoSSE",
+    "assetName": "ssbb_sse.apworld"
+  },
+  {
+    "gameName": "Super Smash Bros. Melee",
+    "githubUrl": "https://github.com/PinkSwitch/Archipelago",
+    "releaseTag": "meleeap2.0.1",
+    "assetName": "melee.apworld"
+  },
+  {
+    "gameName": "Supraland",
+    "githubUrl": "https://github.com/DrNjitram/ArchipelagoSupra",
+    "assetName": "supraland.apworld",
+    "releaseTag": "V0.3.0"
+  },
+  {
+    "gameName": "Symphony of the Night",
+    "githubUrl": "https://github.com/fdelduque/Archipelago",
+    "assetName": "sotn.apworld"
+  },
+  {
+    "gameName": "Taz: Wanted",
+    "githubUrl": "https://github.com/imklubb/Archipelago-Taz-Wanted",
+    "assetName": "tazwanted.apworld"
+  },
+  {
+    "gameName": "TCG Card Shop Simulator",
+    "githubUrl": "https://github.com/FyreDay/Archipelago-TCGCardShopSimulator",
+    "assetName": "tcg_card_shop_simulator.apworld"
+  },
+  {
+    "gameName": "Tetris Attack",
+    "githubUrl": "https://github.com/AgStarRay/TetrisAttackAP",
+    "assetName": "tetrisattack.apworld"
+  },
+  {
+    "gameName": "Tevi",
+    "githubUrl": "https://github.com/BlackSoulKnight/Tevi_Randomizer",
+    "assetName": "tevi.apworld"
+  },
+  {
+    "gameName": "The Bazaar",
+    "githubUrl": "https://github.com/sfleming4587/BazaarArchipelago",
+    "releaseTag": "v0.9.6",
+    "assetName": "bazaar.apworld"
+  },
+  {
+    "gameName": "The Binding of Isaac Repentance",
+    "githubUrl": "https://github.com/NaveTK/Archipelago",
+    "assetName": "tboir.apworld"
+  },
+  {
+    "gameName": "The Elder Scrolls IV: Oblivion Remastered",
+    "githubUrl": "https://github.com/POD-io/Oblivion-ArchipelagoWorld",
+    "assetName": "oblivion.apworld"
+  },
+  {
+    "gameName": "The Grinch",
+    "githubUrl": "https://github.com/MarioSpore/Grinch-AP",
+    "assetName": "grinch.apworld"
+  },
+  {
+    "gameName": "The Guardian Legend",
+    "githubUrl": "https://github.com/CoreZer0/TheGuardianLegend-AP",
+    "assetName": "guardianlegend.apworld"
+  },
+  {
+    "gameName": "The Legend of Dragoon",
+    "githubUrl": "https://github.com/pkolb-dev/Archipelago",
+    "assetName": "legend_of_dragoon.apworld"
+  },
+  {
+    "gameName": "The Legend of Heroes: Trails in the Sky the 3rd",
+    "githubUrl": "https://github.com/Archipelago-Trails-in-the-Sky-the-3rd/Archipelago-Trails-in-the-Sky-the-3rd",
+    "assetName": "tits_the_3rd.apworld"
+  },
+  {
+    "gameName": "The Legend of Spyro: Dawn of The Dragons",
+    "githubUrl": "https://github.com/IcyPenguin28/DotDAP",
+    "assetName": "spyro_dotd.apworld",
+    "releaseTag": "0.2.0"
+  },
+  {
+    "gameName": "The Legend of Zelda",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "tloz.apworld"
+  },
+  {
+    "gameName": "The Legend of Zelda - Oracle of Ages",
+    "githubUrl": "https://github.com/josephanimate2021/ArchipelagoOoA",
+    "assetName": "tloz_ooa.apworld"
+  },
+  {
+    "gameName": "The Legend of Zelda - Oracle of Seasons",
+    "githubUrl": "https://github.com/Dinopony/Archipelago",
+    "assetName": "tloz_oos.apworld"
+  },
+  {
+    "gameName": "The Legend of Zelda - Phantom Hourglass",
+    "githubUrl": "https://github.com/carrotinator/Archipelago",
+    "assetName": "tloz_ph.apworld"
+  },
+  {
+    "gameName": "The Legend of Zelda: A Link to the Past OWR",
+    "githubUrl": "https://github.com/aurabot24/Archipelago-ALttPR",
+    "assetName": "alttpr.apworld"
+  },
+  {
+    "gameName": "The Legend of Zelda: Spirit Tracks",
+    "githubUrl": "https://github.com/DayKat/spirit-tracks",
+    "assetName": "tloz_st.apworld"
+  },
+  {
+    "gameName": "The Legend of Zelda: The Minish Cap",
+    "githubUrl": "https://github.com/eternalcode0/Archipelago",
+    "assetName": "tmc.apworld"
+  },
+  {
+    "gameName": "The Legend of Zelda: Wind Waker HD",
+    "githubUrl": "https://github.com/Teotia444/twwhd-apworld",
+    "assetName": "twwhd.apworld"
+  },
+  {
+    "gameName": "The Legend Zelda: Ocarina of Time",
+    "githubUrl": "https://github.com/TreZc0/OoTR-APWorld",
+    "assetName": "oot.apworld"
+  },
+  {
+    "gameName": "The Messenger",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "messenger.apworld"
+  },
+  {
+    "gameName": "The Planet Crafter",
+    "githubUrl": "https://github.com/Hawkrex/Archipelago-ThePlanetCrafter",
+    "assetName": "the_planet_crafter.apworld",
+    "releaseTag": "v0.0.2-poc"
+  },
+  {
+    "gameName": "The Settlers: Heritage of Kings",
+    "githubUrl": "https://github.com/ZorkManu/SettlersHeritageOfKingsAPWorld"
+  },
+  {
+    "gameName": "The Simpsons Hit And Run",
+    "githubUrl": "https://github.com/nmize1/Archipelago",
+    "assetName": "simpsonshitnrun.apworld"
+  },
+  {
+    "gameName": "The Sims 4",
+    "githubUrl": "https://github.com/Simsipelago/Archipelago",
+    "assetName": "sims4.apworld"
+  },
+  {
+    "gameName": "The Talos Principle Reawakened",
+    "githubUrl": "https://github.com/johnso48/TalosPrincipleArchipelago",
+    "assetName": "talos_principle_reawakened.apworld"
+  },
+  {
+    "gameName": "The Wind Waker",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "tww.apworld"
+  },
+  {
+    "gameName": "The Witness",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "witness.apworld"
+  },
+  {
+    "gameName": "Timespinner",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "timespinner.apworld"
+  },
+  {
+    "gameName": "Toejam & Earl",
+    "githubUrl": "https://github.com/IgnisUmbrae/TJE-Archipelago",
+    "assetName": "tje.apworld"
+  },
+  {
+    "gameName": "TOEM: A Photo Adventure",
+    "githubUrl": "https://github.com/bbernardoni/Archipelago.TOEM",
+    "assetName": "toem.apworld"
+  },
+  {
+    "gameName": "Tomba!",
+    "githubUrl": "https://github.com/T4g1/ArchipelagoTomba",
+    "assetName": "tomba.apworld"
+  },
+  {
+    "gameName": "Tombola",
+    "githubUrl": "https://github.com/Arenes214/APWorld-Tombola",
+    "assetName": "aptombola.apworld"
+  },
+  {
+    "gameName": "Tony Hawk's American Wasteland",
+    "githubUrl": "https://github.com/TheLivingShadow97/THAWAP",
+    "assetName": "thaw.apworld"
+  },
+  {
+    "gameName": "Tony Hawk's Pro Skater 1 + 2",
+    "githubUrl": "https://github.com/SerpentAI/Archipelago",
+    "releaseTag": "thps12-v1.2.0",
+    "assetName": "tony_hawks_pro_skater_1_2.apworld"
+  },
+  {
+    "gameName": "Touhou Eiyashou ~ Imperishable Night",
+    "githubUrl": "https://github.com/Nepley/in-apworld",
+    "assetName": "th08.apworld"
+  },
+  {
+    "gameName": "Touhou Fuujinroku ~ Mountain of Faith",
+    "githubUrl": "https://github.com/Nepley/mof-apworld",
+    "assetName": "th10.apworld"
+  },
+  {
+    "gameName": "Touhou Koumakyou ~ the Embodiment of Scarlet Devil",
+    "githubUrl": "https://github.com/Nepley/eosd-apworld",
+    "assetName": "th06.apworld",
+    "releaseTag": "v1.5.0"
+  },
+  {
+    "gameName": "Touhou Youyoumu ~ Perfect Cherry Blossom",
+    "githubUrl": "https://github.com/Nepley/pcb-apworld",
+    "assetName": "th07.apworld",
+    "releaseTag": "v1.2.3"
+  },
+  {
+    "gameName": "Toy Story 2",
+    "githubUrl": "https://github.com/imklubb/Archipelago-Toy-Story-2",
+    "assetName": "toystory2.apworld"
+  },
+  {
+    "gameName": "Trackmania",
+    "githubUrl": "https://github.com/SerialBoxes/ArchipelagoTrackmania",
+    "assetName": "trackmania.apworld"
+  },
+  {
+    "gameName": "TUNIC",
+    "githubUrl": "https://github.com/silent-destroyer/tunic-randomizer",
+    "assetName": "tunic.apworld"
+  },
+  {
+    "gameName": "Turok 2",
+    "githubUrl": "https://github.com/chikakoo/Turok-2-AP-World",
+    "releaseTag": "v0.6.2",
+    "assetName": "turok2.apworld"
+  },
+  {
+    "gameName": "Twilight Princess",
+    "githubUrl": "https://github.com/WritingHusky/Twilight_Princess_apworld"
+  },
+  {
+    "gameName": "Twisty Cube",
+    "githubUrl": "https://github.com/spineraks-org/ArchipelagoTwistyCube",
+    "assetName": "twistycube.apworld"
+  },
+  {
+    "gameName": "Ty the Tasmanian Tiger",
+    "githubUrl": "https://github.com/xMcacutt-Archipelago/Archipelago-TyTheTasmanianTiger",
+    "assetName": "ty_the_tasmanian_tiger.apworld",
+    "releaseTag": "1.5.0"
+  },
+  {
+    "gameName": "Ty the Tasmanian Tiger 2",
+    "githubUrl": "https://github.com/FyreDay/Archipelago-TyTheTasmanianTiger2",
+    "assetName": "ty_the_tasmanian_tiger_2.apworld"
+  },
+  {
+    "gameName": "Ty the Tasmanian Tiger 3",
+    "githubUrl": "https://github.com/xMcacutt-Archipelago/Archipelago-TyTheTasmanianTiger3",
+    "assetName": "ty_the_tasmanian_tiger_3.apworld"
+  },
+  {
+    "gameName": "Ty The Tasmanian Tiger HD Remaster (PC)",
+    "githubUrl": "https://github.com/xMcacutt/Archipelago-TyTheTasmanianTiger",
+    "assetName": "ty_the_tasmanian_tiger.apworld"
+  },
+  {
+    "gameName": "UFO 50",
+    "githubUrl": "https://github.com/UFO-50-Archipelago/Archipelago",
+    "assetName": "ufo50.apworld"
+  },
+  {
+    "gameName": "ULTRAKILL",
+    "githubUrl": "https://github.com/TRPG0/ArchipelagoULTRAKILL",
+    "assetName": "ultrakill.apworld"
+  },
+  {
+    "gameName": "Uncanny Cat Golf",
+    "githubUrl": "https://github.com/Jeffdev-Archipelago-Implementations/Archipelago-UCG",
+    "assetName": "ucg.apworld"
+  },
+  {
+    "gameName": "Undertale",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "undertale.apworld"
+  },
+  {
+    "gameName": "Undertale Yellow",
+    "githubUrl": "https://github.com/Pugie38/Undertale-Yellow-AP",
+    "assetName": "undertale_yellow.apworld"
+  },
+  {
+    "gameName": "Unfair Flips",
+    "githubUrl": "https://github.com/xMcacutt-Archipelago/Archipelago-UnfairFlips",
+    "assetName": "unfair_flips.apworld"
+  },
+  {
+    "gameName": "V Rising",
+    "githubUrl": "https://github.com/dghalfor/V-Rising-APWorld",
+    "assetName": "vrising.apworld"
+  },
+  {
+    "gameName": "Vacation Simulator",
+    "githubUrl": "https://github.com/energymaster22/Archipelago",
+    "assetName": "vsim.apworld"
+  },
+  {
+    "gameName": "Vampire Survivors",
+    "githubUrl": "https://github.com/SWCreeperKing/ArchipelagoSurvivors",
+    "assetName": "vampire_survivors.apworld"
+  },
+  {
+    "gameName": "Very Very Valet",
+    "githubUrl": "https://github.com/xMcacutt-Archipelago/Archipelago-VeryVeryValet",
+    "assetName": "very_very_valet.apworld"
+  },
+  {
+    "gameName": "Viscera Cleanup Detail",
+    "githubUrl": "https://github.com/Kryen112/Viscera-Cleanup-Detail-AP",
+    "assetName": "viscera_cleanup_detail.apworld"
+  },
+  {
+    "gameName": "Vision Soft Reset",
+    "githubUrl": "https://github.com/kumquat-ir/Archipelago",
+    "assetName": "vision_soft_reset.apworld"
+  },
+  {
+    "gameName": "Viva Pinata: Trouble in Paradise",
+    "githubUrl": "https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago",
+    "releaseTag": "v0.0.4-alpha",
+    "assetName": "vp_tip.apworld"
+  },
+  {
+    "gameName": "Void Sols",
+    "githubUrl": "https://github.com/cookie966507/Archipelago",
+    "assetName": "void_sols.apworld"
+  },
+  {
+    "gameName": "Voltorb Flip (from Pokémon HG & SS)",
+    "githubUrl": "https://github.com/BlastSlimey/Archipelago",
+    "releaseTag": "voltorb_flip_1.1.1",
+    "assetName": "voltorb_flip.apworld"
+  },
+  {
+    "gameName": "VVVVVV",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "v6.apworld"
+  },
+  {
+    "gameName": "Wario Land 1",
+    "githubUrl": "https://github.com/randomcodegen/Archipelago",
+    "assetName": "wl.apworld"
+  },
+  {
+    "gameName": "Wario Land 3",
+    "githubUrl": "https://github.com/RvPA-Roopa/Wario-Land-3-Archipelago",
+    "assetName": "wl3.apworld"
+  },
+  {
+    "gameName": "Wario Land 4",
+    "githubUrl": "https://github.com/lilDavid/Archipelago-Wario-Land-4",
+    "assetName": "wl4.apworld"
+  },
+  {
+    "gameName": "WarioWare: Twisted!",
+    "githubUrl": "https://github.com/TheLX5/Archipelago",
+    "releaseTag": "wariotwisted-v1.1.1",
+    "assetName": "wario_ware_twisted.apworld"
+  },
+  {
+    "gameName": "Wedding Witch",
+    "githubUrl": "https://github.com/chickentuna/WeddingWitchMod",
+    "assetName": "wedding_witch.apworld"
+  },
+  {
+    "gameName": "Wikipelago",
+    "githubUrl": "https://github.com/Dreskn/Wikipelago-Continued",
+    "assetName": "wikipelago.apworld"
+  },
+  {
+    "gameName": "Wordipelago",
+    "githubUrl": "https://github.com/ProfDeCube/Archipelago",
+    "assetName": "wordipelago.apworld"
+  },
+  {
+    "gameName": "Wynncraft (Minecraft Server)",
+    "githubUrl": "https://github.com/EpicPuppy613/Wynncraft-APWorld",
+    "assetName": "wynncraft.apworld"
+  },
+  {
+    "gameName": "XCOM 2: War of the Chosen",
+    "githubUrl": "https://github.com/MaxReinstadler/X2WOTCArchipelago",
+    "assetName": "x2wotc.apworld"
+  },
+  {
+    "gameName": "Xenoblade Chronicles X",
+    "githubUrl": "https://github.com/MaragonMH/Archipelago",
+    "assetName": "xenobladex.apworld"
+  },
+  {
+    "gameName": "Yarimono",
+    "githubUrl": "https://github.com/msent0/Yarimono-Archipelago",
+    "assetName": "yarimono.apworld"
+  },
+  {
+    "gameName": "Yellow Taxi Goes Vroom",
+    "githubUrl": "https://github.com/soopercool101/Archipelago",
+    "releaseTag": "YTGV.v0.6.1",
+    "assetName": "yellowtaxi.apworld"
+  },
+  {
+    "gameName": "Yet Another Rhythm Game",
+    "githubUrl": "https://github.com/energymaster22/YARGArchipelago",
+    "assetName": "yarg.apworld"
+  },
+  {
+    "gameName": "YOHANE THE PARHELION -BLAZE in the DEEPBLUE-",
+    "githubUrl": "https://github.com/SilicDev/Archipelago",
+    "assetName": "yohane_deepblue.apworld",
+    "releaseTag": "yohane_bitdb-v0.2.4"
+  },
+  {
+    "gameName": "Yooka-Laylee",
+    "githubUrl": "https://github.com/Awareqwx/Archipelago",
+    "assetName": "yooka_laylee.apworld",
+    "releaseTag": "1.0.0-beta.8"
+  },
+  {
+    "gameName": "YS VIII: Lacrimosa of Dana",
+    "githubUrl": "https://github.com/junglechief87/Ys-8-AP-World",
+    "assetName": "ys_8.apworld"
+  },
+  {
+    "gameName": "Yu-Gi-Oh! 2006",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "yugioh06.apworld"
+  },
+  {
+    "gameName": "Yu-Gi-Oh! Dungeon Dice Monsters",
+    "githubUrl": "https://github.com/JustinMarshall98/Archipelago",
+    "assetName": "yugiohddm.apworld"
+  },
+  {
+    "gameName": "Yu-Gi-Oh! Forbidden Memories",
+    "githubUrl": "https://github.com/sg4e/Archipelago",
+    "assetName": "fm.apworld"
+  },
+  {
+    "gameName": "Yu-Gi-Oh! Legacy of the Duelist: Link Evolution",
+    "githubUrl": "https://github.com/HillbillyDroid/YGO-LotD-LE-APWorld",
+    "assetName": "ygo_lotd.apworld"
+  },
+  {
+    "gameName": "Yu-Gi-Oh! World Championship 2008",
+    "githubUrl": "https://github.com/eatntcg/Archipelago",
+    "assetName": "yugioh_wc2008.apworld"
+  },
+  {
+    "gameName": "Zelda II",
+    "githubUrl": "https://github.com/PinkSwitch/Archipelago",
+    "releaseTag": "Zelda2ap1.1",
+    "assetName": "zelda2.apworld"
+  },
+  {
+    "gameName": "Zillion",
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "zillion.apworld"
+  },
+  {
+    "gameName": "Zork Grand Inquisitor",
+    "githubUrl": "https://github.com/SerpentAI/Archipelago",
+    "releaseTag": "zgi-v2.2.0",
+    "assetName": "zork_grand_inquisitor.apworld"
+  },
+  {
+    "gameName": "Zuma Deluxe",
+    "githubUrl": "https://github.com/Movido51/Archipelago",
+    "releaseTag": "zuma-deluxe-v0.1.6-b",
+    "assetName": "zuma_deluxe.apworld"
+  }
+]

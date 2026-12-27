@@ -1,0 +1,2 @@
+# These are historical notes and optional local tests, never application build inputs.
+/private-validation export-ignore

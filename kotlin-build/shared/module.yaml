@@ -1,0 +1,54 @@
+product:
+  type: kmp/lib
+  platforms: [android, iosArm64, iosSimulatorArm64, jvm]
+
+dependencies:
+  - $compose.runtime
+  - $compose.foundation
+  - $libs.compose.material3
+  - $libs.compose.markdown
+  - $libs.compose.uiToolingPreview
+  - $compose.ui
+  - $compose.components.resources
+  - $libs.androidx.lifecycle.viewmodelCompose
+  - $libs.androidx.lifecycle.runtimeCompose
+  - $libs.kotlinx.serialization.json
+  - $libs.ktor.client.core
+  - $libs.ktor.client.contentNegotiation
+  - $libs.ktor.client.websockets
+  - $libs.ktor.serialization.kotlinxJson
+  - $libs.koin.core
+  - $libs.koin.compose
+  - $libs.okio
+
+dependencies@android:
+  - $libs.androidx.activity.compose
+  - $libs.ktor.client.okhttp
+  - $libs.orhanobut.logger
+
+dependencies@ios:
+  - $libs.ktor.client.darwin
+
+dependencies@jvm:
+  - $compose.desktop.currentOs
+  - $libs.ktor.client.okhttp
+
+test-dependencies:
+  - $libs.kotlin.test
+  - $libs.kotlinx.coroutines.test
+
+settings:
+  junit: junit-4
+  kotlin:
+    version: 2.5.0
+    serialization: enabled
+  jvm:
+    release: 11
+  compose:
+    enabled: true
+    resources:
+      packageName: waystone.shared.generated.resources
+      exposedAccessors: true
+
+plugins:
+  build-support: enabled

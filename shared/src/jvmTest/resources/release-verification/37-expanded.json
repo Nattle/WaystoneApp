@@ -1,0 +1,138 @@
+{
+  "include": "37.lua",
+  "validation_scope": "scoped_shared_host_behavior_not_full_compatibility",
+  "map_assets": {
+    "OV": "images/maps/overview.jpg",
+    "TT": "images/maps/traverse.jpg",
+    "WL": "images/maps/wonderland.jpg",
+    "OC": "images/maps/olympus.jpg",
+    "DJ": "images/maps/jungle.jpg",
+    "AG": "images/maps/agrabah.jpg",
+    "AG_Cave": "images/maps/agrabah_cave.jpg",
+    "Mon": "images/maps/monstro.jpg",
+    "AT": "images/maps/atlantica.jpg",
+    "HT": "images/maps/halloween.jpg",
+    "NL": "images/maps/neverland.jpg",
+    "HB": "images/maps/hollow_bastion.jpg",
+    "EOTW": "images/maps/end.jpg",
+    "DI": "images/maps/destiny_islands.jpg",
+    "100Acre": "images/maps/100acre.jpg"
+  },
+  "markers": {
+    "@100 Acre Chests/Meadow": {
+      "map": "100Acre",
+      "x": 3209,
+      "y": 1668,
+      "resolved_sections": 1
+    },
+    "@Agrabah - Chests/Plaza - Near Storage": {
+      "map": "AG",
+      "x": 446,
+      "y": 1431,
+      "resolved_sections": 1
+    },
+    "@Cave of Wonders - Chests/Cave Entrance - Left Ledge": {
+      "map": "AG_Cave",
+      "x": 1850,
+      "y": 1078,
+      "resolved_sections": 1
+    },
+    "@Atlantica - Chests/Sunken Ship - Flipped Boat": {
+      "map": "AT",
+      "x": 3221,
+      "y": 829,
+      "resolved_sections": 1
+    },
+    "@Deep Jungle Chests/Tree House - Underneath": {
+      "map": "DJ",
+      "x": 1003,
+      "y": 430,
+      "resolved_sections": 1
+    },
+    "@Destiny Islands - Day 1/Seashore - Near Bridge": {
+      "map": "DI",
+      "x": 1314,
+      "y": 1117,
+      "resolved_sections": 1
+    },
+    "@Halloween Town - Chests/Moonlight Hill - White Trinity": {
+      "map": "HT",
+      "x": 1483,
+      "y": 1551,
+      "resolved_sections": 1
+    },
+    "@Hollow Bastion Chests/Rising Falls - Water Surface": {
+      "map": "HB",
+      "x": 676,
+      "y": 2650,
+      "resolved_sections": 1
+    },
+    "@Monstro - Chests/Chamber 6 - Platform Opposite Chamber 5": {
+      "map": "Mon",
+      "x": 1214,
+      "y": 893,
+      "resolved_sections": 1
+    },
+    "@Neverland - Chests/Pirate Ship - White Trinity": {
+      "map": "NL",
+      "x": 1290,
+      "y": 338,
+      "resolved_sections": 1
+    },
+    "@Olympus Coliseum Chests/Coliseum Gates - Left Columns": {
+      "map": "OC",
+      "x": 670,
+      "y": 856,
+      "resolved_sections": 1
+    },
+    "@Overview/Traverse Town - 1st Visit": {
+      "map": "OV",
+      "x": 163,
+      "y": 77,
+      "resolved_sections": 22
+    },
+    "@Traverse Town Chests/1st District - Accessory Shop Roof": {
+      "map": "TT",
+      "x": 1422,
+      "y": 1850,
+      "resolved_sections": 1,
+      "canonical_section": "@Overview/Traverse Town - 1st Visit/1st District - Accessory Shop Roof Chest",
+      "location_id": 2650212
+    },
+    "@Wonderland Chests/Rabbit Hole - Green Trinity": {
+      "map": "WL",
+      "x": 301,
+      "y": 355,
+      "resolved_sections": 1
+    },
+    "@End of the World/Final Dimension 1": {
+      "map": "EOTW",
+      "x": 309,
+      "y": 632,
+      "resolved_sections": 1
+    }
+  },
+  "steps": [
+    {
+      "label": "Canonical roof chest starts unchecked",
+      "lua": "local o=assert(Tracker:FindObjectForCode(LOCATION_MAPPING[2650212][1])); assert(o.AvailableChestCount==1)",
+      "location": {
+        "id": 2650212,
+        "name": "1st District - Accessory Shop Roof Chest"
+      }
+    },
+    {
+      "label": "Exact check updates canonical roof chest",
+      "lua": "local o=assert(Tracker:FindObjectForCode(LOCATION_MAPPING[2650212][1])); assert(o.AvailableChestCount==0)"
+    }
+  ],
+  "projected_markers": [
+    {
+      "map": "TT",
+      "label": "1st District - Accessory Shop Roof",
+      "x": 1422,
+      "y": 1850,
+      "section": "1st District - Accessory Shop Roof Chest"
+    }
+  ]
+}

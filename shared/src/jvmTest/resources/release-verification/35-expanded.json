@@ -1,0 +1,52 @@
+{
+  "include": "35.lua",
+  "validation_scope": "scoped_shared_host_behavior_not_full_compatibility",
+  "item_stages": [
+    {
+      "code": "cut",
+      "stage": 0,
+      "image": "images/items/hm01_cut.png",
+      "overlays": [
+        "images/overlays/cascade.png"
+      ]
+    },
+    {
+      "code": "cut",
+      "stage": 1,
+      "image": "images/items/hm01_cut.png",
+      "overlays": [
+        "images/overlays/cascade.png",
+        "images/overlays/boulderextra.png"
+      ]
+    },
+    {
+      "code": "fly",
+      "stage": 0,
+      "image": "images/items/hm02_fly.png",
+      "overlays": [
+        "images/overlays/thunder.png"
+      ]
+    }
+  ],
+  "layout_codes": [
+    "cut",
+    "fly",
+    "EVENT_OAK_GOT_PARCEL",
+    "EVENT_RESCUED_MR_FUJI"
+  ],
+  "steps": [
+    {
+      "label": "Items Only omits map views",
+      "presentation": {
+        "map_view_count": 0,
+        "has_available_maps": false
+      }
+    }
+  ],
+  "view_layout_codes": [
+    "cut",
+    "fly",
+    "EVENT_OAK_GOT_PARCEL",
+    "EVENT_RESCUED_MR_FUJI"
+  ]
+}

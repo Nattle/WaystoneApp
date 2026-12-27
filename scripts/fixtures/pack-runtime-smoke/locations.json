@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Relay Cabinet",
+    "map_locations": [{ "map": "relay", "x": 32, "y": 32 }],
+    "sections": [
+      { "name": "Cabinet Check", "item_count": 1, "access_rules": ["$relayReady"] }
+    ]
+  }
+]

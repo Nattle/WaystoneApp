@@ -1,0 +1,5 @@
+[
+  { "name": "Sun Key", "type": "toggle", "codes": "sun_key" },
+  { "name": "Moon Key", "type": "toggle", "codes": "moon_key" },
+  { "name": "Auto Tab", "type": "static", "codes": "auto_tab" }
+]

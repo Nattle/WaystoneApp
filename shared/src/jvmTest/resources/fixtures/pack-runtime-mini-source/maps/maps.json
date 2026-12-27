@@ -1,0 +1,4 @@
+[
+  { "name": "world", "img": "maps/world.png" },
+  { "name": "cavern", "img": "maps/cavern.png" }
+]

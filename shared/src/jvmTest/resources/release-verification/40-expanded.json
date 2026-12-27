@@ -1,0 +1,100 @@
+{
+  "include": "40-expanded.lua",
+  "validation_scope": "scoped_shared_host_behavior_not_full_compatibility",
+  "steps": [
+    {
+      "label": "Coneria key gate starts closed",
+      "accessibility": {
+        "@Inner Sea/Coneria Castle/Coneria Castle Chests": 0
+      },
+      "projected_sections": [
+        {
+          "variants": [
+            "standard",
+            "shardHunt"
+          ],
+          "map": "overworld",
+          "marker": "Coneria Castle",
+          "section": "Coneria Castle Chests",
+          "state": "Unavailable"
+        }
+      ]
+    },
+    {
+      "label": "Mapped key opens Coneria chest gate",
+      "lua": "WaystoneDispatchItem(0,261,'Key',1)",
+      "accessibility": {
+        "@Inner Sea/Coneria Castle/Coneria Castle Chests": 6
+      },
+      "projected_sections": [
+        {
+          "variants": [
+            "standard",
+            "shardHunt"
+          ],
+          "map": "overworld",
+          "marker": "Coneria Castle",
+          "section": "Coneria Castle Chests",
+          "state": "Available"
+        }
+      ]
+    },
+    {
+      "label": "Clear closes gate and permits index zero replay",
+      "lua": "WaystoneDispatchClear({}); assert(not Tracker:FindObjectForCode('key').Active)",
+      "accessibility": {
+        "@Inner Sea/Coneria Castle/Coneria Castle Chests": 0
+      },
+      "projected_sections": [
+        {
+          "variants": [
+            "standard",
+            "shardHunt"
+          ],
+          "map": "overworld",
+          "marker": "Coneria Castle",
+          "section": "Coneria Castle Chests",
+          "state": "Unavailable"
+        }
+      ]
+    },
+    {
+      "label": "Key and lute without goal leave final dungeon locked",
+      "lua": "WaystoneDispatchItem(0,261,'Key',1); WaystoneDispatchItem(1,257,'Lute',1)",
+      "accessibility": {
+        "@Inner Sea/Temple of Fiends Revisited/ToFR": 0
+      }
+    },
+    {
+      "label": "Four manual orbs open final dungeon in standard variants",
+      "variants": [
+        "standard",
+        "standardNoMap"
+      ],
+      "lua": "for _,code in ipairs({'earthorb','fireorb','waterorb','airorb'}) do Tracker:FindObjectForCode(code).CurrentStage=1 end",
+      "accessibility": {
+        "@Inner Sea/Temple of Fiends Revisited/ToFR": 6
+      }
+    },
+    {
+      "label": "Twenty shards open final dungeon in shard map variant",
+      "variants": [
+        "shardHunt"
+      ],
+      "lua": "Tracker:FindObjectForCode('shardsRequired').CurrentStage=4; for i=2,21 do WaystoneDispatchItem(i,277,'Shard',1) end",
+      "accessibility": {
+        "@Inner Sea/Temple of Fiends Revisited/ToFR": 6
+      }
+    },
+    {
+      "label": "Mapless shard variant retains four-orb predicate despite reaching target",
+      "variants": [
+        "shardHuntNoMap"
+      ],
+      "lua": "Tracker:FindObjectForCode('shardsRequired').CurrentStage=4; for i=2,21 do WaystoneDispatchItem(i,277,'Shard',1) end; assert(hasEnoughShards()==1 and not canBreakOrb())",
+      "accessibility": {
+        "@Inner Sea/Temple of Fiends Revisited/ToFR": 0
+      }
+    }
+  ]
+}

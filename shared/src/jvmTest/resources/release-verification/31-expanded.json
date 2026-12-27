@@ -1,0 +1,61 @@
+{
+  "include": "31.lua",
+  "validation_scope": "scoped_shared_host_behavior_not_full_compatibility",
+  "grids": [
+    {
+      "path": "layouts/inlogic/inlogic_new.json",
+      "definition": "pokedex_inlogic",
+      "width": 170,
+      "height": 34,
+      "lua_items": true
+    },
+    {
+      "path": "layouts/inlogic/inlogic_split.json",
+      "definition": "pokedex_inlogic",
+      "width": 170,
+      "height": 34,
+      "lua_items": true
+    }
+  ],
+  "steps": [
+    {
+      "label": "In Logic entries exist and full tracker has maps",
+      "lua": "for i=1,20 do assert(Tracker:FindObjectForCode('inlogic_'..i)) end; INLOGIC_ITEMS[1]:show({text='Sample evolution'}); INLOGIC_DIRTY=false",
+      "presentation": {
+        "has_available_maps": true
+      }
+    }
+  ],
+  "layout_codes": [
+    "inlogic_1"
+  ],
+  "view_layout_codes": [
+    "inlogic_1",
+    "inlogic_2",
+    "inlogic_3",
+    "inlogic_4",
+    "inlogic_5",
+    "inlogic_6",
+    "inlogic_7",
+    "inlogic_8",
+    "inlogic_9",
+    "inlogic_10",
+    "inlogic_11",
+    "inlogic_12",
+    "inlogic_13",
+    "inlogic_14",
+    "inlogic_15",
+    "inlogic_16",
+    "inlogic_17",
+    "inlogic_18",
+    "inlogic_19",
+    "inlogic_20"
+  ],
+  "view_layout_overlays": {
+    "inlogic_1": "Sample evolution"
+  },
+  "map_assets": {
+    "Sinnoh": "images/maps/sinnoh.png",
+    "twinleaftown": "images/maps/twinleaftown.png"
+  }
+}

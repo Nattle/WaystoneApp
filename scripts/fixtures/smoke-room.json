@@ -1,0 +1,8 @@
+{
+  "hello": [{"cmd":"RoomInfo","games":["Relay Cabinet"],"seed_name":"SmokeRoom","version":{"major":0,"minor":6,"build":8}}],
+  "accept": [
+    {"cmd":"Connected","slot":1,"team":0,"slot_data":{},"players":[{"team":0,"slot":1,"name":"Smoke","alias":"Smoke"}],"slot_info":{"1":{"name":"Smoke","game":"Relay Cabinet","type":1}}},
+    {"cmd":"DataPackage","data":{"games":{"Relay Cabinet":{"item_name_to_id":{},"location_name_to_id":{}}}}},
+    {"cmd":"ReceivedItems","index":0,"items":[]}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "include": "13.lua",
+  "validation_scope": "scoped_shared_host_behavior_not_full_compatibility",
+  "grids": [
+    {"path": "layouts/explanation.json", "definition": "explanation", "width": 3, "height": 3}
+  ]
+}

@@ -1,0 +1,25 @@
+product: jvm/app
+layout: maven-like
+
+dependencies:
+  - //kotlin-build/shared
+  - $compose.desktop.currentOs
+  - $libs.kotlinx.coroutinesSwing
+  - $libs.kotlinx.serialization.json
+  - $libs.ktor.client.okhttp
+  - $compose.components.resources
+  - $compose.preview
+
+test-dependencies:
+  - $libs.kotlin.test.junit
+  - $libs.compose.uiTest
+
+settings:
+  junit: junit-4
+  compose: enabled
+  jvm:
+    mainClass: dev.nattle.waystone.MainKt
+    release: 11
+
+plugins:
+  desktop-package: enabled

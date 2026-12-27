@@ -1,0 +1,377 @@
+[
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "adventure.apworld",
+    "bundledWorldDirectory": "adventure"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "ahit.apworld",
+    "bundledWorldDirectory": "ahit"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "alttp.apworld",
+    "unavailableReason": "Requires maseya-z3pr and xxtea, which are not bundled in Waystone’s tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "apquest.apworld",
+    "bundledWorldDirectory": "apquest"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "aquaria.apworld",
+    "bundledWorldDirectory": "aquaria"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "cccharles.apworld",
+    "bundledWorldDirectory": "cccharles"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "celeste64.apworld",
+    "bundledWorldDirectory": "celeste64"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "civ_6.apworld",
+    "bundledWorldDirectory": "civ_6"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "dark_souls_3.apworld",
+    "bundledWorldDirectory": "dark_souls_3"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "dkc3.apworld",
+    "unavailableReason": "The core world is not present in Waystone’s current Archipelago source bundle, and no standalone release asset is cataloged."
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "dlcquest.apworld",
+    "bundledWorldDirectory": "dlcquest"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "earthbound.apworld",
+    "unavailableReason": "Requires Archipelago’s AutoSNIClient module, which is not bundled in Waystone’s tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "faxanadu.apworld",
+    "bundledWorldDirectory": "faxanadu"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "ff1.apworld",
+    "bundledWorldDirectory": "ff1"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "ffmq.apworld",
+    "unavailableReason": "Requires Archipelago’s AutoSNIClient module, which is not bundled in Waystone’s tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "hylics2.apworld",
+    "bundledWorldDirectory": "hylics2"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "inscryption.apworld",
+    "bundledWorldDirectory": "inscryption"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "jakanddaxter.apworld",
+    "unavailableReason": "Requires PyMemoryEditor, which is not bundled in Waystone’s tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "kdl3.apworld",
+    "unavailableReason": "Requires Archipelago’s MultiServer module, which is not bundled in Waystone’s tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "kh1.apworld",
+    "bundledWorldDirectory": "kh1"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "kh2.apworld",
+    "unavailableReason": "Requires Pymem, which is not bundled in Waystone’s tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "mega_man_battle_network_3.apworld",
+    "bundledWorldDirectory": "mmbn3"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "messenger.apworld",
+    "bundledWorldDirectory": "messenger"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "mlss.apworld",
+    "bundledWorldDirectory": "mlss"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "mm2.apworld",
+    "bundledWorldDirectory": "mm2"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "noita.apworld",
+    "bundledWorldDirectory": "noita"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "old_school_runescape.apworld",
+    "bundledWorldDirectory": "osrs"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "oot.apworld",
+    "bundledWorldDirectory": "oot"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "pokemon_emerald.apworld",
+    "bundledWorldDirectory": "pokemon_emerald"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "pokemon_rb.apworld",
+    "bundledWorldDirectory": "pokemon_rb"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "raft.apworld",
+    "unavailableReason": "Its core package expects a locations.json data file that the mobile runtime staging format does not preserve."
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "ror2.apworld",
+    "bundledWorldDirectory": "ror2"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "sa2b.apworld",
+    "bundledWorldDirectory": "sa2b"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "shapez.apworld",
+    "bundledWorldDirectory": "shapez"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "shivers.apworld",
+    "bundledWorldDirectory": "shivers"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "shorthike.apworld",
+    "bundledWorldDirectory": "shorthike"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "sm.apworld",
+    "unavailableReason": "Requires Archipelago’s AutoSNIClient module, which is not bundled in Waystone’s tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "sm64ex.apworld",
+    "bundledWorldDirectory": "sm64ex"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "smz3.apworld",
+    "unavailableReason": "Requires Archipelago’s AutoSNIClient module, which is not bundled in Waystone’s tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "soe.apworld",
+    "unavailableReason": "Requires third-party dependencies not bundled in Waystone’s tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "subnautica.apworld",
+    "bundledWorldDirectory": "subnautica"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "super_mario_land_2.apworld",
+    "bundledWorldDirectory": "marioland2"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "timespinner.apworld",
+    "bundledWorldDirectory": "timespinner"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "tloz.apworld",
+    "unavailableReason": "Requires bsdiff4, which is not bundled in Waystone’s tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "tww.apworld",
+    "unavailableReason": "Requires dolphin-memory-engine, which is not bundled in Waystone’s tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "undertale.apworld",
+    "bundledWorldDirectory": "undertale"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "v6.apworld",
+    "bundledWorldDirectory": "v6"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "witness.apworld",
+    "bundledWorldDirectory": "witness"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "yugioh06.apworld",
+    "bundledWorldDirectory": "yugioh06"
+  },
+  {
+    "githubUrl": "https://github.com/ArchipelagoMW/Archipelago",
+    "assetName": "zillion.apworld",
+    "unavailableReason": "Requires zilliandomizer from GitHub, which is not bundled in Waystone’s tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/BenDipp/HitmanPopTracker",
+    "unavailableReason": "Not currently supported: this pack's Lua startup does not complete safely."
+  },
+  {
+    "githubUrl": "https://github.com/Cyb3RGER/bfbb_ap_world",
+    "unavailableReason": "The release only provides a platform-specific Python wheel archive, not a standalone APWorld asset supported by the catalog."
+  },
+  {
+    "githubUrl": "https://github.com/DotsofdarknessArchipelago/HuniePopArchipelago",
+    "unavailableReason": "Not currently supported: this pack's Lua startup does not complete safely."
+  },
+  {
+    "githubUrl": "https://github.com/DotsofdarknessArchipelago/HuniePopArchipelago",
+    "assetName": "huniepop.apworld"
+  },
+  {
+    "githubUrl": "https://github.com/Happyhappyism/Bomberman-64-Archipelago",
+    "assetName": "bomberman_64.apworld",
+    "unavailableReason": "Requires Archipelago's Patch module, which is not bundled in Waystone's tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/Happyhappyism/Bomberman-Quest-Archipelago",
+    "assetName": "bomberman_quest.apworld",
+    "unavailableReason": "Requires Archipelago's Patch module, which is not bundled in Waystone's tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/Happyhappyism/Bomberman-The-Second-Attack-Archipelago",
+    "assetName": "bomberman_tsa.apworld",
+    "unavailableReason": "Imports desktop Tkinter, which is unavailable in the mobile tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/Happyhappyism/Plok-Archipelago",
+    "assetName": "plok.apworld",
+    "unavailableReason": "Imports the Archipelago SNI client module, which is unavailable in the mobile tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/Joshark/archipelago-sms",
+    "assetName": "sms.apworld",
+    "unavailableReason": "Requires gclib, which is not bundled in Waystone's tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/Redriel57/Super-Paper-Mario-AP",
+    "assetName": "manual_superpapermario_redriel.apworld",
+    "unavailableReason": "Requires an Archipelago Options API newer than the version bundled with Waystone."
+  },
+  {
+    "githubUrl": "https://github.com/Rosalie-A/Archipelago",
+    "assetName": "fftii.apworld",
+    "unavailableReason": "Imports the Archipelago server module, which is unavailable in the mobile tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/SilicDev/Archipelago",
+    "unavailableReason": "Requires Pymem, which is not bundled in Waystone's tracker runtime.",
+    "assetName": "yohane_deepblue.apworld"
+  },
+  {
+    "githubUrl": "https://github.com/Silvris/Archipelago",
+    "assetName": "kss.apworld",
+    "unavailableReason": "Imports `worlds.AutoSNIClient`, which is unavailable in Waystone's tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/Silvris/Archipelago",
+    "unavailableReason": "Imports Archipelago's MultiServer module, which is not bundled in Waystone's tracker runtime.",
+    "assetName": "pokemon_pinball_rs.apworld"
+  },
+  {
+    "githubUrl": "https://github.com/Sim10XXX/C2AP",
+    "assetName": "crash2.apworld",
+    "unavailableReason": "Imports `worlds.tunic`, which is not bundled in Waystone's tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/TheLX5/Archipelago",
+    "assetName": "dktoluca.apworld",
+    "unavailableReason": "Imports `worlds.AutoSNIClient`, which is unavailable in Waystone's tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/TheLX5/Archipelago",
+    "assetName": "waffles.apworld",
+    "unavailableReason": "Imports `worlds.AutoSNIClient`, which is unavailable in Waystone's tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/ToxicFrog/mercs-ap",
+    "unavailableReason": "No Github release tags."
+  },
+  {
+    "githubUrl": "https://github.com/WritingHusky/Twilight_Princess_apworld",
+    "unavailableReason": "The release provides a ZIP package rather than a standalone APWorld asset supported by the catalog."
+  },
+  {
+    "githubUrl": "https://github.com/ZorkManu/SettlersHeritageOfKingsAPWorld",
+    "unavailableReason": "No Github release tags."
+  },
+  {
+    "githubUrl": "https://github.com/anonymous-heap/Archipelago",
+    "assetName": "cvaos.apworld",
+    "unavailableReason": "Requires bytemaker and pydantic dependencies, which are not bundled in Waystone's tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/cokeman5/LK2Archipelago",
+    "assetName": "LostKingdoms2.apworld",
+    "unavailableReason": "Requires gclib, which is not bundled in Waystone's tracker runtime."
+  },
+  {
+    "githubUrl": "https://github.com/skilliard/AOE4-Archipelago",
+    "unavailableReason": "No Github release tags."
+  },
+  {
+    "githubUrl": "https://github.com/xMcacutt-Archipelago/CartogrAP",
+    "unavailableReason": "No Github release tags."
+  },
+  {
+    "githubUrl": "https://github.com/RunInAWeek/Kirby-64-Archipelago-Tracker",
+    "unavailableReason": "missing_startup_script"
+  },
+  {
+    "githubUrl": "https://github.com/Jeffdev-Archipelago-Implementations/Archipelago-Skul",
+    "assetName": "skul.apworld",
+    "unavailableReason": "repository_unavailable"
+  },
+  {
+    "githubUrl": "https://github.com/DannySchultzDev/Slay-The-Princess-PopTracker",
+    "assetName": "Slay.The.Princess.Poptracker.zip",
+    "unavailableReason": "archive_too_large"
+  }
+]

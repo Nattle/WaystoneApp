@@ -1,0 +1,252 @@
+{
+  "include": "26.lua",
+  "validation_scope": "scoped_shared_host_behavior_not_full_compatibility",
+  "steps": [
+    {
+      "label": "Frost absent with Lash and sequence breaks shown",
+      "lua": "for _,c in ipairs({'frost','lash','burst','growth','lift','magma_rock_shortcut','sett_hide_yellows'}) do Tracker:FindObjectForCode(c).Active=false end; Tracker:FindObjectForCode('lash').Active=true",
+      "accessibility": {
+        "@Overworld/Indra/Shrine of the Sea God/Breaking Bridges Room": 0
+      },
+      "projected_sections": [
+        {
+          "map": "weyard",
+          "marker": "Shrine of the Sea God",
+          "section": "Breaking Bridges Room",
+          "state": "Unavailable"
+        }
+      ]
+    },
+    {
+      "label": "Frost absent with Lash and sequence breaks hidden",
+      "lua": "Tracker:FindObjectForCode('sett_hide_yellows').Active=true",
+      "accessibility": {
+        "@Overworld/Indra/Shrine of the Sea God/Breaking Bridges Room": 0
+      },
+      "projected_sections": [
+        {
+          "map": "weyard",
+          "marker": "Shrine of the Sea God",
+          "section": "Breaking Bridges Room",
+          "state": "Unavailable"
+        }
+      ]
+    },
+    {
+      "label": "Frost and Lash open Breaking Bridges",
+      "lua": "Tracker:FindObjectForCode('frost').Active=true; Tracker:FindObjectForCode('lash').Active=true",
+      "accessibility": {
+        "@Overworld/Indra/Shrine of the Sea God/Breaking Bridges Room": 6
+      },
+      "projected_sections": [
+        {
+          "map": "weyard",
+          "marker": "Shrine of the Sea God",
+          "section": "Breaking Bridges Room",
+          "state": "Available"
+        }
+      ]
+    },
+    {
+      "label": "Frost and Lash open Breaking Bridges with sequence breaks shown",
+      "lua": "Tracker:FindObjectForCode('sett_hide_yellows').Active=false",
+      "accessibility": {
+        "@Overworld/Indra/Shrine of the Sea God/Breaking Bridges Room": 6
+      },
+      "projected_sections": [
+        {
+          "map": "weyard",
+          "marker": "Shrine of the Sea God",
+          "section": "Breaking Bridges Room",
+          "state": "Available"
+        }
+      ]
+    },
+    {
+      "label": "Shortcut without Burst does not reach Djinn",
+      "lua": "Tracker:FindObjectForCode('lemurian_ship').Active=true; Tracker:FindObjectForCode('grind').Active=true; Tracker:FindObjectForCode('lift').Active=true; Tracker:FindObjectForCode('magma_rock_shortcut').Active=true; Tracker:FindObjectForCode('burst').Active=false; Tracker:FindObjectForCode('growth').Active=false",
+      "accessibility": {
+        "@Overworld/Western Sea/Magma Rock Interior/Torch": 0,
+        "@Overworld/Western Sea/Magma Rock Interior/Fury": 0
+      },
+      "projected_sections": [
+        {
+          "map": "weyard",
+          "marker": "Magma Rock Interior",
+          "section": "4F - West Side",
+          "state": "Unavailable"
+        }
+      ]
+    },
+    {
+      "label": "Shortcut and Burst reach both Djinn",
+      "lua": "Tracker:FindObjectForCode('burst').Active=true",
+      "accessibility": {
+        "@Overworld/Western Sea/Magma Rock Interior/Torch": 6,
+        "@Overworld/Western Sea/Magma Rock Interior/Fury": 6
+      },
+      "projected_sections": [
+        {
+          "map": "weyard",
+          "marker": "Magma Rock Interior",
+          "section": "4F - West Side",
+          "state": "Available",
+          "hosted_groups": {
+            "Torch": "mars_10",
+            "Fury": "mars_11"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Hosted Torch primary action updates its popup item",
+      "item_action": {
+        "code": "mars_10",
+        "action": "Primary"
+      },
+      "projected_sections": [
+        {
+          "map": "weyard",
+          "marker": "Magma Rock Interior",
+          "section": "4F - West Side",
+          "state": "Available",
+          "item_snapshot": true,
+          "hosted_active": {
+            "Torch": true,
+            "Fury": false
+          }
+        }
+      ]
+    },
+    {
+      "label": "Hosted Torch secondary action restores its state",
+      "item_action": {
+        "code": "mars_10",
+        "action": "Secondary"
+      },
+      "projected_sections": [
+        {
+          "map": "weyard",
+          "marker": "Magma Rock Interior",
+          "section": "4F - West Side",
+          "state": "Available",
+          "item_snapshot": true,
+          "hosted_active": {
+            "Torch": false,
+            "Fury": false
+          }
+        }
+      ]
+    },
+    {
+      "label": "Hosted Fury primary action updates its popup item",
+      "item_action": {
+        "code": "mars_11",
+        "action": "Primary"
+      },
+      "projected_sections": [
+        {
+          "map": "weyard",
+          "marker": "Magma Rock Interior",
+          "section": "4F - West Side",
+          "state": "Available",
+          "item_snapshot": true,
+          "hosted_active": {
+            "Torch": false,
+            "Fury": true
+          }
+        }
+      ]
+    },
+    {
+      "label": "Hosted Fury secondary action restores its state",
+      "item_action": {
+        "code": "mars_11",
+        "action": "Secondary"
+      },
+      "projected_sections": [
+        {
+          "map": "weyard",
+          "marker": "Magma Rock Interior",
+          "section": "4F - West Side",
+          "state": "Available",
+          "item_snapshot": true,
+          "hosted_active": {
+            "Torch": false,
+            "Fury": false
+          }
+        }
+      ]
+    },
+    {
+      "label": "Alternate path requires Growth",
+      "lua": "Tracker:FindObjectForCode('magma_rock_shortcut').Active=false",
+      "accessibility": {
+        "@Overworld/Western Sea/Magma Rock Interior/Torch": 0,
+        "@Overworld/Western Sea/Magma Rock Interior/Fury": 0
+      },
+      "projected_sections": [
+        {
+          "map": "weyard",
+          "marker": "Magma Rock Interior",
+          "section": "4F - West Side",
+          "state": "Unavailable"
+        }
+      ]
+    },
+    {
+      "label": "Burst Growth and Lash reach both Djinn",
+      "lua": "Tracker:FindObjectForCode('growth').Active=true",
+      "accessibility": {
+        "@Overworld/Western Sea/Magma Rock Interior/Torch": 6,
+        "@Overworld/Western Sea/Magma Rock Interior/Fury": 6
+      },
+      "projected_sections": [
+        {
+          "map": "weyard",
+          "marker": "Magma Rock Interior",
+          "section": "4F - West Side",
+          "state": "Available"
+        }
+      ]
+    },
+    {
+      "label": "Exact Breaking Bridges check updates its section",
+      "lua": "assert(Tracker:FindObjectForCode('@Overworld/Indra/Shrine of the Sea God/Breaking Bridges Room').AvailableChestCount==1)",
+      "location": {
+        "id": 992968,
+        "name": "Breaking Bridges Room"
+      }
+    },
+    {
+      "label": "Breaking Bridges check is marked complete",
+      "lua": "assert(Tracker:FindObjectForCode('@Overworld/Indra/Shrine of the Sea God/Breaking Bridges Room').AvailableChestCount==0)",
+      "projected_sections": [
+        {
+          "map": "weyard",
+          "marker": "Shrine of the Sea God",
+          "section": "Breaking Bridges Room",
+          "state": "Complete",
+          "location_snapshot": true
+        }
+      ]
+    },
+    {
+      "label": "Clear resets mapped abilities and closes Breaking Bridges",
+      "clear": {},
+      "lua": "assert(Tracker:FindObjectForCode('@Overworld/Indra/Shrine of the Sea God/Breaking Bridges Room').AvailableChestCount==1); assert(not Tracker:FindObjectForCode('frost').Active); assert(not Tracker:FindObjectForCode('lash').Active); assert(not Tracker:FindObjectForCode('burst').Active)",
+      "accessibility": {
+        "@Overworld/Indra/Shrine of the Sea God/Breaking Bridges Room": 0
+      },
+      "projected_sections": [
+        {
+          "map": "weyard",
+          "marker": "Shrine of the Sea God",
+          "section": "Breaking Bridges Room",
+          "state": "Unavailable",
+          "location_snapshot": true
+        }
+      ]
+    }
+  ]
+}

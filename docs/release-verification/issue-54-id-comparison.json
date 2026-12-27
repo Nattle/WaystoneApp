@@ -1,0 +1,697 @@
+{
+  "tracker": {
+    "version": "0.2.0",
+    "sha256": "e396fa8f651dc5d4e3abeb93a8149ea997d2d081ec6aa6870dd0f58b600c14b4"
+  },
+  "apworld": {
+    "version": "0.11.0",
+    "sha256": "9d38052319dae0ad26a3039b03ff710832defa4b8d4239d5c20ffa50d00dabcc",
+    "items_py_sha256": "e24a42459569f8df2efa0c4dd97310616b731aaee9cb5cda18a43cf94782529a",
+    "logic_yaml_sha256": "30c9398c100d0e6531af20ab25a05613d4f15569fb0e68047be61e9e1339af46"
+  },
+  "progression_id_pairs": [
+    {
+      "id": 1,
+      "world_name": "Dream Breaker",
+      "tracker_code": "breaker"
+    },
+    {
+      "id": 3,
+      "world_name": "Sun Greaves",
+      "tracker_code": "greaves"
+    },
+    {
+      "id": 4,
+      "world_name": "Slide",
+      "tracker_code": "slide"
+    },
+    {
+      "id": 5,
+      "world_name": "Solar Wind",
+      "tracker_code": "solar"
+    },
+    {
+      "id": 6,
+      "world_name": "Sunsetter",
+      "tracker_code": "sunsetter"
+    },
+    {
+      "id": 7,
+      "world_name": "Strikebreak",
+      "tracker_code": "strikebreak"
+    },
+    {
+      "id": 8,
+      "world_name": "Cling Gem",
+      "tracker_code": "cling"
+    },
+    {
+      "id": 9,
+      "world_name": "Ascendant Light",
+      "tracker_code": "ascendant"
+    },
+    {
+      "id": 10,
+      "world_name": "Soul Cutter",
+      "tracker_code": "cutter"
+    },
+    {
+      "id": 11,
+      "world_name": "Heliacal Power",
+      "tracker_code": "heliacal"
+    },
+    {
+      "id": 20,
+      "world_name": "Small Key",
+      "tracker_code": "smallkey"
+    },
+    {
+      "id": 21,
+      "world_name": "Major Key - Empty Bailey",
+      "tracker_code": "majorkey"
+    },
+    {
+      "id": 22,
+      "world_name": "Major Key - The Underbelly",
+      "tracker_code": "majorkey"
+    },
+    {
+      "id": 23,
+      "world_name": "Major Key - Tower Remains",
+      "tracker_code": "majorkey"
+    },
+    {
+      "id": 24,
+      "world_name": "Major Key - Sansa Keep",
+      "tracker_code": "majorkey"
+    },
+    {
+      "id": 25,
+      "world_name": "Major Key - Twilight Theatre",
+      "tracker_code": "majorkey"
+    },
+    {
+      "id": 26,
+      "world_name": "Progressive Slide",
+      "tracker_code": "progslide"
+    },
+    {
+      "id": 27,
+      "world_name": "Air Kick",
+      "tracker_code": "airkick"
+    },
+    {
+      "id": 28,
+      "world_name": "Progressive Dream Breaker",
+      "tracker_code": "progbreaker"
+    },
+    {
+      "id": 37,
+      "world_name": "Cling Shard",
+      "tracker_code": "clingshard"
+    }
+  ],
+  "location_id_pairs": [
+    {
+      "id": 1,
+      "world_name": "Dilapidated Dungeon - Dream Breaker",
+      "tracker_path": "@Dilapitaded Dungeon/Dream Breaker/"
+    },
+    {
+      "id": 2,
+      "world_name": "Dilapidated Dungeon - Slide",
+      "tracker_path": "@Dilapitaded Dungeon/Slide/"
+    },
+    {
+      "id": 3,
+      "world_name": "Dilapidated Dungeon - Alcove Near Mirror",
+      "tracker_path": "@Dilapitaded Dungeon/Alcove Near Mirror/"
+    },
+    {
+      "id": 4,
+      "world_name": "Dilapidated Dungeon - Dark Orbs",
+      "tracker_path": "@Dilapitaded Dungeon/Dark Orbs/"
+    },
+    {
+      "id": 5,
+      "world_name": "Dilapidated Dungeon - Past Poles",
+      "tracker_path": "@Dilapitaded Dungeon/Past Poles/"
+    },
+    {
+      "id": 6,
+      "world_name": "Dilapidated Dungeon - Rafters",
+      "tracker_path": "@Dilapitaded Dungeon/Rafters/"
+    },
+    {
+      "id": 7,
+      "world_name": "Dilapidated Dungeon - Strong Eyes",
+      "tracker_path": "@Dilapitaded Dungeon/Strong Eyes/"
+    },
+    {
+      "id": 8,
+      "world_name": "Castle Sansa - Indignation",
+      "tracker_path": "@Castle Sansa/Indignation/"
+    },
+    {
+      "id": 9,
+      "world_name": "Castle Sansa - Alcove Near Dungeon",
+      "tracker_path": "@Castle Sansa/Alcove Near Dungeon/"
+    },
+    {
+      "id": 10,
+      "world_name": "Castle Sansa - Balcony",
+      "tracker_path": "@Castle Sansa/Balcony/"
+    },
+    {
+      "id": 11,
+      "world_name": "Castle Sansa - Corner Corridor",
+      "tracker_path": "@Castle Sansa/Corner Corridor/"
+    },
+    {
+      "id": 12,
+      "world_name": "Castle Sansa - Floater In Courtyard",
+      "tracker_path": "@Castle Sansa/Floater In Courtyard/"
+    },
+    {
+      "id": 14,
+      "world_name": "Castle Sansa - Platform In Main Halls",
+      "tracker_path": "@Castle Sansa/Platform In Main Halls/"
+    },
+    {
+      "id": 15,
+      "world_name": "Castle Sansa - Tall Room Near Wheel Crawlers",
+      "tracker_path": "@Castle Sansa/Tall Room Near Wheel Crawlers/"
+    },
+    {
+      "id": 16,
+      "world_name": "Castle Sansa - Wheel Crawlers",
+      "tracker_path": "@Castle Sansa/Wheel Crawlers/"
+    },
+    {
+      "id": 17,
+      "world_name": "Castle Sansa - High Climb From Courtyard",
+      "tracker_path": "@Upper Castle Sansa/High Climb From Courtyard/"
+    },
+    {
+      "id": 18,
+      "world_name": "Castle Sansa - Alcove Near Scythe Corridor",
+      "tracker_path": "@Upper Castle Sansa/Alcove Near Scythe Corridor/"
+    },
+    {
+      "id": 19,
+      "world_name": "Castle Sansa - Near Theatre Front",
+      "tracker_path": "@Upper Castle Sansa/Near Theatre Front/"
+    },
+    {
+      "id": 20,
+      "world_name": "Sansa Keep - Strikebreak",
+      "tracker_path": "@Sansa Keep/Strikebreak/"
+    },
+    {
+      "id": 21,
+      "world_name": "Sansa Keep - Alcove Near Locked Door",
+      "tracker_path": "@Sansa Keep/Alcove Near Locked Door/"
+    },
+    {
+      "id": 22,
+      "world_name": "Sansa Keep - Levers Room",
+      "tracker_path": "@Sansa Keep/Levers Room/"
+    },
+    {
+      "id": 23,
+      "world_name": "Sansa Keep - Lonely Throne",
+      "tracker_path": "@Sansa Keep/Lonely Throne/"
+    },
+    {
+      "id": 24,
+      "world_name": "Sansa Keep - Near Theatre",
+      "tracker_path": "@Sansa Keep/Near Theatre/"
+    },
+    {
+      "id": 25,
+      "world_name": "Sansa Keep - Sunsetter",
+      "tracker_path": "@Sansa Keep/Sunsetter/"
+    },
+    {
+      "id": 26,
+      "world_name": "Listless Library - Sun Greaves",
+      "tracker_path": "@Listless Library/Sun Greaves/"
+    },
+    {
+      "id": 27,
+      "world_name": "Listless Library - Upper Back",
+      "tracker_path": "@Listless Library/Upper Back/"
+    },
+    {
+      "id": 28,
+      "world_name": "Listless Library - Locked Door Across",
+      "tracker_path": "@Listless Library/Locked Door Across/"
+    },
+    {
+      "id": 29,
+      "world_name": "Listless Library - Locked Door Left",
+      "tracker_path": "@Listless Library/Locked Door Left/"
+    },
+    {
+      "id": 30,
+      "world_name": "Twilight Theatre - Soul Cutter",
+      "tracker_path": "@Twilight Theatre/Soul Cutter/"
+    },
+    {
+      "id": 31,
+      "world_name": "Twilight Theatre - Back Of Auditorium",
+      "tracker_path": "@Twilight Theatre/Back Of Auditorium/"
+    },
+    {
+      "id": 32,
+      "world_name": "Twilight Theatre - Center Stage",
+      "tracker_path": "@Twilight Theatre/Center Stage/"
+    },
+    {
+      "id": 33,
+      "world_name": "Twilight Theatre - Locked Door",
+      "tracker_path": "@Twilight Theatre/Locked Door/"
+    },
+    {
+      "id": 34,
+      "world_name": "Twilight Theatre - Tucked Behind Boxes",
+      "tracker_path": "@Twilight Theatre/Tucked Behind Boxes/"
+    },
+    {
+      "id": 35,
+      "world_name": "Twilight Theatre - Corner Beam",
+      "tracker_path": "@Twilight Theatre/Corner Beam/"
+    },
+    {
+      "id": 36,
+      "world_name": "Empty Bailey - Solar Wind",
+      "tracker_path": "@Empty Bailey/Solar Wind/"
+    },
+    {
+      "id": 37,
+      "world_name": "Empty Bailey - Center Steeple",
+      "tracker_path": "@Empty Bailey/Center Steeple/"
+    },
+    {
+      "id": 38,
+      "world_name": "Empty Bailey - Cheese Bell",
+      "tracker_path": "@Empty Bailey/Cheese Bell/"
+    },
+    {
+      "id": 39,
+      "world_name": "Empty Bailey - Guarded Hand",
+      "tracker_path": "@Empty Bailey/Guarded Hand/"
+    },
+    {
+      "id": 40,
+      "world_name": "Empty Bailey - Inside Building",
+      "tracker_path": "@Empty Bailey/Inside Building/"
+    },
+    {
+      "id": 41,
+      "world_name": "The Underbelly - Ascendant Light",
+      "tracker_path": "@Underbelly/Ascendant Light/"
+    },
+    {
+      "id": 42,
+      "world_name": "The Underbelly - Alcove Near Light",
+      "tracker_path": "@Underbelly/Alcove Near Light/"
+    },
+    {
+      "id": 43,
+      "world_name": "The Underbelly - Building Near Little Guy",
+      "tracker_path": "@Underbelly/Building Near Little Guy/"
+    },
+    {
+      "id": 44,
+      "world_name": "The Underbelly - Locked Door",
+      "tracker_path": "@Underbelly/Locked Door/"
+    },
+    {
+      "id": 45,
+      "world_name": "The Underbelly - Main Room",
+      "tracker_path": "@Underbelly/Main Room/"
+    },
+    {
+      "id": 46,
+      "world_name": "The Underbelly - Rafters Near Keep",
+      "tracker_path": "@Underbelly/Rafters Near Keep/"
+    },
+    {
+      "id": 47,
+      "world_name": "The Underbelly - Strikebreak Wall",
+      "tracker_path": "@Underbelly/Strikebreak Wall/"
+    },
+    {
+      "id": 48,
+      "world_name": "The Underbelly - Surrounded By Holes",
+      "tracker_path": "@Underbelly/Surrounded By Holes/"
+    },
+    {
+      "id": 49,
+      "world_name": "Tower Remains - Cling Gem",
+      "tracker_path": "@Tower Remains/Cling Gem/"
+    },
+    {
+      "id": 50,
+      "world_name": "Tower Remains - Atop The Tower",
+      "tracker_path": "@Tower Remains/Atop The Tower/"
+    },
+    {
+      "id": 51,
+      "world_name": "Listless Library - Sun Greaves 1",
+      "tracker_path": "@Listless Library/Sun Greaves Split/"
+    },
+    {
+      "id": 52,
+      "world_name": "Listless Library - Sun Greaves 2",
+      "tracker_path": "@Listless Library/Sun Greaves Split/"
+    },
+    {
+      "id": 53,
+      "world_name": "Listless Library - Sun Greaves 3",
+      "tracker_path": "@Listless Library/Sun Greaves Split/"
+    },
+    {
+      "id": 54,
+      "world_name": "Dilapidated Dungeon - Time Trial",
+      "tracker_path": "@Dilapitaded Dungeon/Time Trial/"
+    },
+    {
+      "id": 55,
+      "world_name": "Castle Sansa - Time Trial",
+      "tracker_path": "@Castle Sansa/Time Trial/"
+    },
+    {
+      "id": 56,
+      "world_name": "Sansa Keep - Time Trial",
+      "tracker_path": "@Sansa Keep/Time Trial/"
+    },
+    {
+      "id": 57,
+      "world_name": "Listless Library - Time Trial",
+      "tracker_path": "@Listless Library/Time Trial/"
+    },
+    {
+      "id": 58,
+      "world_name": "Twilight Theatre - Time Trial",
+      "tracker_path": "@Twilight Theatre/Time Trial/"
+    },
+    {
+      "id": 59,
+      "world_name": "Empty Bailey - Time Trial",
+      "tracker_path": "@Empty Bailey/Time Trial/"
+    },
+    {
+      "id": 60,
+      "world_name": "The Underbelly - Time Trial",
+      "tracker_path": "@Underbelly/Time Trial/"
+    },
+    {
+      "id": 61,
+      "world_name": "Tower Remains - Time Trial",
+      "tracker_path": "@Tower Remains/Time Trial/"
+    },
+    {
+      "id": 62,
+      "world_name": "Castle Sansa - Memento",
+      "tracker_path": "@Castle Sansa/Memento/"
+    },
+    {
+      "id": 63,
+      "world_name": "Tower Remains - Cling Gem 1",
+      "tracker_path": "@Tower Remains/Cling Gem Split/"
+    },
+    {
+      "id": 64,
+      "world_name": "Tower Remains - Cling Gem 2",
+      "tracker_path": "@Tower Remains/Cling Gem Split/"
+    },
+    {
+      "id": 65,
+      "world_name": "Tower Remains - Cling Gem 3",
+      "tracker_path": "@Tower Remains/Cling Gem Split/"
+    },
+    {
+      "id": 66,
+      "world_name": "Dilapidated Dungeon - Mirror Room Goatling",
+      "tracker_path": "@Dilapitaded Dungeon/Mirror Room Goatling/"
+    },
+    {
+      "id": 67,
+      "world_name": "Dilapidated Dungeon - Rambling Goatling",
+      "tracker_path": "@Dilapitaded Dungeon/Rambling Goatling/"
+    },
+    {
+      "id": 68,
+      "world_name": "Dilapidated Dungeon - Unwelcoming Goatling",
+      "tracker_path": "@Dilapitaded Dungeon/Unwelcoming Goatling/"
+    },
+    {
+      "id": 69,
+      "world_name": "Dilapidated Dungeon - Repentant Goatling",
+      "tracker_path": "@Dilapitaded Dungeon/Repentant Goatling/"
+    },
+    {
+      "id": 70,
+      "world_name": "Dilapidated Dungeon - Defeatist Goatling",
+      "tracker_path": "@Dilapitaded Dungeon/Defeatist Goatling/"
+    },
+    {
+      "id": 71,
+      "world_name": "Castle Sansa - Crystal Licker Goatling",
+      "tracker_path": "@Castle Sansa/Crystal Licker Goatling/"
+    },
+    {
+      "id": 72,
+      "world_name": "Castle Sansa - Gazebo Goatling",
+      "tracker_path": "@Castle Sansa/Gazebo Goatling/"
+    },
+    {
+      "id": 73,
+      "world_name": "Castle Sansa - Bubblephobic Goatling",
+      "tracker_path": "@Castle Sansa/Bubblephobic Goatling/"
+    },
+    {
+      "id": 74,
+      "world_name": "Castle Sansa - Trapped Goatling",
+      "tracker_path": "@Upper Castle Sansa/Trapped Goatling/"
+    },
+    {
+      "id": 75,
+      "world_name": "Castle Sansa - Memento Goatling",
+      "tracker_path": "@Castle Sansa/Memento Goatling/"
+    },
+    {
+      "id": 76,
+      "world_name": "Castle Sansa - Goatling Near Library",
+      "tracker_path": "@Castle Sansa/Goatling Near Library/"
+    },
+    {
+      "id": 77,
+      "world_name": "Sansa Keep - Furniture-less Goatling",
+      "tracker_path": "@Sansa Keep/Furniture-less Goatling/"
+    },
+    {
+      "id": 78,
+      "world_name": "Sansa Keep - Distorted Goatling",
+      "tracker_path": "@Sansa Keep/Distorted Goatling/"
+    },
+    {
+      "id": 79,
+      "world_name": "Twilight Theatre - 20 Bean Casserole Goatling",
+      "tracker_path": "@Twilight Theatre/20 Bean Casserole Goatling/"
+    },
+    {
+      "id": 80,
+      "world_name": "Twilight Theatre - Theatre Goer Goatling 1",
+      "tracker_path": "@Twilight Theatre/Theatre Goer Goatling 1/"
+    },
+    {
+      "id": 81,
+      "world_name": "Twilight Theatre - Theatre Goer Goatling 2",
+      "tracker_path": "@Twilight Theatre/Theatre Goer Goatling 2/"
+    },
+    {
+      "id": 82,
+      "world_name": "Twilight Theatre - Theatre Manager Goatling",
+      "tracker_path": "@Twilight Theatre/Theatre Manager Goatling/"
+    },
+    {
+      "id": 83,
+      "world_name": "Twilight Theatre - Murderous Goatling",
+      "tracker_path": "@Twilight Theatre/Murderous Goatling/"
+    },
+    {
+      "id": 84,
+      "world_name": "Empty Bailey - Alley Goatling",
+      "tracker_path": "@Empty Bailey/Alley Goatling/"
+    },
+    {
+      "id": 85,
+      "world_name": "Castle Sansa - Stool Near Crystal 1",
+      "tracker_path": "@Castle Sansa/Stool Near Crystal/"
+    },
+    {
+      "id": 86,
+      "world_name": "Castle Sansa - Stool Near Crystal 2",
+      "tracker_path": "@Castle Sansa/Stool Near Crystal/"
+    },
+    {
+      "id": 87,
+      "world_name": "Castle Sansa - Stool Near Crystal 3",
+      "tracker_path": "@Castle Sansa/Stool Near Crystal/"
+    },
+    {
+      "id": 88,
+      "world_name": "Castle Sansa - Gazebo Stool",
+      "tracker_path": "@Castle Sansa/Gazebo Stool/"
+    },
+    {
+      "id": 89,
+      "world_name": "Sansa Keep - Distorted Stool",
+      "tracker_path": "@Sansa Keep/Distorted Stool/"
+    },
+    {
+      "id": 90,
+      "world_name": "Sansa Keep - Path to Throne Stool",
+      "tracker_path": "@Sansa Keep/Path to Throne Stool/"
+    },
+    {
+      "id": 91,
+      "world_name": "Sansa Keep - The Throne",
+      "tracker_path": "@Sansa Keep/The Throne/"
+    },
+    {
+      "id": 92,
+      "world_name": "Listless Library - Hay Bale Near Entrance",
+      "tracker_path": "@Listless Library/Hay Bale Near Entrance/"
+    },
+    {
+      "id": 93,
+      "world_name": "Listless Library - Hay Bale Near Eggs",
+      "tracker_path": "@Listless Library/Hay Bale Near Eggs/"
+    },
+    {
+      "id": 94,
+      "world_name": "Listless Library - Hay Bale in the Back",
+      "tracker_path": "@Listless Library/Hay Bale in the Back/"
+    },
+    {
+      "id": 95,
+      "world_name": "Twilight Theatre - Stool Near Bookcase",
+      "tracker_path": "@Twilight Theatre/Stool Near Bookcase/"
+    },
+    {
+      "id": 96,
+      "world_name": "Twilight Theatre - Stool Around a Table 1",
+      "tracker_path": "@Twilight Theatre/Stool Around a Table/"
+    },
+    {
+      "id": 97,
+      "world_name": "Twilight Theatre - Stool Around a Table 2",
+      "tracker_path": "@Twilight Theatre/Stool Around a Table/"
+    },
+    {
+      "id": 98,
+      "world_name": "Twilight Theatre - Stool Around a Table 3",
+      "tracker_path": "@Twilight Theatre/Stool Around a Table/"
+    },
+    {
+      "id": 99,
+      "world_name": "Twilight Theatre - Stage Left Stool",
+      "tracker_path": "@Twilight Theatre/Stage Left Stool/"
+    },
+    {
+      "id": 100,
+      "world_name": "Twilight Theatre - Stage Right Stool",
+      "tracker_path": "@Twilight Theatre/Stage Right Stool/"
+    },
+    {
+      "id": 101,
+      "world_name": "Listless Library - A Book About a Princess",
+      "tracker_path": "@Listless Library/A Book About a Princess/"
+    },
+    {
+      "id": 102,
+      "world_name": "Listless Library - A Book About Cooking",
+      "tracker_path": "@Listless Library/A Book About Cooking/"
+    },
+    {
+      "id": 103,
+      "world_name": "Listless Library - A Book Full of Plays",
+      "tracker_path": "@Listless Library/A Book Full of Plays/"
+    },
+    {
+      "id": 104,
+      "world_name": "Listless Library - A Book About Reading",
+      "tracker_path": "@Listless Library/A Book About Reading/"
+    },
+    {
+      "id": 105,
+      "world_name": "Listless Library - A Book About Aquatic Life",
+      "tracker_path": "@Listless Library/A Book About Aquatic Life/"
+    },
+    {
+      "id": 106,
+      "world_name": "Listless Library - A Book About a Jester",
+      "tracker_path": "@Listless Library/A Book About a Jester/"
+    },
+    {
+      "id": 107,
+      "world_name": "Listless Library - A Book About Loss",
+      "tracker_path": "@Listless Library/A Book About Loss/"
+    },
+    {
+      "id": 108,
+      "world_name": "Listless Library - A Book on Musical Theory",
+      "tracker_path": "@Listless Library/A Book on Musical Theory/"
+    },
+    {
+      "id": 109,
+      "world_name": "Listless Library - A Book About a Girl",
+      "tracker_path": "@Listless Library/A Book About a Girl/"
+    },
+    {
+      "id": 110,
+      "world_name": "Listless Library - A Book About a Thimble",
+      "tracker_path": "@Listless Library/A Book About a Thimble/"
+    },
+    {
+      "id": 111,
+      "world_name": "Listless Library - A Book About a Monster",
+      "tracker_path": "@Listless Library/A Book About a Monster/"
+    },
+    {
+      "id": 112,
+      "world_name": "Listless Library - A Book About Revenge",
+      "tracker_path": "@Listless Library/A Book About Revenge/"
+    },
+    {
+      "id": 113,
+      "world_name": "Listless Library - A Book About a Restaurant",
+      "tracker_path": "@Listless Library/A Book About a Restaurant/"
+    },
+    {
+      "id": 114,
+      "world_name": "Listless Library - Note Near Eggs",
+      "tracker_path": "@Listless Library/Note Near Eggs/"
+    },
+    {
+      "id": 115,
+      "world_name": "The Underbelly - Note on a Ledge",
+      "tracker_path": "@Underbelly/Note on a Ledge/"
+    },
+    {
+      "id": 116,
+      "world_name": "The Underbelly - Note in the Big Room",
+      "tracker_path": "@Underbelly/Note in the Big Room/"
+    },
+    {
+      "id": 117,
+      "world_name": "The Underbelly - Note Behind a Locked Door",
+      "tracker_path": "@Underbelly/Note Behind a Locked Door/"
+    }
+  ],
+  "scope": "ID sets match; pairs are recorded for review, not asserted semantically equivalent. Shared JVM host scenario checks selected options, item and location callbacks. Generated seed, full reachability, live reconnect and device UI are not established."
+}

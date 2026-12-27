@@ -1,0 +1,13 @@
+PRODUCT_NAME=Waystone
+PRODUCT_BUNDLE_IDENTIFIER=dev.nattle.waystone
+
+// Gradle stages the selected PackSanity bundle and Waystone catalog assets here.
+WAYSTONE_UT_IOS_RUNTIME_ROOT=$(SRCROOT)/../build/packsanity/xcode
+WAYSTONE_UT_ENABLED=YES
+PACKSANITY_IOS_SLICE=$(WAYSTONE_UT_IOS_RUNTIME_ROOT)/$(PLATFORM_NAME)
+FRAMEWORK_SEARCH_PATHS=$(inherited) "$(PACKSANITY_IOS_SLICE)"
+OTHER_LDFLAGS=$(inherited) -lc++ -framework Python "$(PACKSANITY_IOS_SLICE)/libpacksanity_lua.a" "$(PACKSANITY_IOS_SLICE)/libpacksanity_python.a"
+
+// Local builds use a clearly non-release version. Tagged CI releases override both values.
+CURRENT_PROJECT_VERSION=1
+MARKETING_VERSION=0.0.0
