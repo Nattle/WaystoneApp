@@ -1,0 +1,12 @@
+{
+  "include": "35.lua",
+  "validation_scope": "scoped_shared_host_behavior_not_full_compatibility",
+  "steps": [
+    {
+      "label": "Full Tracker retains available maps",
+      "presentation": {
+        "has_available_maps": true
+      }
+    }
+  ]
+}

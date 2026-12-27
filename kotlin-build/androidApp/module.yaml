@@ -1,0 +1,53 @@
+product: android/app
+
+dependencies:
+  - //kotlin-build/shared
+  - $compose.components.resources
+  - $compose.material3
+  - $compose.ui
+  - $libs.androidx.activity.compose
+  - $libs.androidx.core
+  - $libs.androidx.fragment
+  - $libs.androidx.lifecycle.runtimeKtx
+  - $libs.androidx.security.crypto
+  - $libs.ktor.client.core
+  - $libs.ktor.client.okhttp
+  - $libs.kotlinx.serialization.json
+  - $libs.orhanobut.logger
+  - $libs.play.billing
+  - $libs.compose.uiToolingPreview
+  - bom: $libs.firebase.bom
+  - $libs.firebase.analytics
+  - $libs.firebase.crashlytics
+  - $libs.firebase.crashlytics.ndk
+  - $libs.firebase.firestore
+
+test-dependencies:
+  - $libs.androidx.testExt.junit
+  - $libs.androidx.test.runner
+  - $libs.androidx.test.rules
+  - $libs.kotlin.test.junit
+  - $libs.androidx.compose.ui.test.junit4
+
+settings:
+  compose: enabled
+  android:
+    namespace: dev.nattle.waystone
+    applicationId: dev.nattle.waystone
+    compileSdk: 37
+    minSdk: 27
+    targetSdk: 37
+    versionName: 0.0.0-dev
+    versionCode: 1
+    abiFilters: [arm64-v8a]
+    resourcePackaging:
+      excludes:
+        # KMP metadata is compiler input, never an Android runtime resource.
+        - META-INF/kotlin-project-structure-metadata.json
+        - commonMain/**
+        - nativeMain/**
+        - /META-INF/AL2.0
+        - /META-INF/LGPL2.1
+
+plugins:
+  android-support: enabled

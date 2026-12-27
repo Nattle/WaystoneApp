@@ -1,0 +1,15 @@
+Archipelago.PlayerNumber=1
+WaystoneDispatchClear({})
+assert(WaystoneDrainCallbackErrors()=='')
+assert(LOCATION_MAPPING[0x407][1]=='@Sky/Main Area/Small Cave/West Chest/')
+assert(LOCATION_MAPPING[0x408][1]=='@Sky/Main Area/Small Cave/Boss Defeated/Metabble')
+local west=assert(Tracker:FindObjectForCode(LOCATION_MAPPING[0x407][1]))
+local boss=assert(Tracker:FindObjectForCode(LOCATION_MAPPING[0x408][1]))
+local before=boss.AvailableChestCount
+WaystoneDispatchLocation(0x407,'Small Cave West Chest')
+assert(west.AvailableChestCount==0)
+assert(boss.AvailableChestCount==before)
+WaystoneDispatchLocation(0x408,'Small Cave Boss')
+assert(boss.AvailableChestCount==0)
+WaystoneDispatchClear({})
+assert(west.AvailableChestCount==west.ChestCount)

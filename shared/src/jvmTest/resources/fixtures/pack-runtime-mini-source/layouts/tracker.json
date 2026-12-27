@@ -1,0 +1,12 @@
+{
+  "tracker_default": {
+    "type": "vertical",
+    "content": [
+      { "type": "map", "maps": ["world", "cavern"] },
+      {
+        "type": "itemgrid",
+        "rows": [["sun_key", "moon_key", "auto_tab"]]
+      }
+    ]
+  }
+}

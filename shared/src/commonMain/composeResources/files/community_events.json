@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Power Up Colosseum 2026",
+    "description": "A week-long community charity challenge open to creators and fans.",
+    "websiteUrl": "https://colosseum.live/",
+    "charity": "Wings for Life",
+    "dates": "August 14–17, 2026",
+    "month": "August 2026",
+    "startEpochMillis": 1786665600000,
+    "endExclusiveEpochMillis": 1787011200000
+  },
+  {
+    "title": "Archipocalypse 2026",
+    "description": "A community event bringing creators and fans together for a weekend of games and fundraising.",
+    "websiteUrl": "https://colosseum.live/",
+    "charity": "National Alliance on Mental Illness",
+    "dates": "August 28–30, 2026",
+    "month": "August 2026",
+    "startEpochMillis": 1787875200000,
+    "endExclusiveEpochMillis": 1788134400000
+  }
+]

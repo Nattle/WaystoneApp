@@ -1,0 +1,13 @@
+tasks:
+  nativeRuntime:
+    action: !dev.nattle.waystone.build.prepareAndroidRuntime
+      repository: ${module.rootDir}/../..
+      appResources: ${module.rootDir}/../androidApp/res
+      releaseLock: ${module.rootDir}/../../gradle/packsanity.lock.json
+      sources: ${taskOutputDir}/sources
+      assets: ${module.rootDir}/../androidApp/assets
+      jniLibs: ${module.rootDir}/../androidApp/jniLibs
+generated:
+  sources:
+    - directory: ${tasks.nativeRuntime.action.sources}
+      language: java

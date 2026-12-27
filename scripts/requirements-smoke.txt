@@ -1,0 +1,2 @@
+# Local WebSocket peer for the Android emulator. iOS uses Network.framework.
+websockets==13.1

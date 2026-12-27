@@ -1,0 +1,79 @@
+{
+  "validation_scope": "scoped_shared_host_behavior_not_full_compatibility",
+  "markers": {
+    "@Submaps: Deep (single)/Cleanse Tag from Woman in House": {
+      "map": "Route5CleanseTagHouse",
+      "x": 40,
+      "y": 88,
+      "resolved_sections": 1,
+      "restrict_rules_count": 0,
+      "canonical_section": "@JohtoKanto/Route 5/Cleanse Tag from Woman in House"
+    }
+  },
+  "grids": [
+    {
+      "path": "layouts/slots/pokedex/inlogic_new.json",
+      "definition": "slot_inlogic",
+      "width": 170,
+      "height": 34,
+      "lua_items": true
+    },
+    {
+      "path": "layouts/slots/pokedex/inlogic_split.json",
+      "definition": "slot_inlogic",
+      "width": 170,
+      "height": 34,
+      "lua_items": true
+    }
+  ],
+  "steps": [
+    {
+      "label": "Cleanse Tag marker with normal items shown",
+      "lua": "Tracker:FindObjectForCode('visibility_items').CurrentStage=0; Tracker:FindObjectForCode('hide_cleared').CurrentStage=0",
+      "projected_sections": [
+        {
+          "map": "Route5CleanseTagHouse",
+          "marker": "Cleanse Tag from Woman in House",
+          "section": "Cleanse Tag from Woman in House",
+          "state": "Unavailable"
+        }
+      ]
+    },
+    {
+      "label": "Hide normal items removes the Cleanse Tag section",
+      "lua": "Tracker:FindObjectForCode('visibility_items').CurrentStage=1",
+      "projected_sections": [
+        {
+          "map": "Route5CleanseTagHouse",
+          "marker": "Cleanse Tag from Woman in House",
+          "section": "Cleanse Tag from Woman in House",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "label": "Show normal items restores the Cleanse Tag section",
+      "lua": "Tracker:FindObjectForCode('visibility_items').CurrentStage=0",
+      "projected_sections": [
+        {
+          "map": "Route5CleanseTagHouse",
+          "marker": "Cleanse Tag from Woman in House",
+          "section": "Cleanse Tag from Woman in House",
+          "state": "Unavailable"
+        }
+      ]
+    },
+    {
+      "label": "In Logic custom items are registered",
+      "lua": "for i=1,20 do assert(Tracker:FindObjectForCode('inlogic_'..i)) end"
+    },
+    {
+      "label": "Synthetic Johto-only fly destinations and indexed unlock",
+      "lua": "setupFlyDestinations({johto_only=1,fly_destinations={{'AzaleaTown',6}}}); assert(FLY_DESTINATIONS.NewBark=='REGION_AZALEA_TOWN:WELL'); assert(#FLY_INDEX_TOKENS==12 and FLY_INDEX_TOKENS[12]=='IndigoPlateau'); WaystoneDispatchItem(0,1548,'Fly Unlock 12',1); assert(Tracker:FindObjectForCode('flyunlock_IndigoPlateau').Active)"
+    },
+    {
+      "label": "Full-region mapping restores vanilla destination",
+      "lua": "setupFlyDestinations({johto_only=0}); assert(#FLY_INDEX_TOKENS==23 and FLY_INDEX_TOKENS[12]=='SilverCave'); assert(FLY_DESTINATIONS.NewBark=='REGION_NEW_BARK_TOWN')"
+    }
+  ]
+}

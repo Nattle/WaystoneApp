@@ -1,0 +1,296 @@
+{
+  "include": "29.lua",
+  "validation_scope": "scoped_shared_host_behavior_not_full_compatibility",
+  "steps": [
+    {
+      "label": "Synthetic hard-skip slot starts with race locked",
+      "lua": "Archipelago.PlayerNumber=1; Archipelago.TeamNumber=0; Archipelago.CheckedLocations={}; Archipelago.__connected=true",
+      "clear": {
+        "skips": 2,
+        "coinsanity_received_bundle_size": 5
+      },
+      "accessibility": {
+        "@ATB/Race Token": 0
+      },
+      "projected_sections": [
+        {
+          "map": "als_toy_barn",
+          "x": 853,
+          "y": 280,
+          "section": "Race Token",
+          "state": "Unavailable"
+        }
+      ]
+    },
+    {
+      "label": "Unknown item name leaves race locked",
+      "item": {
+        "index": 0,
+        "id": 0,
+        "name": "Unrecognized Item",
+        "player": 1
+      },
+      "accessibility": {
+        "@ATB/Race Token": 0
+      },
+      "projected_sections": [
+        {
+          "map": "als_toy_barn",
+          "x": 853,
+          "y": 280,
+          "section": "Race Token",
+          "state": "Unavailable"
+        }
+      ]
+    },
+    {
+      "label": "Name-based level unlock alone is insufficient",
+      "item": {
+        "index": 1,
+        "id": 0,
+        "name": "Al's Toy Barn Unlock",
+        "player": 1
+      },
+      "accessibility": {
+        "@ATB/Race Token": 0
+      },
+      "projected_sections": [
+        {
+          "map": "als_toy_barn",
+          "x": 853,
+          "y": 280,
+          "section": "Race Token",
+          "state": "Unavailable"
+        }
+      ]
+    },
+    {
+      "label": "Hover boots alone are insufficient",
+      "item": {
+        "index": 2,
+        "id": 0,
+        "name": "Hover Boots - Al's Toy Barn",
+        "player": 1
+      },
+      "accessibility": {
+        "@ATB/Race Token": 0
+      },
+      "projected_sections": [
+        {
+          "map": "als_toy_barn",
+          "x": 853,
+          "y": 280,
+          "section": "Race Token",
+          "state": "Unavailable"
+        }
+      ]
+    },
+    {
+      "label": "Ledge grab alone still lacks rope sliding",
+      "item": {
+        "index": 3,
+        "id": 0,
+        "name": "Ledge Grab",
+        "player": 1
+      },
+      "accessibility": {
+        "@ATB/Race Token": 0
+      },
+      "projected_sections": [
+        {
+          "map": "als_toy_barn",
+          "x": 853,
+          "y": 280,
+          "section": "Race Token",
+          "state": "Unavailable"
+        }
+      ]
+    },
+    {
+      "label": "Hard skip and full hover route opens race",
+      "item": {
+        "index": 4,
+        "id": 0,
+        "name": "Rope Sliding",
+        "player": 1
+      },
+      "accessibility": {
+        "@ATB/Race Token": 6,
+        "@ATB/Chick (Complete Race)": 6,
+        "@ATB/Missing Arm": 6,
+        "@ATB/Battery (Gumball Machine)": 0
+      },
+      "projected_sections": [
+        {
+          "map": "als_toy_barn",
+          "x": 853,
+          "y": 280,
+          "section": "Race Token",
+          "state": "Available"
+        }
+      ]
+    },
+    {
+      "label": "Pole Vault completes the new hard-skip battery route",
+      "item": {
+        "index": 5,
+        "id": 0,
+        "name": "Pole Vault",
+        "player": 1
+      },
+      "accessibility": {
+        "@ATB/Battery (Gumball Machine)": 6
+      }
+    },
+    {
+      "label": "Easy skip does not permit hard hover route",
+      "lua": "Tracker:FindObjectForCode('set_skips').CurrentStage=1",
+      "accessibility": {
+        "@ATB/Race Token": 0,
+        "@ATB/Chick (Complete Race)": 0,
+        "@ATB/Missing Arm": 0,
+        "@ATB/Battery (Gumball Machine)": 0
+      },
+      "projected_sections": [
+        {
+          "map": "als_toy_barn",
+          "x": 853,
+          "y": 280,
+          "section": "Race Token",
+          "state": "Unavailable"
+        }
+      ]
+    },
+    {
+      "label": "Exact Race Token location updates matching section",
+      "lua": "local o=assert(Tracker:FindObjectForCode('@ATB/Race Token')); assert(o.AvailableChestCount==1)",
+      "location": {
+        "id": 1966212602,
+        "name": "Al's Toy Barn - Race Token"
+      }
+    },
+    {
+      "label": "Location is checked",
+      "lua": "assert(Tracker:FindObjectForCode('@ATB/Race Token').AvailableChestCount==0)"
+    },
+    {
+      "label": "Same seed clear reapplies checked location",
+      "clear": {
+        "skips": 2
+      },
+      "lua": "assert(Tracker:FindObjectForCode('@ATB/Race Token').AvailableChestCount==0); assert(not Tracker:FindObjectForCode('unlock_als_toy_barn').Active)",
+      "accessibility": {
+        "@ATB/Race Token": 0
+      }
+    },
+    {
+      "label": "New seed replaces checked list",
+      "lua": "Archipelago.CheckedLocations={}"
+    },
+    {
+      "label": "New seed clear restores race",
+      "clear": {
+        "skips": 2
+      },
+      "lua": "assert(Tracker:FindObjectForCode('@ATB/Race Token').AvailableChestCount==1); assert(not Tracker:FindObjectForCode('unlock_als_toy_barn').Active)",
+      "accessibility": {
+        "@ATB/Race Token": 0
+      }
+    },
+    {
+      "label": "Named laser receipt increments once",
+      "item": {
+        "index": 0,
+        "id": 0,
+        "name": "Progressive Laser",
+        "player": 1
+      }
+    },
+    {
+      "label": "Identical repeated index is suppressed by session",
+      "item": {
+        "index": 0,
+        "id": 0,
+        "name": "Progressive Laser",
+        "player": 1
+      }
+    },
+    {
+      "label": "Laser remains at one",
+      "lua": "assert(Tracker:FindObjectForCode('laser').AcquiredCount==1)"
+    },
+    {
+      "label": "Clear resets laser and item replay scope",
+      "clear": {
+        "skips": 2
+      },
+      "lua": "assert(Tracker:FindObjectForCode('laser').AcquiredCount==0)"
+    },
+    {
+      "label": "Index zero is accepted after clear",
+      "item": {
+        "index": 0,
+        "id": 0,
+        "name": "Progressive Laser",
+        "player": 1
+      }
+    },
+    {
+      "label": "Replayed laser reaches one",
+      "lua": "assert(Tracker:FindObjectForCode('laser').AcquiredCount==1)"
+    }
+  ],
+  "rule_cases": [
+    {
+      "label": "Airport normal route without Ledge Grab",
+      "path": "@AI/Hamm's 50 Coins Token",
+      "section": true,
+      "inventory": {
+        "unlock_airport_infiltration": 1,
+        "$hamm50|8|coin_airport_infiltration": 1,
+        "double_jump": 1,
+        "stomp": 1,
+        "pole_vault": 1
+      },
+      "state": "Accessible"
+    },
+    {
+      "label": "Airport normal route requires Pole Vault or hard skip",
+      "path": "@AI/Hamm's 50 Coins Token",
+      "section": true,
+      "inventory": {
+        "unlock_airport_infiltration": 1,
+        "$hamm50|8|coin_airport_infiltration": 1,
+        "double_jump": 1,
+        "stomp": 1
+      },
+      "state": "Unavailable"
+    },
+    {
+      "label": "Airport hard skip does not require Pole Vault",
+      "path": "@AI/Hamm's 50 Coins Token",
+      "section": true,
+      "inventory": {
+        "unlock_airport_infiltration": 1,
+        "$hamm50|8|coin_airport_infiltration": 1,
+        "double_jump": 1,
+        "stomp": 1,
+        "$skips_hard": 1
+      },
+      "state": "Accessible"
+    },
+    {
+      "label": "Airport hard skip still needs enough coins",
+      "path": "@AI/Hamm's 50 Coins Token",
+      "section": true,
+      "inventory": {
+        "unlock_airport_infiltration": 1,
+        "$hamm50|8|coin_airport_infiltration": 0,
+        "double_jump": 1,
+        "stomp": 1,
+        "$skips_hard": 1
+      },
+      "state": "Unavailable"
+    }
+  ]
+}

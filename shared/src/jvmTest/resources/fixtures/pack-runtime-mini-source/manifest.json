@@ -1,0 +1,10 @@
+{
+  "name": "Pack Runtime Fixture",
+  "game_name": "Fixture Game",
+  "package_uid": "pack_runtime_fixture",
+  "package_version": "1.0.0",
+  "variants": {
+    "standard": { "display_name": "Map tracker", "flags": ["ap"] },
+    "var_itemsonly": { "display_name": "Items only", "flags": ["ap"] }
+  }
+}

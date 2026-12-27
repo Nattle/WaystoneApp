@@ -1,0 +1,13 @@
+tasks:
+  catalog:
+    action: !dev.nattle.waystone.build.generateCatalog
+      repository: ${module.rootDir}/../..
+      packs: ${module.rootDir}/../../packs.json
+      worlds: ${module.rootDir}/../../worlds.json
+      imports: ${module.rootDir}/../../imports.json
+      generator: ${module.rootDir}/../../shared/build.gradle.kts
+      output: ${taskOutputDir}
+generated:
+  sources:
+    - directory: ${tasks.catalog.action.output}
+      language: kotlin

@@ -1,0 +1,13 @@
+Archipelago.PlayerNumber=1; Archipelago.TeamNumber=0; Archipelago.Seed='verification'
+WaystoneDispatchClear({movement_rando=false,check_banking=1})
+assert(WaystoneDrainCallbackErrors()=='')
+assert(Tracker:FindObjectForCode('No Movement Rando').Active)
+assert(Tracker:FindObjectForCode('Checkpoint Banking').Active)
+assert(not Tracker:FindObjectForCode('Instant Banking').Active)
+assert(not Tracker:FindObjectForCode('Grapple Hook').Active)
+WaystoneDispatchItem(0,10,'Grapple Hook',1)
+assert(Tracker:FindObjectForCode('Grapple Hook').Active)
+WaystoneDispatchClear({movement_rando=true,check_banking=2})
+assert(not Tracker:FindObjectForCode('Grapple Hook').Active)
+assert(not Tracker:FindObjectForCode('No Movement Rando').Active)
+assert(Tracker:FindObjectForCode('Level Complete Banking').Active)

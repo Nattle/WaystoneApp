@@ -1,0 +1,199 @@
+# Waystone feature guide
+
+Read this after the root `AGENTS.md` when a task needs product orientation. Follow the linked
+specialist document instead of loading unrelated implementation detail.
+
+## Product map
+
+Waystone is a mobile-first, cross-platform tracker for an existing Archipelago server. A user can
+choose a game, use or download a matching curated tracker package, import a local archive, or
+continue with text client mode. After a package loads, setup advances to server details, where a
+PopTracker variant can be selected before connecting to a slot. The live experience includes item
+tracking, maps and markers, text commands, connection diagnostics/recovery, saved sessions, and
+package updates. APWorld tracker data can populate a shared Entrances panel with reachability,
+discovery, and server-supplied pairings; PopTracker packs retain their own entrance maps and items.
+
+For a local UI preview, connect with slot `google-test` and password `google-?-test-42` using any
+server and port. This opens the bundled test session without contacting a server. Its Entrances
+view shows static examples of a discovered link, a hidden destination, and an unknown link. The
+Overworld map also has a North trail gate check whose popup names the sample destination.
+
+There are two tracker backends:
+
+- **PopTracker packs** — ZIP packages parsed as JSON/JSONC and executed through the shared Lua
+  5.4.9 host. Packs supply items, locations, layouts, maps, rules, settings, and Archipelago
+  callbacks. Their shared runtime behavior is production-supported on Android and iOS.
+- **Universal Tracker worlds** — game-specific `.apworld` packages reconstructed by an embedded,
+  tracker-only CPython adapter. The native Archipelago client is still the only network client.
+  This supports inventory, checks, internal maps, installed companion PopTracker map packs, and
+  storage-driven state, not a desktop UT launcher or game client.
+
+The curated catalog can download supported tracker ZIPs and game-specific UT APWorld releases;
+users can also import local archives. Catalog sources have stable IDs for cache, analytics, and
+the optional popular-games leaderboard. Imported packages do not contribute to that leaderboard.
+
+## Source ownership
+
+| Concern | Primary locations |
+| --- | --- |
+| App entry, Android persistence/download integration | `androidApp/` |
+| Shared app UI and Tracker MVI | `shared/src/commonMain/.../feature/tracker/` |
+| Archipelago wire protocol and transport | `shared/src/commonMain/.../feature/archipelago/` |
+| Package catalog/import/archive safety | `packs.json`, `worlds.json`, `imports.json`, `feature/packagecatalog/`, `feature/packageimport/` |
+| PopTracker parser, models, Lua host | PackSanity loader and native core pinned by `gradle/packsanity.lock.json`, app integration in `feature/packruntime/` |
+| UT package inspection and shared session bridge | `feature/universaltracker/` |
+| Embedded CPython adapter, runtime staging, native bridge | PackSanity owns the mobile Kotlin bindings, native bridge and payload. Waystone stages the bundled catalog in `universalTrackerRuntime/`. |
+| iOS app boundary/runtime integration | `iosApp/`, `shared/src/iosMain/` |
+| Android Play support tips | `androidApp/src/googlePlay/`, `androidApp/src/noGoogle/`, `docs/google-play-tips.md` |
+| Desktop development launcher | `desktopApp/` |
+| Firebase functions, rules, analytics-backed leaderboard | `functions/`, `firestore.rules`, `docs/firebase-leaderboard.md` |
+
+Paths in the table under `feature/` are rooted at
+`shared/src/commonMain/kotlin/dev/nattle/waystone/feature/`.
+
+## Task routing and guardrails
+
+### Tracker UI, state, or connection flow
+
+Start with [the tracker MVI contract](../ARCH.md). Trace a user action from
+`TrackerViewEvent` through `TrackerViewModel`, `TrackerActionMapper` and `TrackerCombiner`.
+`TrackerActionRouting` delegates to operations for connection events, package loading,
+Lua callbacks, Universal Tracker results and workspace changes.
+
+`TrackerReducer` projects the current domain state into display data. For inventory and
+settings, `TrackerItemStateResolution` resolves counts, overrides and stages before
+`TrackerItemProjection` chooses labels, images and controls. Image-only changes go through
+`TrackerItemImageProjection`. Keep the full reduction path for changes to rules or progress.
+
+`TrackerScreenNavigation` tracks setup and runtime destinations. `TrackerPackageCoordinator`
+routes file picker, download and variant results back through events. A pending variant
+belongs to `TrackerPackageLoad` until the replacement succeeds or the request ends.
+`TrackerImageCoordinator` cancels reads when the workspace, package or variant changes.
+`RuntimeContentAvailability` determines which panels the connected screen can display.
+`EntrancesPanel` handles local filtering and grouping. Android screenshot declarations
+live in `WaystoneScreenshotTests.kt` to keep reference identities stable.
+
+For a new slot, show the game list first and only offer catalog tracker types available for the
+selected game. A cached package should load directly from the game screen; a new download and a
+local ZIP or APWorld import should advance to server setup after loading succeeds. Match Latin accents flexibly in search while preserving original names.
+Link the GitHub `owner/repo` and show the version or commit when known. Review the
+license and confirm the source before downloading an uncached package. Text client mode should go straight to server setup. Keep
+variant selection in server setup so package loading does not add another configuration step. The optional run group
+organizes saved slots for both Connect and Start offline. Enter a new name or pick an existing
+group. Edit a slot's setup and save with the field empty to return it to the ungrouped list.
+
+Opening a saved slot must wait for the shared workspace reset and package refresh to
+complete before entering the runtime screen. Keep saved slots behind a loading dialog from the
+opening click until restoration completes; do not expose tracker selection during this handoff.
+Opening a saved PopTracker slot previews the tracker directly, including slots with saved server
+or port details; its separate Connect action still reconnects to the server.
+An unavailable archive must end restoration and return to tracker selection with an error.
+Use the workspace generation to distinguish the new selection from the previously loaded pack, including slots that use the same archive. Image
+requests from an earlier workspace must not populate the newly selected slot.
+Offline runtime eligibility is determined from the package that actually finishes loading.
+If a missing offline PopTracker ZIP is replaced with an APWorld, return to server setup;
+the replacement must not inherit the saved slot's offline runtime state. Saved APWorld slots
+without connection details also return to server setup rather than opening an empty runtime.
+
+### PopTracker package support
+
+Read the [mobile runtime contract](pack-runtime-strategy.md) and the
+[parity audit](poptracker-pack-parity-audit.md). Archipelago supplies live data. Keep device
+files, native modules, emulator memory and arbitrary external links outside the pack sandbox.
+
+PackSanity owns archive resolution, parsing, item layouts and the native PopTracker and Lua
+runtime. Its release is pinned in `gradle/packsanity.lock.json`. Waystone configures the parser
+and image transparency check in `WaystonePackParserFactory.kt`. The Android and iOS package
+loaders supply `NativeLuaPackRuntime` and `IosLuaPackRuntime` respectively. Shared tracker
+code applies Archipelago events and projects the results onto maps, checks and items.
+
+Put parser and runtime fixes and their regression tests in PackSanity. Test Waystone integration
+on both mobile platforms and exercise relevant pack ZIPs when available. Run the full local
+corpus with `./test-packs.sh` only when explicitly requested.
+
+### iOS integration owners
+
+`MainViewController.kt` is the composition root: it retains app state, callback lifetime, package
+load jobs and startup/reconnect event ordering. `IosAppPreferences`, `IosTrackerSessionStore` and
+`IosSavedSessionRecord` own Foundation preferences and session JSON. The shared
+`TrackerSessionController` handles persistence effects around tracker events. The picker, app metadata/links and runtime
+logging have separate native files. `IosPackageLoader` owns the active archive/variant/runtime
+handoff and serialized map-image work; `IosGithubPackageDownloader` owns release/download handling,
+and `IosPackageStorage` owns native document copying, overrides, cache keys and downloaded files.
+These native files reuse the existing shared parser, Lua/APWorld loaders and tracker models.
+Fixed native error/version wording is localized by the shared presentation layer, preserving
+English strings and all domain payloads. Persisted session names remain user data.
+
+### Universal Tracker support
+
+Read `docs/universal-tracker-runtime.md` in full before acting. This is a maintained compatibility
+layer, not automatic APWorld forward compatibility. Do not use game-specific native logic or import
+desktop `TrackerCore.py`. Preserve one serialized session/interpreter per active APWorld and the
+complete Archipelago-state handoff. Contract changes require coordinated updates to the adapter,
+runtime staging/build inputs, validation, documentation, and Android/iOS payloads. Use real
+`.apworld` validation; `./test-worlds.sh` runs the local APWorld corpus when available.
+
+PackSanity owns `packsanity_ut_adapter`, package import, dependency checks, reconstruction,
+maps and logic. Waystone tests the catalog against the pinned release adapter.
+
+### Archipelago protocol
+
+Read `docs/archipelago-client-approach.md`. Keep raw packets at the adapter boundary and expose
+typed app-owned commands/events. Waystone is a client, never a server. Test reconnect behavior and
+state replay when changing events that affect items, checks, scouts, storage, or text messages.
+
+### Catalog, import, saved packages, or updates
+
+Preserve archive/path safety and stable package identity. A curated source must select an exact
+expected release asset when a repository publishes multiple assets. An APWorld must pass package,
+AP-core, dependency, and reconstruction checks before it is considered usable. Test the platform
+persistence/download boundary as well as the shared import behavior when it changes.
+
+`GithubReleaseArchive` in the shared catalog domain owns release URL validation and pure
+release/asset selection for Android and iOS. Its typed result preserves exact asset matching,
+priority ties, pinned-release semantics and the restricted ZIP-source fallback. Platform downloaders
+retain HTTP, checksum verification, persistence and package import. AndroidPackageTransport owns
+the Ktor client, persisted redirect trust and HTTPS validation; AndroidPackageHttpClient coordinates
+bounded archive writing and update/download policy. Fixed network diagnostics are translated at
+the shared presentation boundary, including package-update dialogs; raw failure/retry data remain
+unchanged.
+
+`WaystoneAppCoordinator` owns Android activity callbacks. All hosts send lifecycle and setup
+events through `TrackerEventQueue` and use `PackageLoadJob` to replace or cancel active loads.
+`AndroidSavedSessionNavigation` owns saved-slot restore/redownload/reconnect and new-session
+sequencing through explicit event-batch, cancellation and load callbacks. It reads current saved
+sessions through a callback so later selections never capture a stale list.
+`SavedTrackerSessionStore` owns the selected workspace and saved-session index.
+`SavedTrackerSessionMigration` owns storage upgrades; `SavedTrackerSnapshotStore` owns versioned
+progress envelopes and corruption recovery. Snapshot/record JSON codecs, endpoint parsing and
+persisted keys are separate files. Keep the existing storage schemas and platform migration
+behavior intact. The instrumented store suite exercises real `SharedPreferences` and `org.json`.
+
+### Analytics and popular games
+
+Read `docs/firebase-leaderboard.md`. Analytics are opt-out and record a curated catalog ID only
+after a successful connection; never derive an analytics identifier from user input or include a
+manually imported package.
+
+### Android release smoke checks and UI observability
+
+Read `docs/android-smoke-tests.md`. `scripts/android-smoke.py` builds or installs a supplied APK
+on a fresh isolated emulator and verifies common real UI flows through shared `UiStateEvent`
+log events. Use its report for evidence; do not run instrumentation on an existing personal
+emulator. Keep logged fields free of credentials and user-supplied text.
+
+## Validation baseline
+
+Choose the smallest relevant checks, then run the broadest feasible platform coverage for shared
+production changes:
+
+```shell
+./gradlew :shared:jvmTest
+./gradlew :shared:testAndroidHostTest
+./gradlew :androidApp:lintDebug
+```
+
+Android device/instrumented work can use `./gradlew :androidApp:connectedDebugAndroidTest`.
+iOS work must be built/tested in Xcode on macOS. Native Lua and CPython payload changes require
+the platform-specific build/staging steps in `docs/pack-runtime-strategy.md` or
+`docs/universal-tracker-runtime.md`; do not substitute a fake runtime.

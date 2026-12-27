@@ -1,0 +1,127 @@
+{
+  "include": "28.lua",
+  "validation_scope": "scoped_shared_host_behavior_not_full_compatibility",
+  "steps": [
+    {
+      "label": "Set synthetic player identity",
+      "lua": "Archipelago.PlayerNumber=1; Archipelago.TeamNumber=0"
+    },
+    {
+      "label": "Nondefault world options project into pack settings",
+      "clear": {
+        "ultra_cap": 1,
+        "tags": {
+          "logic_level": 2,
+          "old_obscure": 1
+        },
+        "progressive_breaker": true,
+        "progressive_slide": true,
+        "split_sun_greaves": true,
+        "split_cling_gem": true
+      }
+    },
+    {
+      "label": "Configured settings and migration mappings",
+      "lua": "assert(Tracker:FindObjectForCode('ultra_cap').CurrentStage==1); assert(Tracker:FindObjectForCode('logic').CurrentStage==1); assert(Tracker:FindObjectForCode('op_progbreaker').Active); assert(Tracker:FindObjectForCode('op_progslide').Active); assert(Tracker:FindObjectForCode('op_splitkick_on').CurrentStage==1); assert(Tracker:FindObjectForCode('op_splitcling_on').CurrentStage==1); assert(ITEM_MAPPING[26][1]=='progslide' and ITEM_MAPPING[28][1]=='progbreaker' and ITEM_MAPPING[37][1]=='clingshard')",
+      "projected_settings": {
+        "op_progslide": true,
+        "op_progbreaker": true
+      }
+    },
+    {
+      "label": "Receive first progressive slide",
+      "item": {
+        "index": 0,
+        "id": 26,
+        "name": "Progressive Slide",
+        "player": 1
+      }
+    },
+    {
+      "label": "First slide has not reached second stage",
+      "lua": "assert(Tracker:ProviderCountForCode('slide1')>0); assert(Tracker:ProviderCountForCode('slide2')==0)"
+    },
+    {
+      "label": "Receive second progressive slide",
+      "item": {
+        "index": 1,
+        "id": 26,
+        "name": "Progressive Slide",
+        "player": 1
+      }
+    },
+    {
+      "label": "Second slide reaches upgraded stage",
+      "lua": "assert(Tracker:ProviderCountForCode('slide2')>0)"
+    },
+    {
+      "label": "Exact Dream Breaker location changes its section",
+      "lua": "assert(LOCATION_MAPPING[1][1]=='@Dilapitaded Dungeon/Dream Breaker/'); local a=assert(Tracker:FindObjectForCode(LOCATION_MAPPING[1][1]),'first lookup'); local b=assert(Tracker:FindObjectForCode(LOCATION_MAPPING[2][1]),'second lookup'); assert(a.AvailableChestCount==1 and b.AvailableChestCount==1)",
+      "location": {
+        "id": 1,
+        "name": "Dilapidated Dungeon - Dream Breaker"
+      }
+    },
+    {
+      "label": "Only mapped section is checked",
+      "lua": "assert(Tracker:FindObjectForCode(LOCATION_MAPPING[1][1]).AvailableChestCount==0); assert(Tracker:FindObjectForCode(LOCATION_MAPPING[2][1]).AvailableChestCount==1)"
+    },
+    {
+      "label": "Split Cling Gem begins with three checks",
+      "lua": "assert(Tracker:FindObjectForCode(LOCATION_MAPPING[63][1]).AvailableChestCount==3)"
+    },
+    {
+      "label": "Check split Cling Gem ID 63",
+      "location": {
+        "id": 63,
+        "name": "Tower Remains - Cling Gem 1"
+      }
+    },
+    {
+      "label": "Split Cling Gem has 2 remaining",
+      "lua": "assert(Tracker:FindObjectForCode(LOCATION_MAPPING[63][1]).AvailableChestCount==2)"
+    },
+    {
+      "label": "Check split Cling Gem ID 64",
+      "location": {
+        "id": 64,
+        "name": "Tower Remains - Cling Gem 2"
+      }
+    },
+    {
+      "label": "Split Cling Gem has 1 remaining",
+      "lua": "assert(Tracker:FindObjectForCode(LOCATION_MAPPING[63][1]).AvailableChestCount==1)"
+    },
+    {
+      "label": "Check split Cling Gem ID 65",
+      "location": {
+        "id": 65,
+        "name": "Tower Remains - Cling Gem 3"
+      }
+    },
+    {
+      "label": "Split Cling Gem has 0 remaining",
+      "lua": "assert(Tracker:FindObjectForCode(LOCATION_MAPPING[63][1]).AvailableChestCount==0)"
+    },
+    {
+      "label": "Clear resets progressive inventory and checked state",
+      "clear": {},
+      "lua": "assert(Tracker:ProviderCountForCode('slide1')==0); assert(Tracker:FindObjectForCode(LOCATION_MAPPING[1][1]).AvailableChestCount==1)",
+      "projected_settings": {
+        "op_progslide": true,
+        "op_progbreaker": true
+      }
+    },
+    {
+      "label": "Explicitly disabled progressive options update settings",
+      "clear": {
+        "progressive_slide": false,
+        "progressive_breaker": false
+      },
+      "projected_settings": {
+        "op_progslide": false,
+        "op_progbreaker": false
+      }
+    }
+  ]
+}

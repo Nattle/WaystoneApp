@@ -1,0 +1,74 @@
+# ignore tracking zips used for testing
+*.zip
+*.apworld
+!shared/src/jvmTest/resources/fixtures/*.zip
+
+# Generated Android release artifacts
+/androidApp/release/
+/dist/
+/scripts/release.env
+
+*.iml
+.kotlin
+.gradle
+**/build/
+xcuserdata
+!src/**/build/
+local.properties
+.idea
+.DS_Store
+captures
+.externalNativeBuild
+.cxx
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+node_modules/
+
+*.pyc
+
+# Firebase project-specific local configuration
+/androidApp/google-services.json
+/androidApp/src/debug/google-services.json
+.env
+.env.*
+!.env.example
+/functions/lib/
+/.firebase/
+firebase-debug.log
+
+# Android release signing keys must never be committed.
+*.jks
+*.keystore
+*-release.txt
+*.p8
+*.p12
+*.mobileprovision
+*.pem
+*.key
+
+# Python smoke harness bytecode
+/scripts/__pycache__/
+
+# Disposable source mirrors for Kotlin Toolchain (descriptors are checked in).
+/kotlin-build/*/src/
+/kotlin-build/*/src@*/
+/kotlin-build/*/test/
+/kotlin-build/*/test@*/
+/kotlin-build/*/testResources*/
+/kotlin-build/*/composeResources/
+/kotlin-build/*/res/
+/kotlin-build/*/cinterop*/
+/kotlin-build/*/assets/
+/kotlin-build/*/jniLibs/
+/kotlin-build/androidApp/google-services.json
+# Build plugin implementation sources are authoritative, not mirrors.
+!/kotlin-build/android-support/src/
+!/kotlin-build/build-support/src/
+!/kotlin-build/desktop-package/src/
+
+# Supply the iOS Firebase configuration locally or via the release environment.
+/iosApp/iosApp/GoogleService-Info.plist

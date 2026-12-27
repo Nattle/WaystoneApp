@@ -1,0 +1,96 @@
+{
+  "include": "41-expanded.lua",
+  "validation_scope": "scoped_shared_host_behavior_not_full_compatibility",
+  "steps": [
+    {
+      "label": "Nondefault settings and empty inventory",
+      "lua": "previewClear('preview-a',1); assert(Tracker:FindObjectForCode('companions').CurrentStage==2); assert(Tracker:FindObjectForCode('logic').CurrentStage==1); assert(Tracker:FindObjectForCode('allessence').CurrentStage==6)",
+      "accessibility": {
+        "@Overworld/Lynna City/Shop": 0,
+        "@Spirit's Grave (D1)/East Terrace": 0
+      },
+      "projected_sections": [
+        {
+          "map": "present",
+          "marker": "Shop",
+          "section": "Lynna City: Shop Item #1",
+          "state": "Unavailable"
+        }
+      ]
+    },
+    {
+      "label": "Mapped sword unlocks shop inspection",
+      "lua": "WaystoneDispatchItem(0,1280,'',1); StateChange(); assert(Tracker:ProviderCountForCode('sword1')>0)",
+      "accessibility": {
+        "@Overworld/Lynna City/Shop": 3
+      },
+      "projected_sections": [
+        {
+          "map": "present",
+          "marker": "Shop",
+          "section": "Lynna City: Shop Item #1",
+          "state": "Inspectable"
+        }
+      ]
+    },
+    {
+      "label": "Exact server check updates only its mapped section",
+      "lua": "local a=assert(Tracker:FindObjectForCode(LOCATION_MAPPING[12993312][1])); local b=assert(Tracker:FindObjectForCode(LOCATION_MAPPING[12993344][1])); assert(a.AvailableChestCount==1 and b.AvailableChestCount==1)",
+      "location": {
+        "id": 12993312,
+        "name": "Lynna City: Shop Item #1"
+      }
+    },
+    {
+      "label": "Server check remains distinct from manual second check",
+      "lua": "local a=assert(Tracker:FindObjectForCode(LOCATION_MAPPING[12993312][1])); local b=assert(Tracker:FindObjectForCode(LOCATION_MAPPING[12993344][1])); assert(a.AvailableChestCount==0 and b.AvailableChestCount==1); assert(WaystoneChangeLocationSectionState(b.FullID,'primary')); assert(b.AvailableChestCount==0); local s=Tracker:FindObjectForCode('manual_location_storage').ItemState.MANUAL_LOCATIONS[ROOM_SEED]; assert(s[b.FullID]==0 and s[a.FullID]==nil)"
+    },
+    {
+      "label": "Same seed clear restores manual state and resets server check for replay",
+      "lua": "previewClear('preview-a',1); local a=Tracker:FindObjectForCode(LOCATION_MAPPING[12993312][1]); local b=Tracker:FindObjectForCode(LOCATION_MAPPING[12993344][1]); assert(a.AvailableChestCount==1 and b.AvailableChestCount==0)"
+    },
+    {
+      "label": "New seed and slot do not inherit manual state",
+      "lua": "previewClear('preview-b',1); local b=Tracker:FindObjectForCode(LOCATION_MAPPING[12993344][1]); assert(b.AvailableChestCount==1); previewClear('preview-a',2); assert(b.AvailableChestCount==1); previewClear('preview-a',1); assert(b.AvailableChestCount==0)"
+    },
+    {
+      "label": "Dungeon shuffle shows entrance marker",
+      "lua": "previewClear('preview-a',1,1); assert(Tracker:ProviderCountForCode('dungeon_er_on')>0)",
+      "visibility": {
+        "@Overworld/Yoll Graveyard/Check the entrance: Spirit's Grave (D1)": true
+      }
+    },
+    {
+      "label": "Vanilla setting hides shuffle entrance marker",
+      "lua": "previewClear('preview-a',1,0); assert(Tracker:ProviderCountForCode('dungeon_er_on')==0)",
+      "visibility": {
+        "@Overworld/Yoll Graveyard/Check the entrance: Spirit's Grave (D1)": false
+      }
+    }
+  ],
+  "map_assets": {
+    "present": "images/maps/present.png",
+    "past": "images/maps/past.png",
+    "d1_1": "images/maps/d1/1F.png"
+  },
+  "markers": {
+    "@Overworld/Lynna City/Shop": {
+      "map": "present",
+      "x": 1400,
+      "y": 788,
+      "resolved_sections": 3
+    },
+    "@Spirit's Grave (D1)/East Terrace": {
+      "map": "d1_1",
+      "x": 759,
+      "y": 1083,
+      "resolved_sections": 1
+    },
+    "@Overworld/Yoll Graveyard/Spirit's Grave (D1)": {
+      "map": "present",
+      "x": 2184,
+      "y": 1057,
+      "resolved_sections": 13
+    }
+  }
+}
