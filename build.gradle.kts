@@ -27,7 +27,8 @@ plugins {
     alias(libs.plugins.spotless)
 }
 
-val ktfmtVersion = libs.versions.ktfmt.get()
+// Use ktfmt's bundled compiler and coroutines so the parser has a consistent classpath.
+val ktfmtArtifact = "${libs.versions.ktfmt.get()}:with-dependencies@jar"
 
 subprojects {
     apply(plugin = "com.diffplug.spotless")
@@ -35,11 +36,11 @@ subprojects {
         kotlin {
             target("**/*.kt")
             targetExclude("**/build/**/*.kt")
-            ktfmt(ktfmtVersion).kotlinlangStyle()
+            ktfmt(ktfmtArtifact).kotlinlangStyle()
         }
         kotlinGradle {
             target("*.gradle.kts")
-            ktfmt(ktfmtVersion).kotlinlangStyle()
+            ktfmt(ktfmtArtifact).kotlinlangStyle()
         }
     }
     tasks.withType<Test>().configureEach {
@@ -88,10 +89,16 @@ spotless {
             "kotlin-build/android-support/src/**/*.kt",
             "kotlin-build/desktop-package/src/**/*.kt",
         )
-        ktfmt(ktfmtVersion).kotlinlangStyle()
+        ktfmt(ktfmtArtifact).kotlinlangStyle()
     }
     kotlinGradle {
         target("*.gradle.kts")
-        ktfmt(ktfmtVersion).kotlinlangStyle()
+        ktfmt(ktfmtArtifact).kotlinlangStyle()
     }
+}
+
+tasks.register("spotless") {
+    group = "formatting"
+    description = "Apply Spotless formatting to the root project and all subprojects."
+    dependsOn(allprojects.map { it.tasks.named("spotlessApply") })
 }

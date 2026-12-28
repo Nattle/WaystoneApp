@@ -380,6 +380,8 @@
   <string name="pack_error_invalid_manifest">Missing or invalid manifest.json: %1$s</string>
   <string name="pack_error_missing_manifest">Missing manifest.json. Entries: %1$s</string>
   <string name="tracker_error_connection_failed">Couldn’t connect to Archipelago. Check the server and port, then try again.</string>
+  <string name="tracker_refusal_details">%1$s\nServer codes: %2$s\nClient version: %3$s\nServer version: %4$s</string>
+  <string name="tracker_not_reported">Not reported</string>
   <string name="tracker_error_version_incompatible">Archipelago rejected Waystone’s client version. Check the server’s version requirements and update Waystone if needed.</string>
   <string name="tracker_error_connection_refused">Archipelago refused the connection. Check your slot name and password, then try again.</string>
   <string name="tracker_error_password_rejected">Archipelago rejected the password. Check it and try again.</string>

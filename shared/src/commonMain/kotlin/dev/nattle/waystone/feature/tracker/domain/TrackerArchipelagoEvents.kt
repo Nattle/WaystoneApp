@@ -18,6 +18,7 @@ internal suspend fun TrackerDomainState.applyArchipelagoEvent(
                         selectedMapName = defaultMapName(),
                         mapBackStack = emptyList(),
                         connectionStatus = TrackerConnectionStatus.Connecting,
+                        connectionRefusal = null,
                         locationTrackingMarkerKey = null,
                         luaMapMarkers =
                             locationTrackingMarkerKey?.let(luaMapMarkers::minus) ?: luaMapMarkers,
@@ -78,6 +79,7 @@ internal suspend fun TrackerDomainState.applyArchipelagoEvent(
                         connectionStatus = TrackerConnectionStatus.Disconnected,
                         connectionDetail = null,
                         visibleError = connectionRefusedMessage(event.reasons),
+                        connectionRefusal = event,
                     )
                     .withConnectionLog("Connection refused: ${event.reasons.joinToString()}")
             ArchipelagoEvent.Disconnected ->
@@ -103,7 +105,9 @@ internal suspend fun TrackerDomainState.applyArchipelagoEvent(
                 copy(
                         connectionStatus = TrackerConnectionStatus.Disconnected,
                         connectionDetail = null,
-                        visibleError = connectionErrorMessage(event.message),
+                        visibleError =
+                            if (event.gameMismatch) GAME_MISMATCH_MESSAGE
+                            else connectionErrorMessage(event.message),
                     )
                     .withConnectionLog("Connection error")
             is ArchipelagoEvent.ItemReceived ->

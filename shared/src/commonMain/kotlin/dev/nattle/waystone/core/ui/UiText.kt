@@ -13,7 +13,11 @@ sealed interface UiText {
     fun asString(): String =
         when (this) {
             is Raw -> value
-            is Resource -> stringResource(res, *args.toTypedArray())
+            is Resource ->
+                stringResource(
+                    res,
+                    *args.map { if (it is UiText) it.asString() else it }.toTypedArray(),
+                )
         }
 
     fun debugString(): String =

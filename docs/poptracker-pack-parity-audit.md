@@ -5,6 +5,14 @@ intentional differences and [deferred features](pack-runtime-strategy.md#deferre
 for remaining gaps. Results below describe the versions tested. Recheck behavior
 against the pinned release before closing a regression.
 
+## Archipelago tracker connections
+
+[PopTracker](https://github.com/black-sliver/PopTracker/blob/575ee4b29be8e555b7bfa4895e4206f246b399be/src/core/autotracker.h)
+supplies the game for manual clients and an empty game for regular tracking.
+Waystone uses JSON null for the latter and keeps its own `Tracker` tag and protocol version.
+The Pseudoregalia 0.2.0 standard variant declares `ap`. Its game name remains available
+for [slot validation and data-package lookup](archipelago-client-approach.md).
+
 ## Variant changes in a running tracker
 
 For a fresh import, Waystone preselects `standard` when available and otherwise

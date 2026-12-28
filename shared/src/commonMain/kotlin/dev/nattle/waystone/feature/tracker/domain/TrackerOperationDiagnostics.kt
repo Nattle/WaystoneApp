@@ -3,16 +3,18 @@ package dev.nattle.waystone.feature.tracker.domain
 internal fun TrackerDomainState.withConnectionLog(message: String): TrackerDomainState =
     copy(connectionLog = (connectionLog + message).takeLast(8))
 
+internal const val GAME_MISMATCH_MESSAGE =
+    "This tracker package is not compatible with the game on that Archipelago server."
+
 internal fun connectionRefusedMessage(reasons: List<String>): String {
     val normalizedReasons = reasons.map(String::lowercase)
     return when {
-        normalizedReasons.any { it.contains("invalidpassword") } ->
+        "invalidpassword" in normalizedReasons ->
             "Archipelago rejected the password. Check it and try again."
-        normalizedReasons.any { it.contains("invalidslot") } ->
+        "invalidslot" in normalizedReasons ->
             "Archipelago rejected the slot name. Check its spelling and capitalization, then try again."
-        normalizedReasons.any { it.contains("invalidgame") } ->
-            "This tracker package is not compatible with the game on that Archipelago server."
-        normalizedReasons.any { it.contains("incompatibleversion") } ->
+        "invalidgame" in normalizedReasons -> GAME_MISMATCH_MESSAGE
+        "incompatibleversion" in normalizedReasons ->
             "Archipelago rejected Waystone’s client version. Check the server’s version requirements and update Waystone if needed."
         else -> CONNECTION_REFUSED_MESSAGE
     }

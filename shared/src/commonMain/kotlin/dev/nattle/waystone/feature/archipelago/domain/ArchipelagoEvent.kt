@@ -25,11 +25,16 @@ sealed interface ArchipelagoEvent {
         val playerGamesById: Map<Int, String> = emptyMap(),
     ) : ArchipelagoEvent
 
-    data class ConnectionRefused(val reasons: List<String>) : ArchipelagoEvent
+    data class ConnectionRefused(val reasons: List<String>, val serverVersion: String? = null) :
+        ArchipelagoEvent
 
     data object Disconnected : ArchipelagoEvent
 
-    data class Error(val message: String, val retryable: Boolean) : ArchipelagoEvent
+    data class Error(
+        val message: String,
+        val retryable: Boolean,
+        val gameMismatch: Boolean = false,
+    ) : ArchipelagoEvent
 
     data class DataPackage(
         val itemNamesById: Map<Long, String>,

@@ -65,6 +65,7 @@ internal suspend fun TrackerDomainState.connect(
                 connectionStatus = TrackerConnectionStatus.Connecting,
                 connectionDetail = serverUri,
                 connectionGame = game,
+                connectionRefusal = null,
                 backgroundDisconnectScheduled = false,
                 visibleError = null,
             )
@@ -78,6 +79,12 @@ internal suspend fun TrackerDomainState.connect(
                     password = password.ifBlank { null },
                     game = game,
                     tags = setOf("Tracker"),
+                    manualClient =
+                        loadedPackage?.let { imported ->
+                            imported.loadedPackage.pack.variants.any {
+                                it.uid == imported.selectedVariantUid && "apmanual" in it.flags
+                            }
+                        } == true,
                 )
             )
         }

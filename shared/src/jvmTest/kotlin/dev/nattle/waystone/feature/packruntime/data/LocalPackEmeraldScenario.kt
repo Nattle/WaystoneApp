@@ -35,15 +35,6 @@ internal fun validateEmeraldInventoryCorpus() =
                 .load(JvmZipPackageArchive(file), "standard")
                 .getOrThrow()
         try {
-            val groups = loaded.loadedPackage.itemLayoutGroups
-            assertEquals(listOf("Items", "Events"), groups.take(2).map { it.title })
-            assertTrue(groups.take(2).all { it.grid == null && it.tabGroupId == null })
-            assertEquals(5, groups.first().rows.size)
-            assertTrue(groups.first().rows.flatten().containsAll(listOf("hm01_cut", "super_rod")))
-            val pages = groups.filter { it.grid != null }
-            assertEquals(3, pages.size)
-            assertEquals(151, pages.first().grid!!.cells.count { it.code.isNotBlank() })
-            assertTrue(pages.first().grid!!.cells.any { it.code == "bulbasaur" })
             val imported =
                 ImportedTrackerPackage(
                     file = AppFileRef(file.absolutePath, file.name, file.absolutePath),

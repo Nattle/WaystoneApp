@@ -66,7 +66,60 @@ class KtorArchipelagoClientTest {
                     )
                 )
 
-        assertNull(matched.game)
+        assertNull(matched.handshakeGame)
+        assertEquals("Paper Mario: The Thousand-Year Door", matched.game)
+    }
+
+    @Test
+    fun missingRoomMatchNeverDisablesSlotValidationOrDowngradesManualClients() {
+        val tracker =
+            ArchipelagoConnectRequest("localhost", "slot", null, "Pseudoregalia", setOf("Tracker"))
+        val other =
+            ArchipelagoEvent.Connected(
+                1,
+                0,
+                null,
+                JsonObject(emptyMap()),
+                playerGamesById = mapOf(1 to "Other"),
+            )
+        for (room in
+            listOf(
+                null,
+                ArchipelagoRoomInfo(emptyList(), null),
+                ArchipelagoRoomInfo(listOf("Other"), null),
+            )) {
+            val expected = tracker.resolveRoomGame(room)
+            assertNull(expected.handshakeGame)
+            assertFalse(other.matchesExpectedGame(expected.game))
+            val manual = tracker.copy(manualClient = true).resolveRoomGame(room)
+            assertEquals("Pseudoregalia", manual.handshakeGame)
+            assertFalse(other.matchesExpectedGame(manual.game))
+            assertTrue(
+                other.matchesExpectedGame(tracker.copy(game = null).resolveRoomGame(room).game)
+            )
+        }
+    }
+
+    @Test
+    fun manualClientCannotFallBackToGenericModeWithoutAGame() {
+        val generic = ArchipelagoConnectRequest("localhost", "slot", null, null, setOf("Tracker"))
+        assertTrue(generic.hasRequiredGame())
+        assertFalse(generic.copy(manualClient = true).hasRequiredGame())
+        assertFalse(generic.copy(manualClient = true, game = " ").hasRequiredGame())
+    }
+
+    @Test
+    fun ambiguousInitialsDoNotSelectAnotherGame() {
+        val tracker = ArchipelagoConnectRequest("localhost", "slot", null, "ABC", setOf("Tracker"))
+        val room = ArchipelagoRoomInfo(listOf("One: A Big Castle", "Two: A Big City"), null)
+        assertEquals("ABC", tracker.resolveRoomGame(room).game)
+        assertEquals(
+            "ABC",
+            tracker
+                .copy(manualClient = true)
+                .resolveRoomGame(room.copy(games = room.games.take(1)))
+                .game,
+        )
     }
 
     @Test

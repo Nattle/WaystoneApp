@@ -9,8 +9,44 @@ internal fun ArchipelagoConnectRequest.resolveRoomGame(
     val packGame = game ?: return this
     val roomGames = roomInfo?.games.orEmpty()
     if (roomGames.isEmpty()) return this
-    return copy(game = roomGames.firstOrNull { it.equals(packGame, ignoreCase = true) })
+    val matched =
+        roomGames.firstOrNull { it == packGame }
+            ?: roomGames.singleOrNull { it.equals(packGame, ignoreCase = true) }
+    // An absent RoomInfo match must not turn a named request into a wildcard.
+    // Some packs use the initials of a subtitle (e.g. TTYD). Only accept a unique expansion.
+    if (matched != null) return copy(game = matched)
+    if (manualClient || packGame.length < 3 || !packGame.all(Char::isUpperCase)) return this
+    val expanded = roomGames.singleOrNull { title ->
+        val subtitle = title.substringAfterLast(':', "").trim()
+        subtitle.split(' ', '-').mapNotNull { it.firstOrNull() }.joinToString("") == packGame
+    }
+    return expanded?.let { copy(game = it) } ?: this
 }
+
+internal fun ArchipelagoConnectRequest.hasRequiredGame(): Boolean =
+    !manualClient || !game.isNullOrBlank()
+
+// Keep the resolved game for validation and package lookup. A tracker does not play the game.
+internal val ArchipelagoConnectRequest.handshakeGame: String?
+    get() = if (!manualClient && tags == setOf("Tracker")) null else game
+
+internal fun ArchipelagoEvent.ConnectionRefused.forRoom(
+    request: ArchipelagoConnectRequest,
+    room: ArchipelagoRoomInfo?,
+): ArchipelagoEvent.ConnectionRefused =
+    copy(
+        reasons =
+            reasons.filterNot {
+                it == request.password ||
+                    it == request.slotName ||
+                    it == request.serverUri ||
+                    it == request.stableUuid()
+            },
+        serverVersion = room?.version,
+    )
+
+internal fun ArchipelagoEvent.Connected.matchesExpectedGame(expected: String?): Boolean =
+    expected == null || localGameName() == expected
 
 internal fun ArchipelagoEvent.Connected.localGameName(): String? = playerGamesById[playerNumber]
 

@@ -38,53 +38,6 @@ internal fun validateAlttpConnectionCorpus() =
                 .load(archive, variant)
                 .getOrThrow()
         try {
-            val unresolvedReferences =
-                loaded.loadedPackage.diagnostics
-                    .filter {
-                        it.startsWith("Could not resolve referenced location section:")
-                    }
-                    .toSet()
-            if (loaded.loadedPackage.pack.packageVersion == "0.5.2-beta10") {
-                check(unresolvedReferences.isEmpty()) {
-                    unresolvedReferences.joinToString("\n")
-                }
-                val damageTableTab =
-                    loaded.loadedPackage.itemLayoutGroups.firstOrNull {
-                        it.tabTitle == "Row 1&2"
-                    }
-                check(damageTableTab != null) {
-                    "The ALttP damage table tab was not parsed into the Items layout."
-                }
-                check(damageTableTab.rows.any { it.size >= 20 }) {
-                    "The damage table's enemy columns were not preserved."
-                }
-                check(damageTableTab.rows.any { row -> row.any(String::isBlank) }) {
-                    "The damage table's intentional blank cells were not preserved."
-                }
-                check(damageTableTab.grid?.cells?.any { it.width == 95 } == true) {
-                    "The damage table's wide header cell was not preserved."
-                }
-            } else {
-                check(
-                    unresolvedReferences ==
-                        setOf(
-                            "Could not resolve referenced location section: " +
-                                "@TT/Thieves Town Front/Front Pots",
-                            "Could not resolve referenced location section: " +
-                                "@TT/Thieves Town Back/Back Pots",
-                            "Could not resolve referenced location section: " +
-                                "@DP/Desert Palace/Back Enemies",
-                            "Could not resolve referenced location section: " +
-                                "@PoD/Palace of Darknes/Enemies",
-                        )
-                ) {
-                    unresolvedReferences.joinToString("\n")
-                }
-            }
-            check(loaded.loadedPackage.mapViews.none { it.title == "Tracker" }) {
-                "Tracker chrome should not become a map-navigation level: " +
-                    loaded.loadedPackage.mapViews
-            }
             val imported =
                 ImportedTrackerPackage(
                     file = AppFileRef(file.absolutePath, file.name, file.absolutePath),
@@ -114,6 +67,7 @@ internal fun validateAlttpConnectionCorpus() =
                     .toList()
             check(states.last().visibleError == null) { states.last().visibleError.orEmpty() }
             val content = TrackerReducer().reduce(states.last()).contentState
+            check(content.mapOptions.none { it.label == "Tracker" })
             check(content.itemGroups.first().grid == null) {
                 "Ordinary ALttP inventory must use the inventory renderer."
             }

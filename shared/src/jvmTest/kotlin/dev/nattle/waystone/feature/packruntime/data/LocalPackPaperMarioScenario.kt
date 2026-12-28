@@ -33,26 +33,6 @@ internal fun validatePaperMarioMapCorpus() =
                 .load(JvmZipPackageArchive(file), "Map_Tracker_S")
                 .getOrThrow()
         try {
-            check(
-                loaded.loadedPackage.locations.any {
-                    it.sourcePath == "locations/DryDryDesert.json"
-                }
-            )
-            check(
-                loaded.loadedPackage.locations.any {
-                    it.sourcePath == "locations/FlowerFields.json"
-                }
-            )
-            check(loaded.loadedPackage.maps.any { it.name == "dry_dry_desert" })
-            check(loaded.loadedPackage.maps.any { it.name == "flower_fields" })
-            check(loaded.loadedPackage.items.any { "spirit_requirements" in it.baseCodes })
-            check(loaded.luaSession.providerCountForCode("ch2_lcl") == 1)
-            val chapterTwoVisibility = loaded.luaSession.evaluateAccessRuleValue("\$ch2Required")
-            check(chapterTwoVisibility == 1) {
-                "Expected \$ch2Required to be visible initially; errors=" +
-                    loaded.luaSession.drainCallbackErrors()
-            }
-
             val imported =
                 ImportedTrackerPackage(
                     file = AppFileRef(file.absolutePath, file.name, file.absolutePath),

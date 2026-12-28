@@ -174,7 +174,7 @@ single Lua chunk and intentionally update its pinned source hash/contract assert
   Keep synthetic protocol assertions distinct from a live-server result.
 - Build/lint both Android distributions using the release staging flow. Smoke the actual signed
   candidates independently, and check iOS separately. Keep the no-Google SDK/permission check.
-- Do not run `test-packs.sh` or the local-pack corpus as part of this plan without an explicit
+- Do not run `test-integration.sh --packs` or the local-pack corpus as part of this plan without an explicit
   request. Focused original-archive verification is separate from the excluded corpus.
 
 Review evidence so far: tagged source/schema comparisons and Waystone source/test inspection.

@@ -92,7 +92,9 @@ live in `WaystoneScreenshotTests.kt` to keep reference identities stable.
 
 For a new slot, show the game list first and offer the tracker types available for the
 selected game. Match accented and unaccented Latin spellings in search. Keep the original
-names for display, downloads and protocol messages.
+names for display, downloads and protocol messages. Use the same catalog title in
+`packs.json` and `worlds.json` for sources that share a picker entry, as with Pokémon
+HeartGold & SoulSilver. Keep the archive and repository identifiers unchanged.
 
 Load cached packages directly. Before downloading an uncached package, show the license,
 link the GitHub `owner/repo` once and identify the version or commit when known. Require
@@ -130,7 +132,7 @@ code applies Archipelago events and projects the results onto maps, checks and i
 
 Put parser and runtime fixes and their regression tests in PackSanity. Test Waystone integration
 on both mobile platforms and exercise relevant pack ZIPs when available. Run the full local
-corpus with `./test-packs.sh` only when explicitly requested.
+corpus with `./test-integration.sh --packs` only when explicitly requested.
 
 ### iOS integration owners
 
@@ -153,7 +155,7 @@ desktop `TrackerCore.py`. Preserve one serialized session/interpreter per active
 complete Archipelago-state handoff. Contract changes require coordinated updates to the adapter,
 runtime staging/build inputs, validation, documentation, and Android/iOS payloads. Follow the
 [verification procedure](universal-tracker-runtime.md#verification) with relevant real archives.
-Run the full local APWorld corpus with `./test-worlds.sh` only on explicit request.
+Run the full local APWorld corpus with `./test-integration.sh --worlds` only on explicit request.
 
 PackSanity owns `packsanity_ut_adapter`, package import, dependency checks, reconstruction,
 maps and logic. Waystone tests the catalog against the pinned release adapter.

@@ -8,6 +8,7 @@ import dev.nattle.packsanity.feature.packruntime.domain.model.PackageLoadProgres
 import dev.nattle.packsanity.feature.packruntime.domain.model.TrackerPack
 import dev.nattle.packsanity.feature.universaltracker.domain.UniversalTrackerDiagnostic
 import dev.nattle.packsanity.feature.universaltracker.domain.UniversalTrackerState
+import dev.nattle.waystone.feature.archipelago.domain.ArchipelagoEvent
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject
 
@@ -16,6 +17,7 @@ data class TrackerDomainState(
     /** Advances when switching saved slots, even when both slots use the same archive. */
     val workspaceGeneration: Int = 0,
     val visibleError: String? = null,
+    val connectionRefusal: ArchipelagoEvent.ConnectionRefused? = null,
     /** Terminal pack failure; consumers must not persist this state as a successful refresh. */
     val packProtection: PackProtectionFailure? = null,
     val importedPackageName: String? = null,

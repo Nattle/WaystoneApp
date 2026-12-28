@@ -79,7 +79,10 @@ class TrackerReducer(private val ruleEvaluator: RuleEvaluator = RuleEvaluator())
                     } else if (universalTrackerDiagnostic?.message == error) {
                         universalTrackerDiagnostic.toUiText()
                     } else {
-                        error.toTrackerErrorUiText()
+                        val refusal = domainState.connectionRefusal
+                        if (refusal != null && error == connectionRefusedMessage(refusal.reasons)) {
+                            refusal.toRefusalUiText()
+                        } else error.toTrackerErrorUiText()
                     }
                 },
             universalTrackerDiagnostic = universalTrackerDiagnostic?.toUiText(),

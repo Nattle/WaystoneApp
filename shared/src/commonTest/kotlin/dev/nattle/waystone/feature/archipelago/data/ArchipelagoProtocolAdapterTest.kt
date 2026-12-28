@@ -2,6 +2,7 @@ package dev.nattle.waystone.feature.archipelago.data
 
 import dev.nattle.packsanity.core.logging.NoOpPopLogger
 import dev.nattle.waystone.feature.archipelago.domain.ArchipelagoCommand
+import dev.nattle.waystone.feature.archipelago.domain.ArchipelagoConnectRequest
 import dev.nattle.waystone.feature.archipelago.domain.ArchipelagoEvent
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -13,6 +14,43 @@ import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
 
 class ArchipelagoProtocolAdapterTest {
+    @Test
+    fun refusalKeepsOnlyCodesAndReportedServerVersion() {
+        val adapter = ArchipelagoProtocolAdapter(NoOpPopLogger)
+        val room =
+            adapter.decodeRoomInfo(
+                """{"cmd":"RoomInfo","version":{"major":0,"minor":6,"build":7},"generator_version":{"major":0,"minor":7,"build":1}}"""
+            )
+        val request =
+            ArchipelagoConnectRequest(
+                "localhost",
+                "MySlot",
+                "secret",
+                null,
+                setOf("Tracker"),
+            )
+        val refused =
+            adapter
+                .decodeEvents(
+                    """{"cmd":"ConnectionRefused","errors":["InvalidPassword","IncompatibleVersion","secret","MySlot","password=secret"],"reasons":["CustomCode"],"password":"secret"}"""
+                )
+                .single() as ArchipelagoEvent.ConnectionRefused
+        assertEquals(
+            ArchipelagoEvent.ConnectionRefused(
+                listOf("InvalidPassword", "IncompatibleVersion", "CustomCode"),
+                "0.6.7",
+            ),
+            refused.forRoom(request, room),
+        )
+        assertEquals(
+            null,
+            adapter
+                .decodeRoomInfo("""{"cmd":"RoomInfo","version":{"major":0,"minor":6}}""")
+                ?.version,
+        )
+        assertEquals(null, refused.forRoom(request, null).serverVersion)
+    }
+
     private val adapter = ArchipelagoProtocolAdapter(NoOpPopLogger)
 
     @Test

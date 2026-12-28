@@ -102,14 +102,23 @@ The shared JVM suite runs packs with PackSanity’s native PopTracker core and L
 through JNI. Gradle stages the matching host bundle on macOS arm64 and Linux x86_64.
 A standalone Lua interpreter cannot run the native tracker bindings.
 
+Use [PackSanity](https://github.com/Nattle/PackSanity#readme) for standalone pack
+and APWorld compatibility checks. To test Waystone integration with local archives
+in `packs/`, run `./test-integration.sh` on explicit request. Pass `--packs` for ZIPs
+or `--worlds` for APWorlds. Set `PACK_CORPUS_DIR` to use another directory.
+Missing archives are skipped. The JVM tests exercise shared tracker state and,
+for selected pack versions, inventory controls, tables and map markers. They
+do not render Compose or run on a device.
+
 To check the catalog, run `python3 tools/test-catalog-packs.py` with Python 3.11+,
 an authenticated GitHub CLI, zsh and curl. This downloads supported releases and copies
 bundled worlds into the ignored `packs/` directory. It respects catalog pins and keeps
 older files intact. Only archives from the current manifest enter the test run.
 APWorld imports require the original asset name. The test harness removes the
 storage prefix for inspection. Restore the original name before manual import.
-ZIP checks parse and boot the active variant with Lua. APWorld checks inspect and
-import the archive without running a game session.
+Each archive gets one `import` result. Waystone must retain the package and variant
+and select the appropriate tracker mode. ZIP imports start Lua. APWorld imports
+stop before Python reconstruction. The catalog run skips version-specific scenarios.
 
 Use `--fallbacks` to also test prereleases, unreleased ZIP snapshots or earlier
 matching assets when the app cannot select a release. These remain catalog errors.

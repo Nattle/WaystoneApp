@@ -3,6 +3,7 @@ package dev.nattle.waystone.feature.archipelago.data
 import dev.nattle.packsanity.core.logging.NoOpPopLogger
 import dev.nattle.waystone.feature.archipelago.domain.ArchipelagoCommand
 import dev.nattle.waystone.feature.archipelago.domain.ArchipelagoConnectRequest
+import dev.nattle.waystone.feature.archipelago.domain.ArchipelagoEvent
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue
@@ -96,7 +97,7 @@ class ArchipelagoCommandEncodingTest {
     }
 
     @Test
-    fun encodesConnectPacketAsArchipelagoPacketList() {
+    fun manualClientPreservesNamedGameInConnectPacket() {
         val packet =
             adapter.encodeConnectText(
                 ArchipelagoConnectRequest(
@@ -104,6 +105,7 @@ class ArchipelagoCommandEncodingTest {
                     slotName = "Player1",
                     password = "secret",
                     game = "Tunic",
+                    manualClient = true,
                     tags = setOf("Tracker"),
                 ),
                 uuid = "waystone-localhost-player1",
@@ -119,6 +121,44 @@ class ArchipelagoCommandEncodingTest {
             "8",
             connect.getValue("version").jsonObject.getValue("build").jsonPrimitive.content,
         )
+    }
+
+    @Test
+    fun matchedTrackerKeepsSlotDataAndUsesGlobalTrackerNegotiation() {
+        val request =
+            ArchipelagoConnectRequest("localhost", "Slot", null, "pseudoregalia", setOf("Tracker"))
+                .resolveRoomGame(ArchipelagoRoomInfo(listOf("Pseudoregalia"), null, "0.7.0"))
+        assertEquals("Pseudoregalia", request.game)
+        val connect =
+            kotlinx.serialization.json.Json.parseToJsonElement(
+                    adapter.encodeConnectText(request, "uuid")
+                )
+                .jsonArray
+                .single()
+                .jsonObject
+        assertEquals(JsonNull, connect["game"])
+        assertEquals(JsonPrimitive("Tracker"), connect.getValue("tags").jsonArray.single())
+        assertEquals(JsonPrimitive(true), connect["slot_data"])
+        assertEquals(JsonPrimitive(7), connect["items_handling"])
+        assertEquals(
+            listOf("0", "6", "8"),
+            listOf("major", "minor", "build").map {
+                connect.getValue("version").jsonObject.getValue(it).jsonPrimitive.content
+            },
+        )
+        assertEquals("Pseudoregalia", request.copy(manualClient = true).handshakeGame)
+        assertEquals("Pseudoregalia", request.copy(tags = emptySet()).handshakeGame)
+        val slot =
+            adapter
+                .decodeEvents(
+                    """{"cmd":"Connected","slot":2,"slot_info":{"1":{"game":"Other"},"2":{"game":"Pseudoregalia"}},"slot_data":{"option":3}}"""
+                )
+                .single() as ArchipelagoEvent.Connected
+        assertTrue(slot.matchesExpectedGame(request.game))
+        assertTrue(!slot.matchesExpectedGame("Other"))
+        assertTrue(!slot.copy(playerGamesById = emptyMap()).matchesExpectedGame(request.game))
+        assertTrue(slot.matchesExpectedGame(null))
+        assertEquals(JsonPrimitive(3), slot.slotData.jsonObject["option"])
     }
 
     @Test

@@ -2,6 +2,8 @@ package dev.nattle.waystone.feature.tracker.domain
 
 import dev.nattle.waystone.core.ui.UiText
 import dev.nattle.waystone.core.ui.asUiText
+import dev.nattle.waystone.feature.archipelago.domain.ArchipelagoClientVersion
+import dev.nattle.waystone.feature.archipelago.domain.ArchipelagoEvent
 import waystone.shared.generated.resources.Res
 import waystone.shared.generated.resources.tracker_error_approval_package_failed
 import waystone.shared.generated.resources.tracker_error_command_disconnected
@@ -19,6 +21,17 @@ import waystone.shared.generated.resources.tracker_error_slot_rejected
 import waystone.shared.generated.resources.tracker_error_slot_required
 import waystone.shared.generated.resources.tracker_error_ut_unavailable
 import waystone.shared.generated.resources.tracker_error_version_incompatible
+import waystone.shared.generated.resources.tracker_not_reported
+import waystone.shared.generated.resources.tracker_refusal_details
+
+internal fun ArchipelagoEvent.ConnectionRefused.toRefusalUiText(): UiText =
+    Res.string.tracker_refusal_details.asUiText(
+        connectionRefusedMessage(reasons).toTrackerErrorUiText(),
+        reasons.joinToString().takeIf { it.isNotBlank() }
+            ?: Res.string.tracker_not_reported.asUiText(),
+        ArchipelagoClientVersion.VERSION,
+        serverVersion ?: Res.string.tracker_not_reported.asUiText(),
+    )
 
 /** Localizes fixed tracker errors without changing domain or server diagnostic payloads. */
 internal fun String.toTrackerErrorUiText(): UiText =
@@ -31,8 +44,7 @@ internal fun String.toTrackerErrorUiText(): UiText =
             Res.string.tracker_error_password_rejected.asUiText()
         "Archipelago rejected the slot name. Check its spelling and capitalization, then try again." ->
             Res.string.tracker_error_slot_rejected.asUiText()
-        "This tracker package is not compatible with the game on that Archipelago server." ->
-            Res.string.tracker_error_game_incompatible.asUiText()
+        GAME_MISMATCH_MESSAGE -> Res.string.tracker_error_game_incompatible.asUiText()
         "Archipelago rejected Waystone’s client version. Check the server’s version requirements and update Waystone if needed." ->
             Res.string.tracker_error_version_incompatible.asUiText()
         "Couldn’t reach that server. Check the host name and your network connection." ->

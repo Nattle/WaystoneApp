@@ -94,13 +94,23 @@ class KtorArchipelagoClient(
         pendingLocationChecks = emptyList()
         pendingMessages = emptyList()
         eventFlow.emit(ArchipelagoEvent.Connecting)
+        if (!request.hasRequiredGame()) {
+            eventFlow.emit(
+                ArchipelagoEvent.Error(
+                    "Missing manual client game",
+                    retryable = false,
+                    gameMismatch = true,
+                )
+            )
+            return
+        }
         connectionJob = scope.launch { openConnection(request) }
     }
 
     private suspend fun openConnection(request: ArchipelagoConnectRequest) {
         val webSocketUrl = request.serverUri.toWebSocketUrl()
-        logger.info("Opening Archipelago WebSocket: $webSocketUrl")
-        eventFlow.emit(ArchipelagoEvent.DebugLog("Opening WebSocket $webSocketUrl"))
+        logger.info("Opening Archipelago WebSocket")
+        eventFlow.emit(ArchipelagoEvent.DebugLog("Opening WebSocket"))
         val nextSession =
             try {
                 client.webSocketSession(urlString = webSocketUrl)
@@ -114,17 +124,17 @@ class KtorArchipelagoClient(
         eventFlow.emit(ArchipelagoEvent.DebugLog("WebSocket opened; waiting for RoomInfo"))
         session = nextSession
         connected = true
-        var roomRequest = request
-        var roomSeedName: String? = null
+        val roomRequest: ArchipelagoConnectRequest
+        val roomInfo: ArchipelagoRoomInfo?
         try {
-            val roomInfo = withTimeout(10_000) { nextSession.awaitInitialServerPacket() }
-            roomSeedName = roomInfo?.seedName
-            roomRequest = request.matchRoomGame(roomInfo)
-            eventFlow.emit(
-                ArchipelagoEvent.DebugLog("Sending Connect for slot ${roomRequest.slotName}")
-            )
+            roomInfo = withTimeout(10_000) { nextSession.awaitInitialServerPacket() }
+            roomRequest = request.resolveRoomGame(roomInfo)
+            eventFlow.emit(ArchipelagoEvent.DebugLog("Sending Connect"))
             nextSession.send(
-                protocolAdapter.encodeConnectText(roomRequest, uuid = roomRequest.stableUuid())
+                protocolAdapter.encodeConnectText(
+                    roomRequest,
+                    uuid = roomRequest.stableUuid(),
+                )
             )
             logger.info("Archipelago Connect packet sent")
             eventFlow.emit(ArchipelagoEvent.DebugLog("Connect packet sent"))
@@ -138,7 +148,7 @@ class KtorArchipelagoClient(
             return
         }
         connectedGame = roomRequest.game
-        readerJob = scope.launch { readEvents(nextSession, roomRequest.game, roomSeedName) }
+        readerJob = scope.launch { readEvents(nextSession, roomRequest, roomInfo) }
     }
 
     override suspend fun disconnect() {
@@ -214,10 +224,10 @@ class KtorArchipelagoClient(
 
     private suspend fun readEvents(
         activeSession: DefaultClientWebSocketSession,
-        game: String?,
-        seedName: String?,
+        request: ArchipelagoConnectRequest,
+        roomInfo: ArchipelagoRoomInfo?,
     ) {
-        var localGame = game
+        var localGame = request.game
         var syncRequested = false
         val receivedItemsSynchronizer = ReceivedItemsSynchronizer()
         suspend fun requestSync(force: Boolean = false) {
@@ -255,8 +265,34 @@ class KtorArchipelagoClient(
                     eventFlow.emit(ArchipelagoEvent.DebugLog("Received ${text.packetSummary()}"))
                     val syncResult =
                         receivedItemsSynchronizer.filter(protocolAdapter.decodeEvents(text))
+                    val rawEvents =
+                        syncResult.events.map { it.withSeedFallback(roomInfo?.seedName) }
+                    val refusal =
+                        rawEvents
+                            .filterIsInstance<ArchipelagoEvent.ConnectionRefused>()
+                            .firstOrNull()
+                    if (refusal != null) {
+                        eventFlow.emit(refusal.forRoom(request, roomInfo))
+                        activeSession.close()
+                        break
+                    }
+                    // Reject the whole frame before replaying progress or forwarding slot data.
+                    if (
+                        rawEvents.filterIsInstance<ArchipelagoEvent.Connected>().any {
+                            !it.matchesExpectedGame(request.game)
+                        }
+                    ) {
+                        eventFlow.emit(
+                            ArchipelagoEvent.Error(
+                                "Slot game mismatch",
+                                retryable = false,
+                                gameMismatch = true,
+                            )
+                        )
+                        activeSession.close()
+                        break
+                    }
                     if (syncResult.requiresSync) requestSync(force = true)
-                    val rawEvents = syncResult.events.map { it.withSeedFallback(seedName) }
                     val connectedEvent =
                         rawEvents.filterIsInstance<ArchipelagoEvent.Connected>().firstOrNull()
                     val hasConnected = connectedEvent != null
@@ -481,29 +517,5 @@ class KtorArchipelagoClient(
         }
         eventFlow.emit(ArchipelagoEvent.DebugLog("Server closed before sending RoomInfo"))
         return null
-    }
-
-    private suspend fun ArchipelagoConnectRequest.matchRoomGame(
-        roomInfo: ArchipelagoRoomInfo? = null
-    ): ArchipelagoConnectRequest {
-        val packGame = game ?: return this
-        val roomGames = roomInfo?.games.orEmpty()
-        if (roomGames.isEmpty()) return this
-        val resolvedRequest = resolveRoomGame(roomInfo)
-        val roomGame = resolvedRequest.game
-        if (roomGame == null) {
-            eventFlow.emit(
-                ArchipelagoEvent.DebugLog(
-                    "No RoomInfo game matches pack game $packGame; connecting as a generic tracker"
-                )
-            )
-            return resolvedRequest
-        }
-        if (roomGame != packGame) {
-            eventFlow.emit(
-                ArchipelagoEvent.DebugLog("Using RoomInfo game $roomGame for pack game $packGame")
-            )
-        }
-        return resolvedRequest
     }
 }

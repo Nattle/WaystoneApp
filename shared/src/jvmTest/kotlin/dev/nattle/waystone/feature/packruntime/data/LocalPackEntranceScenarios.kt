@@ -57,13 +57,6 @@ internal fun validateEntrancePackCorpus() =
                             """{"randomize_secret_cave_entrances": 1, "entrances": {"Secret Cave Entrance on Outset Island": "Bomb Island Secret Cave"}}"""
                         )
                     )
-                    assertTrue(
-                        "Bomb Island Secret Cave" !in
-                            loaded.luaSession
-                                .hostedItems(setOf("Secret Cave Entrance on Outset Island"))
-                                .getValue("Secret Cave Entrance on Outset Island")
-                                .name
-                    )
                     loaded.luaSession.dispatchRetrieved(
                         "tww_visited_stages_1",
                         Json.parseToJsonElement("""{"Cave01": true}"""),

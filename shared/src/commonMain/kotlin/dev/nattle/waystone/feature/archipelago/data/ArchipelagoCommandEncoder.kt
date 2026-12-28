@@ -1,6 +1,7 @@
 package dev.nattle.waystone.feature.archipelago.data
 
 import dev.nattle.packsanity.core.json.PopJson
+import dev.nattle.waystone.feature.archipelago.domain.ArchipelagoClientVersion
 import dev.nattle.waystone.feature.archipelago.domain.ArchipelagoCommand
 import dev.nattle.waystone.feature.archipelago.domain.ArchipelagoConnectRequest
 import kotlinx.serialization.json.JsonArray
@@ -121,15 +122,15 @@ internal object ArchipelagoCommandEncoder {
                 "uuid" to JsonPrimitive(uuid),
                 "version" to
                     packet(
-                        "major" to JsonPrimitive(0),
-                        "minor" to JsonPrimitive(6),
-                        "build" to JsonPrimitive(8),
+                        "major" to JsonPrimitive(ArchipelagoClientVersion.MAJOR),
+                        "minor" to JsonPrimitive(ArchipelagoClientVersion.MINOR),
+                        "build" to JsonPrimitive(ArchipelagoClientVersion.BUILD),
                         "class" to JsonPrimitive("Version"),
                     ),
                 "items_handling" to JsonPrimitive(7),
                 "tags" to JsonArray(request.tags.map(::JsonPrimitive)),
                 "slot_data" to JsonPrimitive(true),
-                "game" to (request.game?.let(::JsonPrimitive) ?: JsonNull),
+                "game" to (request.handshakeGame?.let(::JsonPrimitive) ?: JsonNull),
             )
         )
 

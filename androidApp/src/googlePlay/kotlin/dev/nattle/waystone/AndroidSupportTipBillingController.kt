@@ -197,7 +197,7 @@ internal class AndroidSupportTipBillingController(
             Logger.t(TAG).i("Support tip purchase is pending")
             return
         }
-        if (purchase.products.none(TIP_PRODUCT_IDS::contains)) return
+        if (purchase.productsList.none { it.productId in TIP_PRODUCT_IDS }) return
         if (!consumingPurchaseTokens.add(purchase.purchaseToken)) return
 
         billingClient.consumeAsync(

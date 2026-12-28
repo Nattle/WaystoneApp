@@ -237,7 +237,7 @@ private class DesktopUniversalTrackerRuntime(
         if (closed) return
         closed = true
         try {
-            runCatching { output.close() }
+            cleanup("close worker stdin") { output.close() }
             if (!process.waitFor(3, TimeUnit.SECONDS)) {
                 process.destroyForcibly()
                 process.waitFor(3, TimeUnit.SECONDS)
@@ -246,8 +246,16 @@ private class DesktopUniversalTrackerRuntime(
             process.destroyForcibly()
             Thread.currentThread().interrupt()
         } finally {
-            runCatching { input.close() }
-            runCatching { deleteTree(workDirectory) }
+            cleanup("close worker stdout") { input.close() }
+            cleanup("delete worker directory") { deleteTree(workDirectory) }
+        }
+    }
+
+    private inline fun cleanup(operation: String, action: () -> Unit) {
+        try {
+            action()
+        } catch (failure: Exception) {
+            logger.warning("Could not $operation (${failure.javaClass.simpleName})")
         }
     }
 

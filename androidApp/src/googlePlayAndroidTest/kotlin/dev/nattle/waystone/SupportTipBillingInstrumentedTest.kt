@@ -2,7 +2,7 @@ package dev.nattle.waystone
 
 import android.app.Activity
 import androidx.activity.ComponentActivity
-import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import com.android.billingclient.api.*
 import dev.nattle.waystone.feature.support.domain.SupportTipOption
 import org.junit.Assert.*

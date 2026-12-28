@@ -171,6 +171,10 @@ class DesktopSmokeTest {
 
     @Test
     fun firstDeclaredVariantHidesRegisteredMapsUntilAMapLayoutIsChosen() = runBlocking {
+        assumeTrue(
+            "This scripted pack requires the desktop PackSanity Lua runtime",
+            !System.getenv("PACKSANITY_NATIVE_DIR").isNullOrBlank(),
+        )
         val root = Files.createTempDirectory("waystone-layouts").toFile()
         try {
             val file =

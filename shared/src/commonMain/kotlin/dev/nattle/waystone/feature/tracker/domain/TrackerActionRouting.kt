@@ -34,7 +34,8 @@ internal suspend fun routeTrackerAction(
                     state.copy(started = true, visibleError = null)
                 }
                 // Keep the inline world diagnostic after the banner closes.
-                TrackerAction.DismissError -> state.copy(visibleError = null)
+                TrackerAction.DismissError ->
+                    state.copy(visibleError = null, connectionRefusal = null)
                 TrackerAction.AcknowledgePackProtection -> state.copy(packProtection = null)
                 TrackerAction.Connect -> {
                     if (state.connectionStatus == TrackerConnectionStatus.Disconnected) {

@@ -42,12 +42,16 @@ and [CommonClient.py](https://github.com/ArchipelagoMW/Archipelago/blob/0.6.8/Co
 
 ### Reported Pseudoregalia version refusal
 
-Advertising 0.6.8 to a normal 0.6.7 or 0.6.8 server is accepted when the applicable slot minimum
-is at most 0.6.8. An exact-version 0.6.7 server rejects that same Connect packet; a slot requiring
-a newer client also rejects it. The supplied log does not identify server policy or the slot
-minimum, so it does not establish which condition caused this refusal. The release itself did
-not introduce a new blanket incompatibility with 0.6.7. A localized version-specific refusal
-message now distinguishes this situation from credentials and slot-name errors.
+The [0.6.8 server](https://github.com/ArchipelagoMW/Archipelago/blob/0.6.8/MultiServer.py#L1970-L1986)
+and [main at a4f14e03](https://github.com/ArchipelagoMW/Archipelago/blob/a4f14e03/MultiServer.py#L1971-L1987)
+use the slot minimum for a named game. Both the catalog's
+[0.10.2](https://github.com/pseudoregalia-modding/pseudoregalia-archipelago/releases/tag/0.10.2)
+and [0.11.0](https://github.com/pseudoregalia-modding/pseudoregalia-archipelago/releases/tag/0.11.0)
+Pseudoregalia APWorld archives declare `required_client_version = (0, 7, 0)`.
+With that minimum, the server validation code rejects a named 0.6.8 connection and accepts a
+null game with `Tracker` under normal policy (global minimum 0.5.0). Policy 0 still rejects
+a 0.6.8 tracker on a 0.6.9 server. The affected room was unavailable, so its policy and
+generated minimum remain unknown. See the [current handshake](archipelago-client-approach.md).
 
 The missing `can_reach`/`can_glitch` errors have a separate established cause: unsupported
 PopTracker `*all` file reads interrupted Pseudoregalia's logic script initialization. That fix

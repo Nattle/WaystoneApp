@@ -31,6 +31,9 @@ python3 -m unittest discover -s scripts -p 'test_*.py'
 python3 scripts/check-public-source.py
 ```
 
+From the repository root, `./gradlew spotless` is shorthand for `./gradlew spotlessApply`.
+Use `./gradlew spotlessCheck` to check formatting without editing files.
+
 The shared JVM and Android host suites need explicit task names. Keep the
 local archive corpus opt-in. The [catalog checks](README.md#tests) download
 real releases and run separately. Use original fixtures in public tests so

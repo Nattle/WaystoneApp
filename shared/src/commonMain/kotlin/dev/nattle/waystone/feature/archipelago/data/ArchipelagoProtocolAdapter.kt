@@ -15,6 +15,8 @@ import kotlinx.serialization.json.contentOrNull
 import kotlinx.serialization.json.intOrNull
 import kotlinx.serialization.json.longOrNull
 
+private val refusalCode = Regex("[A-Za-z][A-Za-z0-9_]{0,63}")
+
 class ArchipelagoProtocolAdapter(private val logger: PopLogger = createPlatformLogger()) {
     fun decodeEvents(packetText: String): List<ArchipelagoEvent> =
         decodeEvents(PopJson.parseToJsonElement(packetText))
@@ -56,6 +58,7 @@ class ArchipelagoProtocolAdapter(private val logger: PopLogger = createPlatformL
                         ArchipelagoRoomInfo(
                             games = packet.stringList("games"),
                             seedName = packet.string("seed_name"),
+                            version = packet["version"]?.jsonObjectOrNull()?.versionString(),
                         )
                     }
             else -> null
@@ -91,7 +94,9 @@ class ArchipelagoProtocolAdapter(private val logger: PopLogger = createPlatformL
             "connectionrefused" ->
                 listOf(
                     ArchipelagoEvent.ConnectionRefused(
-                        packet.stringList("errors") + packet.stringList("reasons")
+                        (packet.stringList("errors") + packet.stringList("reasons")).filter(
+                            refusalCode::matches
+                        )
                     )
                 )
             "roomupdate" ->
@@ -196,6 +201,14 @@ class ArchipelagoProtocolAdapter(private val logger: PopLogger = createPlatformL
 
     private fun JsonObject.string(key: String): String? =
         this[key]?.jsonPrimitiveOrNull()?.contentOrNull
+
+    private fun JsonObject.versionString(): String? {
+        val parts =
+            listOf("major", "minor", "build").map { key ->
+                int(key)?.takeIf { it >= 0 } ?: return null
+            }
+        return parts.joinToString(".")
+    }
 
     private fun JsonObject.int(key: String): Int? = this[key]?.jsonPrimitiveOrNull()?.intOrNull
 
@@ -316,4 +329,8 @@ class ArchipelagoProtocolAdapter(private val logger: PopLogger = createPlatformL
     private fun JsonElement.jsonPrimitiveOrNull() = this as? JsonPrimitive
 }
 
-data class ArchipelagoRoomInfo(val games: List<String>, val seedName: String?)
+data class ArchipelagoRoomInfo(
+    val games: List<String>,
+    val seedName: String?,
+    val version: String? = null,
+)

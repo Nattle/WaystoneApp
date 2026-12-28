@@ -40,7 +40,7 @@ def run_tests(rows):
                     "./gradlew",
                     ":shared:jvmTest",
                     "--tests",
-                    "*LocalPacksCorpusTest.everyLocal*",
+                    "*LocalPacksCorpusTest.*ArchiveImportsIntoTracker",
                     "--rerun",
                     "--no-configuration-cache",
                 ],
@@ -81,10 +81,9 @@ def report(rows, results):
             continue
         if "fallback" in row:
             error(row, "selection", row["fallback"])
-        for stage in ["parse", "lua"] if row["extension"] == ".zip" else ["import"]:
-            message = checks.get((row["file"], stage), "Check did not complete")
-            if message:
-                error(row, stage, message)
+        message = checks.get((row["file"], "import"), "Import did not complete")
+        if message:
+            error(row, "import", message)
     path = OUTPUT / "errors.tsv"
     path.write_text(
         "Game\tRepository\tVersion\tArchive\tStage\tError\n"

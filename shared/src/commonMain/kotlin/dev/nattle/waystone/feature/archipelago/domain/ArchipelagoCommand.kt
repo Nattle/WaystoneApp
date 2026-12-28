@@ -62,4 +62,12 @@ data class ArchipelagoConnectRequest(
     val password: String?,
     val game: String?,
     val tags: KotlinSet<String>,
+    val manualClient: Boolean = false,
 )
+
+internal object ArchipelagoClientVersion {
+    const val MAJOR = 0
+    const val MINOR = 6
+    const val BUILD = 8
+    const val VERSION = "$MAJOR.$MINOR.$BUILD"
+}

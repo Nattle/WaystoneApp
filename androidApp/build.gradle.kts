@@ -139,6 +139,7 @@ dependencies {
     screenshotTestImplementation(libs.compose.uiTooling)
 }
 
+val bundledApWorldAssets = layout.buildDirectory.dir("generated/bundledApWorldAssets")
 val stageBundledApWorldAssets =
     tasks.register<Sync>("stageBundledApWorldAssets") {
         dependsOn(":universalTrackerRuntime:stageUniversalTrackerPython")
@@ -153,14 +154,12 @@ val stageBundledApWorldAssets =
             include("notices/**")
             eachFile { if (relativePath.segments.first() == "notices") path = "modules/$path" }
         }
-        into(layout.buildDirectory.dir("generated/bundledApWorldAssets"))
+        into(bundledApWorldAssets)
     }
 
 android {
-    sourceSets.named("main") {
-        assets.srcDir(layout.buildDirectory.dir("generated/bundledApWorldAssets").get().asFile)
-    }
     sourceSets.getByName("main") {
+        assets.directories.add(bundledApWorldAssets.get().asFile.absolutePath)
         kotlin.directories.add(
             if (googlePlayServices) "src/googlePlay/kotlin" else "src/noGoogle/kotlin"
         )

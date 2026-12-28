@@ -1,6 +1,7 @@
 package dev.nattle.waystone.feature.tracker.domain
 
 import dev.nattle.packsanity.core.logging.NoOpPopLogger
+import dev.nattle.waystone.core.ui.asUiText
 import dev.nattle.waystone.feature.archipelago.domain.ArchipelagoCommand
 import dev.nattle.waystone.feature.archipelago.domain.ArchipelagoConnectRequest
 import dev.nattle.waystone.feature.archipelago.domain.ArchipelagoEvent
@@ -19,6 +20,11 @@ import kotlinx.coroutines.flow.toList
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.test.runTest
 import kotlinx.serialization.json.JsonObject
+import waystone.shared.generated.resources.Res
+import waystone.shared.generated.resources.tracker_error_slot_rejected
+import waystone.shared.generated.resources.tracker_error_version_incompatible
+import waystone.shared.generated.resources.tracker_not_reported
+import waystone.shared.generated.resources.tracker_refusal_details
 
 class TrackerCombinerConnectionLifecycleTest : TrackerCombinerTestFixture() {
     @Test
@@ -390,13 +396,46 @@ class TrackerCombinerConnectionLifecycleTest : TrackerCombinerTestFixture() {
     }
 
     @Test
+    fun serverCodesSurviveCloseAndClearOnDismissal() = runTest {
+        val refusal =
+            ArchipelagoEvent.ConnectionRefused(
+                listOf("InvalidSlot", "IncompatibleVersion", "CustomCode")
+            )
+        val states =
+            combiner
+                .interact(
+                    flowOf(
+                        TrackerAction.ArchipelagoEventReceived(refusal),
+                        TrackerAction.ArchipelagoEventReceived(ArchipelagoEvent.Disconnected),
+                        TrackerAction.DismissError,
+                    )
+                )
+                .toList()
+        val closed = states[states.lastIndex - 1]
+        assertEquals(
+            Res.string.tracker_refusal_details.asUiText(
+                Res.string.tracker_error_slot_rejected.asUiText(),
+                "InvalidSlot, IncompatibleVersion, CustomCode",
+                "0.6.8",
+                Res.string.tracker_not_reported.asUiText(),
+            ),
+            TrackerReducer().reduce(closed).visibleError,
+        )
+        assertNull(states.last().connectionRefusal)
+        assertNull(TrackerReducer().reduce(states.last()).visibleError)
+    }
+
+    @Test
     fun reportsVersionRefusalWithoutSuggestingCredentialChanges() = runTest {
         val states =
             combiner
                 .interact(
                     flowOf(
                         TrackerAction.ArchipelagoEventReceived(
-                            ArchipelagoEvent.ConnectionRefused(listOf("IncompatibleVersion"))
+                            ArchipelagoEvent.ConnectionRefused(
+                                listOf("IncompatibleVersion"),
+                                "0.6.7",
+                            )
                         )
                     )
                 )
@@ -406,6 +445,15 @@ class TrackerCombinerConnectionLifecycleTest : TrackerCombinerTestFixture() {
             states.last().visibleError,
         )
         assertEquals(TrackerConnectionStatus.Disconnected, states.last().connectionStatus)
+        assertEquals(
+            Res.string.tracker_refusal_details.asUiText(
+                Res.string.tracker_error_version_incompatible.asUiText(),
+                "IncompatibleVersion",
+                "0.6.8",
+                "0.6.7",
+            ),
+            TrackerReducer().reduce(states.last()).visibleError,
+        )
         assertEquals("Connection refused: IncompatibleVersion", states.last().connectionLog.last())
     }
 }

@@ -2,11 +2,12 @@ package dev.nattle.waystone
 
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.ui.test.*
-import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.junit4.v2.createComposeRule
 import dev.nattle.waystone.feature.support.domain.SupportTipOption
 import dev.nattle.waystone.feature.tracker.ui.AboutSheet
 import dev.nattle.waystone.feature.tracker.ui.WaystoneTheme
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
 
@@ -43,7 +44,9 @@ class AboutSupportTipInstrumentedTest {
                 )
             )
             .onFirst()
-            .performSemanticsAction(androidx.compose.ui.semantics.SemanticsActions.Dismiss) { it() }
+            .performSemanticsAction(androidx.compose.ui.semantics.SemanticsActions.Dismiss) {
+                assertTrue(it())
+            }
         compose.waitUntil(5_000) { !visible.value }
         compose.waitForIdle()
         compose.runOnIdle { visible.value = true }

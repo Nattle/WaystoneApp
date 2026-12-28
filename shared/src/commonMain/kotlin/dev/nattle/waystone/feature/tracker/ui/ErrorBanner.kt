@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -39,14 +40,16 @@ fun ErrorBanner(error: String, onDismissed: () -> Unit, modifier: Modifier = Mod
             verticalArrangement = Arrangement.spacedBy(4.dp),
             horizontalAlignment = Alignment.End,
         ) {
-            Text(
-                error,
-                style = MaterialTheme.typography.bodyMedium,
-                modifier =
-                    Modifier.fillMaxWidth()
-                        .heightIn(max = 96.dp)
-                        .verticalScroll(rememberScrollState()),
-            )
+            SelectionContainer {
+                Text(
+                    error,
+                    style = MaterialTheme.typography.bodyMedium,
+                    modifier =
+                        Modifier.fillMaxWidth()
+                            .heightIn(max = 96.dp)
+                            .verticalScroll(rememberScrollState()),
+                )
+            }
             TextButton(onClick = onDismissed) { Text(stringResource(Res.string.generic_dismiss)) }
         }
     }

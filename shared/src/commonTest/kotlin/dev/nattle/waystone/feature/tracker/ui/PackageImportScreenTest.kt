@@ -1,11 +1,32 @@
 package dev.nattle.waystone.feature.tracker.ui
 
+import dev.nattle.waystone.feature.packagecatalog.domain.GameTrackerCatalog
 import dev.nattle.waystone.feature.packagecatalog.domain.GameTrackerSource
+import dev.nattle.waystone.feature.packagecatalog.domain.UniversalTrackerWorldCatalog
 import dev.nattle.waystone.feature.tracker.domain.DownloadedTrackerPackage
 import kotlin.test.Test
 import kotlin.test.assertEquals
 
 class PackageImportScreenTest {
+    @Test
+    fun heartGoldUsesOneCatalogTitleAndKeepsAllSourceIdentities() {
+        val title = "Pokémon HeartGold & SoulSilver"
+        val game =
+            catalogGameOptions(GameTrackerCatalog.entries, UniversalTrackerWorldCatalog.entries)
+                .single { it.gameName == title }
+        val pack = game.popTrackerSources.single()
+        assertEquals(title, pack.gameName)
+        assertEquals("painseer/hgss-ap-poptracker-pack", pack.packageId)
+        assertEquals(listOf(title, title), game.universalTrackerSources.map { it.gameName })
+        assertEquals(
+            setOf(
+                "singekiller/pok-heartgold_apworld#pokemon_heartgold.apworld",
+                "ljtpetersen/hgss_archipelago#pokemon_hgss.apworld",
+            ),
+            game.universalTrackerSources.map { it.packageId }.toSet(),
+        )
+    }
+
     @Test
     fun searchMatchesBothSpellingsWithoutChangingCatalogNamesOrSources() {
         val sources =

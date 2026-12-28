@@ -74,17 +74,14 @@ class LocalPackCorpusSupportTest {
                 .filter { it.getAnnotation(org.junit.Test::class.java) != null }
                 .map { it.name }
                 .toSet()
+        // The shell filters must cover every scenario, and the catalog runs only generic imports.
         assertEquals(
-            setOf(
-                "emeraldInventoryPrecedesPokedexAndKeepsOrdinaryRendering",
-                "entranceHeavyPacksBootTheirPackOwnedVariants",
-                "alttpBetaAcceptsAnArchipelagoConnectionSnapshot",
-                "paperMarioMapTrackerRegistersAllDetailedMapLocations",
-                "everyLocalPackLoadsUsingItsActiveVariant",
-                "everyLocalPackBootsLuaAndSnapshotsRuntimeState",
-                "everyLocalApWorldInspectsAndBuildsImportedPackage",
-            ),
-            names,
+            emptySet(),
+            names.filterNot { it.startsWith("pack") || it.startsWith("world") }.toSet(),
+        )
+        assertEquals(
+            setOf("packArchiveImportsIntoTracker", "worldArchiveImportsIntoTracker"),
+            names.filter { it.endsWith("ArchiveImportsIntoTracker") }.toSet(),
         )
     }
 
